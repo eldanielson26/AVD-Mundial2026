@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Salidas generadas por los scripts
+data/processed/
+
+# Temporales de Excel
+~$*.xlsx
