@@ -5,8 +5,8 @@ Grado en Ingeniería Matemática e Inteligencia Artificial (IMAT) — Universida
 Curso 2026/2027
 
 ## Integrantes
-- Daniel Rueda
-- Yago Rodriguez
+- Daniel Rueda Dujovne
+- Yago Rodriguez Goday
 
 ## Estructura del repositorio
 
