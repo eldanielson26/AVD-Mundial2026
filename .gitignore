@@ -13,3 +13,4 @@ data/processed/
 
 # Temporales de Excel
 ~$*.xlsx
+.vscode/
