@@ -1,7 +1,7 @@
 """
 Bloque 1 - Construccion del DataFrame 'jugadores' (Mundial 2026)
 Adquisicion y Visualizacion de Datos - IMAT
-Autoes: Daniel Rueda Dujovne y Yago Rodríguez Goday
+Autores: Daniel Rueda Dujovne y Yago Rodríguez Goday
 
 Ejecutar desde la raiz del repositorio: python bloque1/jugadores.py
 Requiere: pandas, scikit-learn y openpyxl
@@ -62,11 +62,10 @@ df_total = df_total.rename(columns={
 #Convertir nombre_jugador en índice y borrar player_id y team_id
 df_total = df_total.set_index("nombre_jugador")
 df_total = df_total.drop(columns=["player_id", "team_id"])
-
+#Hay dos jugadores distintos llamados Ali Ahmed, el indice no es unico porque el enunciado pide el nombre como indice
 #print(df_total.index.duplicated().sum()) 
 #print(df_total[df_total.index.duplicated(keep=False)].sort_index())
-
-#print(df_total.dtypes) para ver que tipo de dato es cada columna
+#print(df_total.dtypes) 
 
 nulos = df_total["goles"].isna()
 #print(nulos.sum())
@@ -93,6 +92,12 @@ df_total["tiros"] = df_total["tiros"].fillna(df_total["posicion"].map(mediana_ti
 #Hacemos lo mismo que en el paso anterior para el valor_mercado pero esta vez con la media del precio de los jugadores de su selección
 media_valor = df_total.groupby("seleccion_nacional")["valor_mercado"].transform("mean")
 df_total["valor_mercado"] = df_total["valor_mercado"].fillna(media_valor)
+
+    
+#18 jugadores que jugaron 1 o 2 minutos traen nota 0, que es como la fuente marca "sin nota".
+#Los pasamos a NaN para que no sesguen la regresion y se imputen con ella
+#print(df_total.loc[df_total["calificacion_media"] == 0, "minutos_jugados"].value_counts())
+df_total.loc[df_total["calificacion_media"] == 0, "calificacion_media"] = pd.NA
 
 #Preparamos las correalciones para la imputacion por regresion
 porteros = df_total["posicion"] == "GK"
@@ -125,6 +130,7 @@ imputar_gk = porteros & jugaron & df_total["calificacion_media"].isna()
 modelo_gk = LinearRegression()
 modelo_gk.fit(df_total.loc[entrenar_gk, pred_gk],df_total.loc[entrenar_gk, "calificacion_media"])
 df_total.loc[imputar_gk, "calificacion_media"] = modelo_gk.predict(df_total.loc[imputar_gk, pred_gk])
+#Los 213 jugadores sin minutos se quedan sin nota: si no han jugado no hay rendimiento que valorar
 #print(round(modelo_gk.score(df_total.loc[entrenar_gk, pred_gk],df_total.loc[entrenar_gk, "calificacion_media"]), 3))
 #print(imputar_gk.sum())
 
@@ -135,7 +141,11 @@ df_total["valor_mercado"] = df_total["valor_mercado"].round(2)
 df_total["calificacion_media"] = df_total["calificacion_media"].round(2)
 #print(df_total.dtypes)
 
-#Renombramos a 'jugadores' como pide el enunciado y exportamos a Excel
-jugadores = df_total
+#Renombramos a jugadores como pide el enunciado y exportamos a Excel
+columnas_jugadores = ["seleccion_nacional", "club_jugador", "partidos_seleccion", "posicion",
+                      "valor_mercado", "partidos_jugados", "minutos_jugados", "goles",
+                      "asistencias", "tiros", "tarjetas_amarillas", "tarjetas_rojas",
+                      "paradas", "goles_concedidos", "calificacion_media"]
+jugadores = df_total[columnas_jugadores]
 jugadores.to_excel("bloque1/jugadoresWC2026.xlsx")
 print("Exportado a bloque1/jugadoresWC2026.xlsx")
