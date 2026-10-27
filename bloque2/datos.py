@@ -8,7 +8,6 @@ releeria los ficheros en cada interaccion.
 """
 
 import pandas as pd
-import streamlit as st
 
 def cargar():
     partidos = pd.read_excel("bloque1/partidosWC26.xlsx", index_col=0)
