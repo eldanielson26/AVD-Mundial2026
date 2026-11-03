@@ -15,10 +15,9 @@ Curso 2026/2027
 | `data/raw/` | Datasets originales en .csv, sin modificar |
 | `data/processed/` | Salidas generadas por los scripts (no versionado) |
 | `bloque1/` | Limpieza, tratamiento e imputación. Entrega 09/10 |
-| `bloque2/` | Análisis y visualizaciones con Plotly y Streamlit. Entrega 30/10 |
+| `bloque2/` | Análisis y visualizaciones con Plotly y Streamlit. Entrega 6/11|
 | `bloque3/` | Cuadro de mando en Power BI. Entrega 13/11 |
 | `bloque4/` | Extracción vía API y dashboard de estadios. Entrega 27/11 |
-| `docs/` | Enunciado y documentación de apoyo |
 
 ## Flujo de trabajo
 
