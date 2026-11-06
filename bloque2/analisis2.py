@@ -5,8 +5,9 @@ import pandas as pd
 
 
 def mostrar(partidos:pd.DataFrame, eventos:pd.DataFrame, jugadores:pd.DataFrame):
-    st.subheader("Valor de mercado vs calificación media")                      # PASO 1: Título
+    st.header("Análisis 2 - Rendimiento de Jugadores Clave")                      # PASO 1: Título
 
+    st.subheader("Valor de mercado vs calificación media")
     df4 = jugadores.reset_index()                                               # PASO 2: Preparación de datos
     mascara = (df4["minutos_jugados"] >= 180) & (df4["valor_mercado"] > 0)
     df4 = df4[mascara]
@@ -46,9 +47,7 @@ def mostrar(partidos:pd.DataFrame, eventos:pd.DataFrame, jugadores:pd.DataFrame)
 
     df5['rank_valor'] = orden['rank_valor']
     # filtro minutos
-
     df5 = df5[df5['minutos_jugados'] >= 180].copy()
-
     # métricas por minuto
 
     m = df5['minutos_jugados']
@@ -72,7 +71,19 @@ def mostrar(partidos:pd.DataFrame, eventos:pd.DataFrame, jugadores:pd.DataFrame)
             pct=True, ascending=col not in menos_es_mejor)
 
     df5['indice_rendimiento'] = 100 * pct.mean(axis=1)
+    #grafico 5
+    metrica = st.selectbox("Métrica", metricas + ["indice_rendimiento"],
+                           key="a2_g5_metrica")
 
+    top15 = df5.dropna(subset=[metrica]).nlargest(15, metrica).copy()
+    top15["etiqueta"] = (top15["nombre_jugador"] + " · "
+                         + top15["rank_valor"].astype(int).astype(str) + "º en valor")
+
+    fig5 = px.bar(top15, x=metrica, y="etiqueta", orientation="h",
+                  hover_data=["seleccion_nacional", "posicion", "valor_mercado"],
+                  labels={"etiqueta": ""})
+    fig5.update_yaxes(categoryorder="total ascending")
+    st.plotly_chart(fig5, use_container_width=True)
 
     # gráfico 6
     st.subheader('Minutos, clasificación y valor de mercado')
@@ -92,16 +103,12 @@ def mostrar(partidos:pd.DataFrame, eventos:pd.DataFrame, jugadores:pd.DataFrame)
 
     df6['marco'] = (df6['goles'] > 0).map({True:'Ha marcado', False:'No ha marcado'})
 
-    df6['marco'] = (df6['goles'] > 0).map({True: 'Ha marcado', False: 'No ha marcado'})
-
     # Gráfico
     fig6 = px.scatter(df6, x='minutos_jugados', y='calificacion_media', size='valor_mercado',
                       color='marco', size_max=40, opacity=0.6,
                       color_discrete_map={'Ha marcado': 'red', 'No ha marcado': 'grey'},
                       hover_name='nombre_jugador', hover_data=['seleccion_nacional', 'posicion'])
     st.plotly_chart(fig6, width='stretch')
-
-
 
 
 
