@@ -12,10 +12,10 @@ def mostrar(partidos:pd.DataFrame, eventos:pd.DataFrame, jugadores:pd.DataFrame)
     df4 = df4[mascara]
 
     c1, c2, c3 = st.columns(3)                                                  # PASO 3: Selectores
-    sel = c1.multiselect("Selección", sorted(df4["seleccion_nacional"].unique()), key="a2_g4_sel")
-    pos = c2.multiselect("Posición", sorted(df4["posicion"].unique()), key="a2_g4_pos")
-    pj_min, pj_max = int(df4["partidos_jugados"].min()), int(df4["partidos_jugados"].max())
-    pj = c3.slider("Partidos jugados", pj_min, pj_max, (pj_min, pj_max), key="a2_g4_pj")
+    sel = c1.multiselect("Selección", sorted(df4["seleccion_nacional"].unique()), key="a2_g4_sel") # la key la ponemos para que si hay más de un widget con la misma etiqeta no de error
+    pos = c2.multiselect("Posición", sorted(df4["posicion"].unique()), key="a2_g4_pos") #para señalar opciones
+    pj_min, pj_max = int(df4["partidos_jugados"].min()), int(df4["partidos_jugados"].max()) 
+    pj = c3.slider("Partidos jugados", pj_min, pj_max, (pj_min, pj_max), key="a2_g4_pj") #barra deslizante
 
     mascara = df4["partidos_jugados"].between(*pj)                              # PASO 4: Aplicación de filtros
     if sel:
@@ -26,14 +26,13 @@ def mostrar(partidos:pd.DataFrame, eventos:pd.DataFrame, jugadores:pd.DataFrame)
 
     fig4 = px.scatter(df4, x="valor_mercado", y="calificacion_media", color="posicion",   # PASO 5: Dibujar
                       hover_name="nombre_jugador", hover_data=["seleccion_nacional", "partidos_jugados"],
-                      log_x=True, opacity=0.6,
-                      labels={"valor_mercado": "Valor de mercado (M€, escala log)",
-                              "calificacion_media": "Calificación media"})
-    st.plotly_chart(fig4, use_container_width=True)
+                      labels={"valor_mercado": "Valor de mercado",
+                              "calificacion_media": "Calificación media",
+                              'seleccion_nacional': 'Selección nacional',
+                              'partidos_jugados':'Partidos jugados'})
+    st.plotly_chart(fig4)
 
-    p = df4["valor_mercado"].corr(df4["calificacion_media"])                    # PASO 6: Correlación
-    s = df4["valor_mercado"].corr(df4["calificacion_media"], method="spearman")
-    st.write(f"{len(df4)} jugadores · Pearson: {p:.2f} · Spearman: {s:.2f}")
+    
 
     # gráfico 5
 
@@ -72,7 +71,14 @@ def mostrar(partidos:pd.DataFrame, eventos:pd.DataFrame, jugadores:pd.DataFrame)
             pct=True, ascending=col not in menos_es_mejor)
 
     df5['indice_rendimiento'] = 100 * pct.mean(axis=1)
+    metrica = st.selectbox('Métrica', ['indice_rendimiento'] + metricas, key='a2_g5_metrica')
 
+    top = df5.dropna(subset=[metrica]).sort_values(metrica, ascending=metrica in menos_es_mejor).head(15)
+
+    fig5 = px.bar(top, x=metrica, y='nombre_jugador', orientation='h',
+                  color='posicion', text='rank_valor')
+    fig5.update_yaxes(autorange='reversed')
+    st.plotly_chart(fig5, width='stretch')
 
     # gráfico 6
     st.subheader('Minutos, clasificación y valor de mercado')
@@ -92,14 +98,16 @@ def mostrar(partidos:pd.DataFrame, eventos:pd.DataFrame, jugadores:pd.DataFrame)
 
     df6['marco'] = (df6['goles'] > 0).map({True:'Ha marcado', False:'No ha marcado'})
 
-    df6['marco'] = (df6['goles'] > 0).map({True: 'Ha marcado', False: 'No ha marcado'})
 
     # Gráfico
-    fig6 = px.scatter(df6, x='minutos_jugados', y='calificacion_media', size='valor_mercado',
+    fig6 = px.scatter(df6, x='minutos_jugados', y='calificacion_media', size='valor_mercado',# esto es lo que hace que sea de burbujas
                       color='marco', size_max=40, opacity=0.6,
                       color_discrete_map={'Ha marcado': 'red', 'No ha marcado': 'grey'},
                       hover_name='nombre_jugador', hover_data=['seleccion_nacional', 'posicion'])
     st.plotly_chart(fig6, width='stretch')
+
+
+    
 
 
 
