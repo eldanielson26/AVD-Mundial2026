@@ -1,0 +1,1249 @@
+nombre_jugador,seleccion_nacional,club_jugador,partidos_seleccion,posicion,valor_mercado,partidos_jugados,minutos_jugados,goles,asistencias,tiros,tarjetas_amarillas,tarjetas_rojas,paradas,goles_concedidos,calificacion_media,clave,fecha_nacimiento,liga
+José Raúl Rangel,Mexico,CD Guadalajara,15,GK,8.93,5,438,0,0,0,0,0,7,3,7.2,jose rangel,2000-02-25,Otra liga
+Jorge Eduardo Sanchez,Mexico,PAOK Saloniki,59,DEF,24.63,4,349,0,1,1,1,0,0,0,6.68,jorge sanchez,2006-09-30,Otra liga
+César Jasib Montes,Mexico,FC Lokomotiv Moscow,69,DEF,10.91,4,315,0,0,1,0,1,0,0,7.05,cesar montes,1997-02-24,Otra liga
+Edson Omar Alvarez,Mexico,Fenerbahçe SK,100,DEF,10.88,4,239,0,0,2,1,0,0,0,7.08,edson alvarez,1997-10-24,Otra liga
+Johan Felipe Vasquez,Mexico,Genoa CFC,47,DEF,18.27,4,360,0,0,1,1,0,0,0,7.08,johan vasquez,1998-10-22,Serie A
+Erik Antonio Lira,Mexico,CF Cruz Azul,26,MID,21.52,4,346,0,1,0,0,0,0,0,7.03,erik lira,2000-05-08,Otra liga
+Luis Francisco Romo,Mexico,CD Guadalajara,62,MID,12.55,4,268,1,1,3,0,0,0,0,6.9,luis romo,1995-06-05,Otra liga
+Álvaro Fidalgo,Mexico,Real Betis,5,MID,0.0,3,95,1,0,3,0,0,0,0,7.3,alvaro fidalgo,1997-04-09,LaLiga
+Raúl Alonso Jimenez,Mexico,Fulham FC,127,FWD,15.21,4,319,3,0,18,0,0,0,0,7.2,raul jimenez,1991-05-05,Otra liga
+Ernesto Alexis Vega,Mexico,Deportivo Toluca FC,53,FWD,17.28,1,11,0,0,0,0,0,0,0,6.4,ernesto vega,,Otra liga
+Santiago Tomás Gimenez,Mexico,AC Milan,47,FWD,18.0,4,83,0,0,2,0,0,0,0,6.55,santiago gimenez,2001-04-18,Otra liga
+Carlos Acevedo,Mexico,Club Santos Laguna,7,GK,15.43,0,0,0,0,0,0,0,0,0,,carlos acevedo,1996-04-19,Otra liga
+Francisco Guillermo Ochoa,Mexico,AEL Limassol,153,GK,11.31,1,12,0,0,0,0,0,0,0,6.5,francisco ochoa,,Otra liga
+Armando Gonzalez,Mexico,CD Guadalajara,8,FWD,8.41,1,14,0,0,0,0,0,0,0,6.2,armando gonzalez,2003-04-20,Otra liga
+Israel Reyes,Mexico,Club América,35,DEF,24.8,4,200,0,0,2,0,0,0,0,7.03,israel reyes,2000-05-23,Otra liga
+Julián Andrés Quinones,Mexico,Al Qadsiah FC,23,FWD,14.0,5,414,4,1,14,0,0,0,0,7.72,julian quinones,1997-03-24,Otra liga
+Orbelín Pineda,Mexico,AEK Athens,92,MID,16.34,2,29,0,0,1,0,0,0,0,6.35,orbelin pineda,1996-03-24,Otra liga
+Obed Goméz Vargas,Mexico,Atlético De Madrid,6,MID,10.0,3,63,0,0,1,0,0,0,0,6.67,obed vargas,2005-08-05,LaLiga
+Gilberto Rafael Mora,Mexico,Club Tijuana,9,MID,19.3,4,216,0,0,5,0,0,0,0,6.6,gilberto mora,2008-10-14,Otra liga
+Mateo Chavez,Mexico,AZ Alkmaar,10,DEF,23.67,1,78,1,0,1,0,0,0,0,8.1,mateo chavez,2004-05-12,Otra liga
+César Saúl Huerta,Mexico,RSC Anderlecht,26,FWD,9.52,1,6,0,0,0,0,0,0,0,6.6,cesar huerta,2000-12-03,Otra liga
+Guillermo Martinez,Mexico,Pumas UNAM,12,FWD,24.67,2,72,0,0,0,0,0,0,0,6.2,guillermo martinez,1995-03-15,Otra liga
+Jesús Daniel Gallardo,Mexico,Deportivo Toluca FC,123,DEF,24.03,5,372,0,0,4,0,0,0,0,6.72,jesus gallardo,1994-08-15,Otra liga
+Luis Gerardo Chavez,Mexico,FC Dynamo Moscow,46,MID,19.97,1,24,0,0,0,0,0,0,0,6.8,luis chavez,1996-01-15,Otra liga
+Roberto Carlos Alvarado,Mexico,CD Guadalajara,69,FWD,13.57,5,430,0,3,5,0,0,0,0,7.34,roberto alvarado,1998-09-07,Otra liga
+Brian Gutierrez,Mexico,CD Guadalajara,8,MID,8.0,4,197,0,0,6,1,0,0,0,6.9,brian gutierrez,2003-06-17,Otra liga
+Ronwen Hayden Williams,South Africa,Mamelodi Sundowns FC,65,GK,0.8,4,360,0,0,0,0,0,17,4,7.15,ronwen williams,1992-01-21,Otra liga
+Tholo Thabang Matuludi,South Africa,Polokwane City FC,3,DEF,1.2,0,0,0,0,0,0,0,0,0,,tholo matuludi,1999-01-14,Otra liga
+Khulumani Ndamane,South Africa,Mamelodi Sundowns FC,5,DEF,1.2,0,0,0,0,0,0,0,0,0,,khulumani ndamane,2004-02-05,Otra liga
+Teboho Mokoena,South Africa,Mamelodi Sundowns FC,58,MID,1.82,3,270,1,0,4,2,0,0,0,7.07,teboho mokoena,1997-01-24,Otra liga
+Thalente Wandile Mbatha,South Africa,Orlando Pirates FC,17,MID,2.0,4,258,0,0,4,1,0,0,0,6.58,thalente mbatha,2000-03-06,Otra liga
+Aubrey Maphosa Modiba,South Africa,Mamelodi Sundowns FC,49,DEF,1.8,4,346,0,0,5,1,0,0,0,7.08,aubrey modiba,1995-07-22,Otra liga
+Oswin Reagan Appollis,South Africa,Orlando Pirates FC,28,FWD,1.82,4,256,0,0,4,0,0,0,0,6.68,oswin appollis,2001-08-25,Otra liga
+Tshepang Moremi,South Africa,Orlando Pirates FC,10,FWD,1.4,2,32,0,1,0,0,0,0,0,6.9,tshepang moremi,2000-10-02,Otra liga
+Lyle Brent Foster,South Africa,Burnley FC,32,FWD,8.0,1,56,0,0,1,0,0,0,0,5.9,lyle foster,2000-09-04,Otra liga
+Relebohile Mofokeng,South Africa,Orlando Pirates FC,14,FWD,3.0,3,170,0,0,3,0,0,0,0,6.77,relebohile mofokeng,2004-10-23,Otra liga
+Themba Zwane,South Africa,Mamelodi Sundowns FC,56,MID,0.25,1,29,0,0,0,0,1,0,0,5.3,themba zwane,1989-08-03,Otra liga
+Thapelo Maseko,South Africa,AEL Limassol,8,FWD,1.2,3,245,1,0,8,0,0,0,0,7.0,thapelo maseko,2003-11-11,Otra liga
+Sphephelo S'miso Sithole,South Africa,CD Tondela,30,MID,0.6,3,270,0,0,2,0,1,0,0,6.34,sphephelo sithole,1999-03-03,Otra liga
+Mbekezeli Mfanufikile Mbokazi,South Africa,Chicago Fire FC,11,DEF,1.82,4,360,0,0,4,0,0,0,0,6.9,mbekezeli mbokazi,2005-09-19,Otra liga
+Iqraam Rayners,South Africa,Mamelodi Sundowns FC,21,FWD,2.8,4,161,0,0,1,0,0,0,0,6.28,iqraam rayners,1995-12-19,Otra liga
+Sipho Justin Chaine,South Africa,Orlando Pirates FC,4,GK,1.6,0,0,0,0,0,0,0,0,0,,sipho chaine,1996-12-14,Otra liga
+Sekotori Evidence Makgopa,South Africa,Orlando Pirates FC,28,FWD,1.4,4,214,0,0,4,0,0,0,0,6.68,sekotori makgopa,,Otra liga
+Samukele Alucious Kabini,South Africa,Molde FK,6,DEF,2.5,0,0,0,0,0,0,0,0,0,,samukele kabini,,Otra liga
+Nkosinathi Emmanuel Sibisi,South Africa,Orlando Pirates FC,22,DEF,1.82,1,90,0,0,0,1,0,0,0,6.0,nkosinathi sibisi,1995-09-22,Otra liga
+Khuliso Johnson Mudau,South Africa,Mamelodi Sundowns FC,35,DEF,1.2,4,360,0,0,0,0,0,0,0,6.83,khuliso mudau,1995-04-26,Otra liga
+Ime Daniel Okon,South Africa,Hannover 96,9,DEF,1.82,4,360,0,0,1,0,0,0,0,6.8,ime okon,2004-02-20,Otra liga
+Stuart Ricardo Goss,South Africa,Siwelele FC,7,GK,0.35,0,0,0,0,0,0,0,0,0,,stuart goss,,Otra liga
+Jayden Oswin Adams,South Africa,Mamelodi Sundowns FC,9,MID,1.8,3,117,0,0,0,0,0,0,0,6.53,jayden adams,2001-05-05,Otra liga
+Olwethu Mpilwenhle Makhanya,South Africa,Philadelphia Union,1,DEF,2.0,0,0,0,0,0,0,0,0,0,,olwethu makhanya,2004-04-30,Otra liga
+Kamogelo Michael Sebelebele,South Africa,Orlando Pirates FC,9,FWD,1.2,1,6,0,0,0,0,0,0,0,6.4,kamogelo sebelebele,2002-07-21,Otra liga
+Bradley Paul Cross,South Africa,Kaizer Chiefs FC,1,DEF,1.82,0,0,0,0,0,0,0,0,0,,bradley cross,2001-01-30,Otra liga
+Seunggyu Kim,South Korea,FC Tokyo,87,GK,0.5,3,270,0,0,0,0,0,8,3,6.79,seunggyu kim,,Otra liga
+Hanbeom Lee,South Korea,FC Midtjylland,9,DEF,3.0,3,270,0,0,2,0,0,0,0,6.73,hanbeom lee,,Otra liga
+Gihyuk Lee,South Korea,Gangwon FC,4,MID,0.8,3,270,0,0,0,1,0,0,0,7.13,gihyuk lee,,Otra liga
+Minjae Kim,South Korea,FC Bayern München,80,DEF,20.0,3,245,0,0,1,0,0,0,0,6.87,minjae kim,,Otra liga
+Taehyeon Kim,South Korea,Kashima Antlers,7,DEF,1.2,0,0,0,0,0,0,0,0,0,,taehyeon kim,,Otra liga
+Inbeom Hwang,South Korea,Feyenoord Rotterdam,74,MID,7.0,3,264,1,1,2,0,0,0,0,6.95,inbeom hwang,,Otra liga
+Heung Min Son,South Korea,LAFC,145,FWD,15.0,3,170,0,0,7,0,0,0,0,6.7,heung son,,Otra liga
+Seungho Paik,South Korea,Birmingham City FC,28,MID,2.0,3,207,0,0,0,1,0,0,0,6.67,seungho paik,,Otra liga
+Guesung Cho,South Korea,FC Midtjylland,44,FWD,2.5,2,29,0,0,2,1,0,0,0,6.15,guesung cho,,Otra liga
+Jae Sung Lee,South Korea,1. FSV Mainz 05,106,MID,2.0,2,119,0,0,2,0,0,0,0,6.8,jae lee,,Otra liga
+Hee Chan Hwang,South Korea,Wolverhampton Wanderers FC,80,MID,6.0,3,107,0,0,2,0,0,0,0,6.59,hee hwang,,Otra liga
+Bumkeun Song,South Korea,Jeonbuk Hyundai Motors FC,3,GK,1.0,0,0,0,0,0,0,0,0,0,,bumkeun song,,Otra liga
+Taeseok Lee,South Korea,FK Austria Wien,16,DEF,2.0,2,115,0,0,0,0,0,0,0,7.1,taeseok lee,,Otra liga
+Wije Cho,South Korea,Jeonbuk Hyundai Motors FC,1,DEF,0.55,0,0,0,0,0,0,0,0,0,,wije cho,,Otra liga
+Moonhwan Kim,South Korea,Daejeon Hana Citizen FC,36,DEF,0.75,1,71,0,0,0,0,0,0,0,6.5,moonhwan kim,,Otra liga
+Jinseob Park,South Korea,Zhejiang FC,15,DEF,1.0,2,31,0,0,1,0,0,0,0,6.8,jinseob park,,Otra liga
+Junho Bae,South Korea,Stoke City FC,13,MID,4.0,0,0,0,0,0,0,0,0,0,,junho bae,,Otra liga
+Hyeongyu Oh,South Korea,Be ş ikta ş  JK,28,FWD,4.96,3,128,1,0,4,0,0,0,0,6.73,hyeongyu oh,,Otra liga
+Kangin Lee,South Korea,Paris Saint-Germain,48,MID,28.0,3,270,0,1,4,1,0,0,0,7.27,kangin lee,,Otra liga
+Hyunjun Yang,South Korea,Celtic FC,9,MID,5.0,1,19,0,0,1,0,0,0,0,6.7,hyunjun yang,,Otra liga
+Hyeonwoo Jo,South Korea,Ulsan HD,48,GK,0.65,0,0,0,0,0,0,0,0,0,,hyeonwoo jo,,Otra liga
+Youngwoo Seol,South Korea,FK Crvena Zvezda,35,DEF,6.5,3,251,0,0,2,0,0,0,0,6.7,youngwoo seol,,Otra liga
+Jens Castrop,South Korea,Borussia Mönchengladbach,7,DEF,10.0,1,44,0,0,0,0,0,0,0,6.6,jens castrop,2003-07-29,Bundesliga
+Jingyu Kim,South Korea,Jeonbuk Hyundai Motors FC,23,MID,1.2,2,50,0,0,1,0,0,0,0,6.85,jingyu kim,,Otra liga
+Jisung Eom,South Korea,Swansea City AFC,10,MID,1.8,2,40,0,0,0,0,0,0,0,7.25,jisung eom,,Otra liga
+Donggyeong Lee,South Korea,Ulsan HD,18,MID,1.6,0,0,0,0,0,0,0,0,0,,donggyeong lee,,Otra liga
+Mat ě j Kovar,Czechia,PSV Eindhoven,21,GK,3.75,3,270,0,0,0,0,0,9,6,6.63,mat kovar,,Otra liga
+David Zima,Czechia,SK Slavia Praha,25,DEF,7.0,1,12,0,0,0,0,0,0,0,6.5,david zima,2000-11-08,Otra liga
+Tomáš Holes,Czechia,SK Slavia Praha,41,DEF,7.73,2,154,0,0,0,0,0,0,0,6.45,tomas holes,1993-03-31,Otra liga
+Robin Hranac,Czechia,TSG Hoffenheim,15,DEF,10.0,3,270,0,0,0,0,0,0,0,6.27,robin hranac,2000-01-29,Bundesliga
+Vladimír Coufal,Czechia,TSG Hoffenheim,63,DEF,2.5,3,270,0,1,1,0,0,0,0,6.67,vladimir coufal,1992-08-22,Bundesliga
+ě pán Chaloupek,Czechia,SK Slavia Praha,6,DEF,8.33,1,90,0,0,0,0,0,0,0,5.9,e chaloupek,,Otra liga
+Ladislav Krejci,Czechia,Wolverhampton Wanderers FC,28,DEF,22.0,3,270,1,0,5,1,0,0,0,6.9,ladislav krejci,1999-04-20,Otra liga
+Vladimír Darida,Czechia,FC Hradec Králové,79,MID,0.38,1,55,0,0,1,0,0,0,0,6.9,vladimir darida,1990-08-08,Otra liga
+Adam Hlozek,Czechia,TSG Hoffenheim,44,FWD,10.0,3,158,0,0,3,0,0,0,0,6.67,adam hlozek,2002-07-25,Bundesliga
+Patrik Schick,Czechia,Bayer 04 Leverkusen,54,FWD,18.0,3,179,0,0,2,0,0,0,0,6.37,patrik schick,1996-01-24,Bundesliga
+Jan Kuchta,Czechia,AC Sparta Praha,31,FWD,2.7,0,0,0,0,0,0,0,0,0,,jan kuchta,1997-01-08,Otra liga
+Lukáš Cerv,Czechia,FC Viktoria Plze ň,17,MID,6.0,2,165,0,0,3,0,0,0,0,6.8,lukas cerv,2001-04-10,Otra liga
+Mojmír Chytil,Czechia,SK Slavia Praha,23,FWD,4.0,1,6,0,0,0,0,0,0,0,6.4,mojmir chytil,1999-04-29,Otra liga
+David Jurasek,Czechia,SK Slavia Praha,18,DEF,7.73,0,0,0,0,0,0,0,0,0,,david jurasek,2000-08-07,Otra liga
+Pavel Sulc,Czechia,Olympique Lyonnais,22,FWD,20.0,3,188,0,0,2,0,0,0,0,6.67,pavel sulc,2000-12-29,Ligue 1
+Jind ř ich Stanek,Czechia,SK Slavia Praha,14,GK,6.89,0,0,0,0,0,0,0,0,0,,jind stanek,,Otra liga
+Lukáš Provod,Czechia,SK Slavia Praha,39,MID,7.73,3,120,0,0,1,0,0,0,0,6.67,lukas provod,1996-10-23,Otra liga
+Michal Sadilek,Czechia,SK Slavia Praha,36,MID,8.0,3,184,1,0,7,0,0,0,0,6.93,michal sadilek,1999-05-31,Otra liga
+Tomáš Chory,Czechia,SK Slavia Praha,23,FWD,2.7,2,30,0,0,0,0,0,0,0,6.5,tomas chory,1995-01-26,Otra liga
+Jaroslav Zeleny,Czechia,AC Sparta Praha,24,DEF,0.6,2,125,0,0,1,0,0,0,0,6.65,jaroslav zeleny,1992-08-20,Otra liga
+David Doudera,Czechia,SK Slavia Praha,17,DEF,3.5,1,90,0,0,4,0,0,0,0,6.6,david doudera,1998-05-31,Otra liga
+Tomáš Soucek,Czechia,West Ham United FC,91,MID,10.0,3,136,0,0,1,0,0,0,0,6.53,tomas soucek,1995-02-27,Otra liga
+Lukáš Hornicek,Czechia,SC Braga,1,GK,18.0,0,0,0,0,0,0,0,0,0,,lukas hornicek,2002-07-13,Premier League
+Alexandr Sojka,Czechia,FC Viktoria Plze ň,3,MID,2.3,3,142,0,1,0,0,0,0,0,6.8,alexandr sojka,2003-04-02,Otra liga
+Hugo Sochurek,Czechia,AC Sparta Praha,1,MID,3.5,0,0,0,0,0,0,0,0,0,,hugo sochurek,2008-06-07,Otra liga
+Denis Visinsky,Czechia,FC Viktoria Plze ň,2,FWD,7.73,1,56,0,0,3,0,0,0,0,6.7,denis visinsky,2003-03-21,Otra liga
+Dayne Tristan St. Clair,Canada,Inter Miami CF,20,GK,3.5,0,0,0,0,0,0,0,0,0,,dayne clair,1997-05-09,Otra liga
+Alistair William Johnston,Canada,Celtic FC,59,DEF,8.0,5,450,0,0,5,1,0,0,0,7.02,alistair johnston,1998-10-08,Otra liga
+Alfie Charles Jones,Canada,Middlesbrough FC,2,DEF,6.0,1,90,0,0,1,0,0,0,0,6.58,alfie jones,1997-10-07,Otra liga
+Luc De Fougerolles,Canada,FCV Dender EH,14,DEF,4.27,4,282,0,0,1,1,0,0,0,6.72,luc fougerolles,2005-10-12,Otra liga
+Joel Robert Waterman,Canada,Chicago Fire FC,17,DEF,2.0,0,0,0,0,0,0,0,0,0,,joel waterman,1996-01-24,Otra liga
+Mathieu Choiniere,Canada,LAFC,24,MID,0.8,1,58,0,0,0,0,0,0,0,6.8,mathieu choiniere,1999-02-07,Otra liga
+Stephen Eustaquio,Canada,LAFC,57,MID,6.0,5,392,1,0,4,0,0,0,0,7.7,stephen eustaquio,1996-12-21,Otra liga
+Ismaël Kenneth Jordan Kone,Canada,US Sassuolo,41,MID,25.0,3,236,0,0,2,0,0,0,0,6.69,ismael kone,2002-06-16,Serie A
+Cyle Christopher Larin,Canada,Southampton FC,91,FWD,3.5,3,162,2,0,2,1,0,0,0,6.95,cyle larin,1995-04-17,Otra liga
+Jonathan Christian David,Canada,Juventus FC,78,FWD,6.76,5,421,3,0,18,0,0,0,0,6.84,jonathan david,2000-01-14,LaLiga
+Liam Alan Millar,Canada,Hull City FC,42,MID,1.7,3,163,0,0,1,1,0,0,0,6.6,liam millar,1999-09-27,Otra liga
+Tanitoluwa Oluwatimilehin Oluwaseyi,Canada,Villarreal CF,25,FWD,7.0,4,197,0,0,2,0,0,0,0,6.66,tanitoluwa oluwaseyi,,Otra liga
+Derek Austin Cornelius,Canada,Rangers FC,45,DEF,2.5,4,316,0,0,5,1,0,0,0,6.5,derek cornelius,1997-11-25,Ligue 1
+Jacob Everett Shaffelburg,Canada,LAFC,32,MID,2.5,5,165,0,0,3,0,0,0,0,6.62,jacob shaffelburg,1999-11-26,Otra liga
+Moïse Bombito Bombito,Canada,OGC Nice,20,DEF,11.61,3,193,0,0,1,0,0,0,0,6.53,moise bombito,2000-03-30,Ligue 1
+Maxime Crepeau,Canada,Orlando City SC,33,GK,1.8,5,450,0,0,0,0,0,7,6,6.44,maxime crepeau,1994-05-11,Otra liga
+Tajon Trevor Buchanan,Canada,Villarreal CF,61,FWD,6.76,4,293,0,0,2,0,0,0,0,6.73,tajon buchanan,1999-02-08,LaLiga
+Owen Olamidayo Goodman,Canada,Barnsley,0,GK,0.55,0,0,0,0,0,0,0,0,0,,owen goodman,2003-11-27,Otra liga
+Alphonso Boyle Davies,Canada,FC Bayern München,58,DEF,40.0,2,105,0,0,1,0,0,0,0,6.59,alphonso davies,2000-11-02,Bundesliga
+Ali Ahmed,Canada,Norwich City FC,25,FWD,3.0,3,158,0,0,2,0,0,0,0,6.63,ali ahmed,2000-10-10,Otra liga
+Jonathan Osorio,Canada,Toronto FC,92,MID,1.0,1,1,0,0,2,0,0,0,0,6.52,jonathan osorio,1992-12-06,Otra liga
+Richmond Mamah Laryea,Canada,Toronto FC,77,DEF,1.0,4,353,0,0,1,0,0,0,0,6.77,richmond laryea,,Otra liga
+Niko Kristian Sigur,Canada,HNK Hajduk Split,19,DEF,4.0,2,38,0,0,1,1,0,0,0,6.55,niko sigur,2003-09-09,Ligue 1
+Promise Oluwatobi Emmanuel David,Canada,Royale Union Saint-Gilloise,11,FWD,17.0,4,155,1,1,5,0,0,0,0,6.75,promise david,,Otra liga
+Nathan-Dylan Saliba,Canada,RSC Anderlecht,15,MID,7.5,4,273,1,2,2,1,0,0,0,7.05,nathan-dylan saliba,2004-02-07,LaLiga
+Jayden Nelson,Canada,Austin FC,15,FWD,2.0,0,0,0,0,0,0,0,0,0,,jayden nelson,2002-09-26,Otra liga
+Nikola Vasilj,Bosnia and Herzegovina,FC St. Pauli,27,GK,4.5,4,360,0,0,0,0,0,12,8,6.0,nikola vasilj,1995-12-02,Otra liga
+Nihad Mujakic,Bosnia and Herzegovina,Gaziantep FK,12,DEF,1.2,0,0,0,0,0,0,0,0,0,,nihad mujakic,1998-04-15,Otra liga
+Dennis Hadzikadunic,Bosnia and Herzegovina,UC Sampdoria,32,DEF,1.2,1,27,0,1,0,0,0,0,0,7.1,dennis hadzikadunic,1998-07-09,Otra liga
+Tarik Muharemovic,Bosnia and Herzegovina,US Sassuolo,15,DEF,25.0,3,270,0,0,1,0,1,0,0,6.87,tarik muharemovic,2003-02-28,Premier League
+Sead Kolasinac,Bosnia and Herzegovina,Atalanta Bergamo,66,DEF,4.0,4,338,0,1,0,0,0,0,0,6.63,sead kolasinac,1993-06-20,Serie A
+Benjamin Tahirovic,Bosnia and Herzegovina,Brøndby IF,29,MID,4.5,4,236,0,0,1,0,0,0,0,6.53,benjamin tahirovic,2003-03-03,Otra liga
+Amar Dedic,Bosnia and Herzegovina,SL Benfica,29,DEF,16.0,3,270,0,0,2,1,0,0,0,6.43,amar dedic,2002-08-18,Premier League
+Armin Gigovic,Bosnia and Herzegovina,BSC Young Boys,21,MID,2.5,2,79,0,0,0,0,0,0,0,6.7,armin gigovic,2002-04-06,Otra liga
+Samed Bazdar,Bosnia and Herzegovina,Jagiellonia Bia ł ystok,14,FWD,6.28,1,28,0,0,0,0,0,0,0,6.2,samed bazdar,2004-01-31,Otra liga
+Ermedin Demirovic,Bosnia and Herzegovina,VfB Stuttgart,41,FWD,22.0,4,355,0,0,4,1,0,0,0,6.4,ermedin demirovic,1998-03-25,Bundesliga
+Edin Dzeko,Bosnia and Herzegovina,FC Schalke 04,148,FWD,6.28,3,177,0,0,3,1,0,0,0,6.57,edin dzeko,1986-03-17,Bundesliga
+Mladen Jurkas,Bosnia and Herzegovina,FK Borac Banja Luka,0,GK,0.7,0,0,0,0,0,0,0,0,0,,mladen jurkas,2007-10-07,Otra liga
+Ivan Basic,Bosnia and Herzegovina,FC Astana,18,MID,1.5,3,179,0,1,4,0,0,0,0,7.2,ivan basic,2002-04-30,Otra liga
+Ivan Sunjic,Bosnia and Herzegovina,Pafos FC,12,MID,2.0,4,198,0,0,1,0,0,0,0,6.48,ivan sunjic,1996-10-09,Otra liga
+Amar Memic,Bosnia and Herzegovina,FC Viktoria Plze ň,14,MID,4.5,4,223,0,0,3,0,0,0,0,6.33,amar memic,2001-01-20,Otra liga
+Amir Hadziahmetovic,Bosnia and Herzegovina,Hull City FC,36,MID,6.28,1,5,0,0,0,0,0,0,0,6.4,amir hadziahmetovic,1997-03-08,Otra liga
+Dzenis Burnic,Bosnia and Herzegovina,Karlsruher SC,21,MID,1.2,2,15,0,0,1,0,0,0,0,6.65,dzenis burnic,1998-05-22,Otra liga
+Nikola Katic,Bosnia and Herzegovina,FC Schalke 04,18,DEF,1.8,4,318,0,0,2,1,0,0,0,6.85,nikola katic,1996-10-10,Bundesliga
+Kerim Alajbegovic,Bosnia and Herzegovina,FC Red Bull Salzburg,11,FWD,22.0,4,278,1,0,4,0,0,0,0,6.63,kerim alajbegovic,2007-09-21,Serie A
+Esmir Bajraktarevic,Bosnia and Herzegovina,PSV Eindhoven,17,FWD,8.0,4,230,0,0,3,0,0,0,0,6.38,esmir bajraktarevic,2005-03-10,Otra liga
+Stjepan Radeljic,Bosnia and Herzegovina,HNK Rijeka,5,DEF,2.8,2,180,0,0,1,1,0,0,0,6.7,stjepan radeljic,1997-09-05,Otra liga
+Martin Zlomislic,Bosnia and Herzegovina,HNK Rijeka,3,GK,2.0,0,0,0,0,0,0,0,0,0,,martin zlomislic,1998-08-16,Otra liga
+Haris Tabakovic,Bosnia and Herzegovina,Borussia Mönchengladbach,10,FWD,3.5,1,15,0,0,0,0,0,0,0,6.5,haris tabakovic,1994-06-20,Otra liga
+Arjan Malic,Bosnia and Herzegovina,SK Sturm Graz,8,DEF,6.28,1,46,0,0,0,0,0,0,0,6.4,arjan malic,2005-08-28,Otra liga
+Jovo Lukic,Bosnia and Herzegovina,Universitatea Cluj,4,FWD,2.2,2,67,1,0,3,1,0,0,0,6.95,jovo lukic,1998-11-28,Otra liga
+Ermin Mahmic,Bosnia and Herzegovina,FC Slovan Liberec,2,MID,5.0,3,67,2,0,4,1,0,0,0,7.03,ermin mahmic,2005-03-14,Otra liga
+Ibrahim Mahmoud Abunada,Qatar,Al Rayyan SC,7,GK,5.56,3,270,0,0,0,1,0,16,10,6.27,ibrahim abunada,,Otra liga
+Miguel Pedro,Qatar,Al Sadd SC,112,DEF,5.98,3,270,0,0,3,0,0,0,0,6.7,miguel pedro,,Otra liga
+Michel Lucas,Qatar,Al Wakrah SC,28,DEF,4.28,1,3,0,0,1,0,0,0,0,6.52,michel lucas,,Otra liga
+Gueye Issa Laye,Qatar,Al Arabi SC,5,DEF,4.63,3,270,0,0,1,0,0,0,0,6.73,gueye laye,,Otra liga
+Gaber Jassem,Qatar,Al Rayyan SC,38,DEF,5.01,3,152,0,0,1,1,0,0,0,6.63,gaber jassem,,Otra liga
+Hatim Abdulaziz Hatem,Qatar,Al Rayyan SC,132,MID,2.28,1,44,0,0,0,0,0,0,0,6.5,hatim hatem,,Otra liga
+Alaaeldin Ahmed,Qatar,Al Rayyan SC,78,FWD,5.14,2,41,0,0,1,0,0,0,0,6.4,alaaeldin ahmed,,Otra liga
+Junior Edmilson,Qatar,Al Duhail SC,17,FWD,2.52,3,213,0,1,3,0,0,0,0,6.57,junior edmilson,,Otra liga
+Mohammed Mohammed Muntari,Qatar,Al Gharafa SC,74,FWD,2.06,0,0,0,0,0,0,0,0,0,,mohammed muntari,1993-12-20,Otra liga
+Khalid Hassan Alhaydos,Qatar,Al Sadd SC,190,FWD,3.01,2,57,1,0,1,0,0,0,0,7.0,khalid alhaydos,,Otra liga
+Hassan Akram,Qatar,Al Sadd SC,137,FWD,3.3,3,239,0,0,2,0,0,0,0,6.69,hassan akram,,Otra liga
+Karim Karim Boudiaf,Qatar,Al Duhail SC,129,MID,6.34,2,102,0,0,1,0,0,0,0,6.9,karim boudiaf,1990-09-16,Otra liga
+Mohamed Ayoub Aloui,Qatar,Al Gharafa SC,8,DEF,3.46,2,150,0,0,0,0,0,0,0,5.85,mohamed aloui,,Otra liga
+Elamin Homam,Qatar,Cultural Leonesa,77,DEF,6.59,2,180,0,0,1,0,1,0,0,6.28,elamin homam,,Otra liga
+Abdurisag Yusuf Abdurisag,Qatar,Al Wakrah SC,45,FWD,6.55,2,100,0,0,0,0,0,0,0,6.75,abdurisag abdurisag,,Otra liga
+KHOUKHIBoualem Boualem,Qatar,Al Sadd SC,129,DEF,4.03,3,270,0,0,2,0,0,0,0,6.47,khoukhiboualem boualem,,Otra liga
+Mohamed Ahmed Alganehi,Qatar,Al Gharafa SC,15,MID,3.87,1,35,0,0,1,0,0,0,0,6.5,mohamed alganehi,,Otra liga
+Hussain Sultan,Qatar,Al Duhail SC,20,DEF,6.69,2,140,0,0,1,0,0,0,0,6.62,hussain sultan,,Otra liga
+Ali Zainelabdeen Almoez,Qatar,Al Duhail SC,128,FWD,4.57,1,18,0,0,2,0,0,0,0,6.53,ali almoez,,Otra liga
+Fathy Ahmed Fathy,Qatar,Al Arabi SC,55,MID,2.13,3,150,0,0,0,2,0,0,0,6.53,fathy fathy,,Otra liga
+Zakaria Salah Zakaria,Qatar,Al Duhail SC,10,GK,7.65,0,0,0,0,0,0,0,0,0,,zakaria zakaria,,Otra liga
+Aissa Meshaal Barsham,Qatar,Al Sadd SC,60,GK,4.63,0,0,0,0,0,0,0,0,0,,aissa barsham,,Otra liga
+Omer Assim Madibo,Qatar,Al Wakrah SC,65,MID,7.26,2,169,0,0,0,0,1,0,0,5.95,omer madibo,,Otra liga
+Mohammad Tahsin,Qatar,Al Duhail SC,5,FWD,2.81,0,0,0,0,0,0,0,0,0,,mohammad tahsin,,Otra liga
+Alhussein Alhashmi,Qatar,Al Arabi SC,10,DEF,5.38,1,31,0,0,1,0,0,0,0,6.54,alhussein alhashmi,,Otra liga
+Naceur Mohamed Manai,Qatar,Al Shamal SC,12,FWD,4.62,3,66,0,0,0,0,0,0,0,6.17,naceur manai,,Otra liga
+Gregor Kobel,Switzerland,Borussia Dortmund,22,GK,40.0,6,600,0,0,0,0,0,20,6,7.52,gregor kobel,1997-12-06,Bundesliga
+Miro Max Maria Muheim,Switzerland,Hamburger SV,11,DEF,5.0,3,84,0,0,0,1,0,0,0,6.23,miro muheim,1998-03-24,Bundesliga
+Silvan Dominic Widmer,Switzerland,1. FSV Mainz 05,60,DEF,14.22,5,172,0,0,0,0,0,0,0,6.46,silvan widmer,1993-03-05,Bundesliga
+Nico Elvedi,Switzerland,Borussia Mönchengladbach,68,DEF,8.0,6,600,0,0,3,1,0,0,0,7.03,nico elvedi,1996-09-30,Premier League
+Manuel Obafemi Akanji,Switzerland,FC Internazionale Milano,82,DEF,17.0,6,600,0,0,1,0,0,0,0,7.07,manuel akanji,1995-07-19,Serie A
+Denis Lemi Zakaria,Switzerland,AS Monaco,66,MID,14.22,4,360,0,0,5,2,0,0,0,6.7,denis zakaria,1996-11-20,Ligue 1
+Breel Donald Embolo,Switzerland,Stade Rennais FC,87,FWD,15.0,6,506,2,2,10,1,1,0,0,6.85,breel embolo,1997-02-14,Otra liga
+Remo Marco Freuler,Switzerland,Bologna FC,89,MID,3.0,6,575,0,0,2,0,0,0,0,6.82,remo freuler,1992-04-15,Otra liga
+Johan Kula Manzambi,Switzerland,SC Freiburg,13,MID,50.0,4,198,3,2,6,0,0,0,0,7.6,johan manzambi,2005-10-14,Premier League
+Granit Xhaka,Switzerland,Sunderland AFC,147,MID,8.0,6,600,1,1,9,2,0,0,0,7.52,granit xhaka,1992-09-27,Premier League
+Dan Ndoye,Switzerland,Nottingham Forest FC,32,FWD,32.0,6,411,2,0,16,0,0,0,0,7.03,dan ndoye,2000-10-25,Premier League
+Yvon Landry Mvogo,Switzerland,FC Lorient,13,GK,16.92,0,0,0,0,0,0,0,0,0,,yvon mvogo,1994-06-06,Ligue 1
+Ricardo Ivan Rodriguez,Switzerland,Real Betis,139,DEF,13.69,6,520,0,1,1,0,0,0,0,7.02,ricardo rodriguez,1992-08-25,Otra liga
+Ardon Jashari,Switzerland,AC Milan,9,MID,25.0,3,71,0,0,2,0,0,0,0,6.33,ardon jashari,,Otra liga
+Djibril Ibrahima Sow,Switzerland,Sevilla FC,52,MID,14.22,5,271,0,0,2,0,0,0,0,6.71,djibril sow,1997-02-06,Serie A
+Christian Andreas Fassnacht,Switzerland,BSC Young Boys,23,FWD,2.0,1,5,0,0,0,0,0,0,0,6.6,christian fassnacht,1993-11-11,Otra liga
+Ruben Estephan Vargas,Switzerland,Sevilla FC,62,FWD,9.98,6,283,2,1,6,0,0,0,0,7.37,ruben vargas,1998-08-05,LaLiga
+Eray Ervin Coemert,Switzerland,Valencia CF,22,DEF,5.58,1,30,0,0,0,0,0,0,0,6.2,eray coemert,,Otra liga
+Noah Arinzechukwu Okafor,Switzerland,Leeds United FC,25,FWD,25.0,1,19,0,0,1,0,0,0,0,6.9,noah okafor,2000-05-24,Premier League
+Michel Aebischer,Switzerland,Pisa SC,41,MID,4.0,4,157,0,0,2,0,0,0,0,6.78,michel aebischer,1997-01-06,Bundesliga
+Marvin Keller,Switzerland,BSC Young Boys,1,GK,6.0,0,0,0,0,0,0,0,0,0,,marvin keller,2002-07-03,Otra liga
+Fabian Rieder,Switzerland,FC Augsburg,29,MID,12.0,5,304,0,0,7,0,0,0,0,6.52,fabian rieder,2002-02-16,Bundesliga
+Mohamed Zeki Amdouni,Switzerland,Burnley FC,30,FWD,7.0,4,69,0,0,1,0,0,0,0,6.63,mohamed amdouni,,Otra liga
+Aurèle Florian Amenda,Switzerland,Eintracht Frankfurt,7,DEF,10.0,0,0,0,0,0,0,0,0,0,,aurele amenda,2003-07-31,Premier League
+Luca Antony Jaquez,Switzerland,VfB Stuttgart,3,DEF,10.0,2,78,0,0,0,0,0,0,0,6.6,luca jaquez,2003-06-02,Bundesliga
+Cedric Jan Itten,Switzerland,Fortuna Düsseldorf,15,FWD,1.8,3,39,0,0,0,0,0,0,0,6.7,cedric itten,1996-12-27,Bundesliga
+Ramsés Alisson,Brazil,Liverpool FC,79,GK,34.95,5,450,0,0,0,0,0,9,4,7.22,ramses alisson,,Otra liga
+José Ederson Silva,Brazil,Atalanta Bergamo,3,MID,28.18,2,20,0,0,2,0,0,0,0,6.3,jose silva,2005-08-20,Otra liga
+Gabriel Gabriel Magalhaes,Brazil,Arsenal FC,18,DEF,35.26,5,450,0,1,1,0,0,0,0,7.36,gabriel magalhaes,1997-12-19,Premier League
+MARQUINHOSMarcos,Brazil,Paris Saint-Germain,106,DEF,28.0,5,450,0,0,2,0,0,0,0,7.32,marquinhosmarcos,,Otra liga
+Henrique,Brazil,Manchester United FC,87,MID,19.06,5,382,1,0,2,2,0,0,0,6.96,henrique,,Otra liga
+Sandro Alex,Brazil,CR Flamengo,45,DEF,34.39,1,8,0,0,0,0,0,0,0,6.6,sandro alex,,Otra liga
+José Vinicius,Brazil,Real Madrid C. F.,50,FWD,14.81,5,441,4,1,17,0,0,0,0,8.0,jose vinicius,,Otra liga
+GUIMARAESBruno Bruno,Brazil,Newcastle United FC,44,MID,46.79,5,420,0,4,8,1,0,0,0,7.12,guimaraesbruno bruno,,Otra liga
+Matheus Matheus Cunha,Brazil,Manchester United FC,24,FWD,50.78,5,293,3,0,11,0,0,0,0,7.36,matheus cunha,1999-05-27,Premier League
+Neymar Neymar Jr,Brazil,Santos FC,128,FWD,8.0,2,37,1,0,3,1,0,0,0,6.55,neymar jr,,Otra liga
+Raphael Raphinha,Brazil,FC Barcelona,40,FWD,70.0,2,130,0,0,3,0,0,0,0,6.4,raphael raphinha,,Otra liga
+Weverton Weverton,Brazil,Grêmio FBPA,11,GK,42.42,0,0,0,0,0,0,0,0,0,,weverton weverton,,Otra liga
+Luiz Danilo,Brazil,CR Flamengo,71,DEF,22.72,5,404,0,0,1,2,0,0,0,6.64,luiz danilo,,Otra liga
+Bremer Bremer,Brazil,Juventus FC,8,DEF,43.65,0,0,0,0,0,0,0,0,0,,bremer bremer,,Otra liga
+PEREIRALeonardo Leo,Brazil,CR Flamengo,4,DEF,26.12,0,0,0,0,0,0,0,0,0,,pereiraleonardo leo,,Otra liga
+Douglas Douglas Santos,Brazil,FC Zenit St. Petersburg,8,DEF,15.59,5,442,0,0,2,1,0,0,0,6.96,douglas santos,1994-03-22,Otra liga
+Henrique Fabinho,Brazil,Al Ittihad,34,MID,40.56,3,69,0,0,1,1,0,0,0,6.7,henrique fabinho,,Otra liga
+Danilo Danilo Santos,Brazil,Botafogo,5,MID,32.08,4,43,0,0,2,0,0,0,0,6.67,danilo santos,,Otra liga
+Felipe Endrick,Brazil,Olympique Lyonnais,17,FWD,40.0,4,110,0,0,3,0,0,0,0,6.43,felipe endrick,,Otra liga
+Lucas Lucas Paqueta,Brazil,CR Flamengo,64,MID,49.18,4,237,0,1,5,0,0,0,0,7.08,lucas paqueta,1997-08-27,Otra liga
+Henrique André Luiz,Brazil,FC Zenit St. Petersburg,16,FWD,33.84,1,29,0,0,0,0,0,0,0,7.0,henrique luiz,,Otra liga
+MARTINELLIGabriel Gabriel,Brazil,Arsenal FC,23,FWD,40.75,4,141,1,0,2,0,0,0,0,6.77,martinelligabriel gabriel,,Otra liga
+Ederson Ederson,Brazil,Fenerbahçe SK,32,GK,46.62,0,0,0,0,0,0,0,0,0,,ederson ederson,,Otra liga
+IBANEZRoger Roger,Brazil,Al Ahli FC,8,DEF,24.11,1,46,0,0,1,1,0,0,0,6.56,ibanezroger roger,,Otra liga
+Thiago Igor Thiago,Brazil,Brentford FC,5,FWD,39.87,1,61,0,0,2,0,0,0,0,6.2,thiago thiago,,Otra liga
+Vitor Rayan,Brazil,AFC Bournemouth,2,FWD,26.5,4,289,0,1,5,0,0,0,0,7.18,vitor rayan,,Otra liga
+Yassine Bounou,Morocco,Al Hilal SC,91,GK,18.86,6,570,0,0,0,0,0,18,6,6.95,yassine bounou,1991-04-05,Otra liga
+Achraf Hakimi,Morocco,Paris Saint-Germain,97,DEF,80.0,6,570,1,1,14,0,0,0,0,7.0,achraf hakimi,1998-11-04,Ligue 1
+Noussair Mazraoui,Morocco,Manchester United FC,46,DEF,18.0,6,477,0,0,0,0,0,0,0,7.08,noussair mazraoui,1997-11-14,Premier League
+Sofyan Amrabat,Morocco,Real Betis,75,MID,10.0,1,90,0,0,2,0,0,0,0,6.58,sofyan amrabat,1996-08-21,Otra liga
+Marwane Saadane,Morocco,Al Fateh SC,17,DEF,0.4,0,0,0,0,0,0,0,0,0,,marwane saadane,,Otra liga
+Ayyoub Bouaddi,Morocco,Lille OSC,4,MID,50.0,5,439,0,0,3,0,0,0,0,6.68,ayyoub bouaddi,2007-10-02,Premier League
+Chemsdine Talbi,Morocco,Sunderland AFC,6,MID,25.0,5,246,0,1,2,0,0,0,0,6.7,chemsdine talbi,2005-05-09,Premier League
+Azz-Eddine Ounahi,Morocco,Girona FC,50,MID,18.86,6,380,2,0,5,0,0,0,0,7.15,azz-eddine ounahi,,Otra liga
+Soufiane Rahimi,Morocco,Al Ain FC,38,FWD,6.0,6,105,2,0,6,0,0,0,0,7.02,soufiane rahimi,1996-06-02,Otra liga
+Brahim Diaz,Morocco,Real Madrid C. F.,27,FWD,44.05,6,477,0,4,6,0,0,0,0,6.82,brahim diaz,1999-08-03,LaLiga
+Ismael Saibari,Morocco,PSV Eindhoven,31,MID,40.0,5,453,3,0,10,0,0,0,0,7.16,ismael saibari,2001-01-28,Bundesliga
+Monir El Kajoui,Morocco,RS Berkane,52,GK,0.6,0,0,0,0,0,0,0,0,0,,monir kajoui,,Otra liga
+Zakaria El Ouahdi,Morocco,KRC Genk,3,DEF,17.0,1,90,0,0,0,0,0,0,0,6.7,zakaria ouahdi,2001-12-31,Bundesliga
+Issa Laye Lucas Jean Diop,Morocco,Fulham FC,5,DEF,8.0,4,390,1,0,1,3,0,0,0,6.97,issa diop,1997-01-09,Premier League
+Samir El Mourabet,Morocco,RC Strasbourg,5,MID,22.0,4,75,0,0,2,0,0,0,0,6.57,samir mourabet,2005-10-06,Ligue 1
+Gessime Ben Youssef Mustapha Yassine,Morocco,RC Strasbourg,4,MID,12.0,2,61,1,0,2,0,0,0,0,6.72,gessime yassine,2005-11-22,Ligue 1
+Mohamed Amine Sbai,Morocco,Angers SCO,2,FWD,4.0,0,0,0,0,0,0,0,0,0,,mohamed sbai,,Otra liga
+Chadi Riad,Morocco,Crystal Palace FC,7,DEF,15.0,5,435,0,0,1,0,0,0,0,6.83,chadi riad,2003-06-17,Premier League
+Youssef Belammari,Morocco,Al Ahly FC,18,DEF,1.2,0,0,0,0,0,0,0,0,0,,youssef belammari,1998-09-20,Otra liga
+Ayoub El Kaabi,Morocco,Olympiacos FC,71,FWD,4.5,1,70,0,0,3,0,0,0,0,6.3,ayoub kaabi,1993-06-25,Otra liga
+Ayoube Amaimouni,Morocco,Eintracht Frankfurt,3,FWD,18.86,3,106,0,0,2,0,0,0,0,6.59,ayoube amaimouni,,Otra liga
+Ahmed Reda Tagnaouti,Morocco,ASFAR,3,GK,1.0,0,0,0,0,0,0,0,0,0,,ahmed tagnaouti,1996-04-05,Otra liga
+Bilal El Khannouss,Morocco,VfB Stuttgart,38,MID,35.0,6,506,0,0,6,0,0,0,0,6.88,bilal khannouss,2005-05-09,Bundesliga
+Neil Yoni El Aynaoui,Morocco,AS Roma,17,MID,23.0,5,473,0,0,2,0,0,0,0,6.86,neil aynaoui,2001-07-02,Bundesliga
+Redouane Halhal,Morocco,KV Mechelen,3,DEF,5.0,1,90,0,0,1,0,0,0,0,6.58,redouane halhal,2003-03-05,Serie A
+Anass Salah Eddine,Morocco,PSV Eindhoven,10,DEF,12.0,4,228,0,0,1,0,0,0,0,6.6,anass eddine,,Otra liga
+Johny Placide,Haiti,SC Bastia,84,GK,0.25,3,270,0,0,0,1,0,14,8,6.8,johny placide,1988-01-29,Otra liga
+Carlens Jean Fedlaire Ruby Arcus,Haiti,Angers SCO,57,DEF,1.8,3,146,0,0,0,1,0,0,0,6.03,carlens arcus,1996-06-28,Ligue 1
+Keeto Thermoncy,Haiti,BSC Young Boys,1,DEF,0.1,0,0,0,0,0,0,0,0,0,,keeto thermoncy,2006-03-29,Otra liga
+Ricardo Ade,Haiti,LDU Quito,62,DEF,0.3,3,270,0,0,4,0,0,0,0,6.6,ricardo ade,1990-05-21,Otra liga
+Hannes Piterson Delcroix,Haiti,FC Lugano,8,DEF,4.81,3,270,0,0,0,0,0,0,0,6.37,hannes delcroix,1999-02-28,Otra liga
+Carl Fred Sainte,Haiti,El Paso Locomotive FC,26,MID,0.12,0,0,0,0,0,0,0,0,0,,carl sainte,2002-08-09,Otra liga
+Derrick Burckley Etienne,Haiti,Toronto FC,50,FWD,2.23,1,9,0,0,0,0,0,0,0,6.3,derrick etienne,1996-11-25,Otra liga
+Martin Yves Roberns Didier Experience,Haiti,AS Nancy,22,DEF,0.4,3,270,0,0,1,0,0,0,0,6.27,martin experience,1999-03-09,Otra liga
+Duckens Nazon,Haiti,Esteghlal Tehran FC,83,FWD,1.6,1,23,0,0,1,1,0,0,0,6.6,duckens nazon,1994-04-07,Otra liga
+Jean Ricner Bellegarde,Haiti,Wolverhampton Wanderers FC,11,MID,16.0,3,261,0,0,6,1,0,0,0,6.77,jean bellegarde,,Otra liga
+Don Deedson Deedson,Haiti,FC Dallas,33,FWD,3.44,3,111,0,0,2,0,0,0,0,6.37,don deedson,,Otra liga
+Alexandre Jr Pierre,Haiti,FC Sochaux-Montbéliard,17,GK,0.1,0,0,0,0,0,0,0,0,0,,alexandre pierre,2001-02-25,Otra liga
+Markhus Lacroix,Haiti,Colorado Springs Switchbacks FC,16,DEF,0.12,0,0,0,0,0,0,0,0,0,,markhus lacroix,,Otra liga
+Garven-Michee Metusala,Haiti,Colorado Springs Switchbacks FC,15,DEF,0.2,0,0,0,0,0,0,0,0,0,,garven-michee metusala,1999-12-31,Otra liga
+Ruben Fritzner Providence,Haiti,Almere City FC,16,FWD,2.52,3,223,0,0,4,0,0,0,0,6.67,ruben providence,2001-07-07,Otra liga
+Lenny Alvin Pico Joseph,Haiti,Ferencvárosi TC,3,FWD,2.52,3,117,0,0,2,0,0,0,0,6.1,lenny joseph,2000-10-12,Otra liga
+Danley Jean Jacques,Haiti,Philadelphia Union,32,MID,3.0,3,260,0,0,0,1,0,0,0,6.8,danley jacques,2000-05-20,Otra liga
+Wilson Isidor,Haiti,Sunderland AFC,5,FWD,18.0,3,186,1,0,5,0,0,0,0,6.8,wilson isidor,2000-08-27,Premier League
+Yassin Enzo Fortune,Haiti,FC Vizela,5,FWD,0.4,1,5,0,0,0,0,0,0,0,6.6,yassin fortune,1999-01-30,Otra liga
+Frantzdy Pierrot,Haiti,Çaykur Rizespor,54,FWD,1.5,3,143,0,0,3,1,0,0,0,6.6,frantzdy pierrot,1995-03-29,Otra liga
+Josue Jeremie Casimir,Haiti,AJ Auxerre,8,FWD,3.0,3,182,0,0,1,1,0,0,0,6.07,josue casimir,2001-09-24,Ligue 1
+Jean-Kévin Duverne,Haiti,KAA Gent,17,DEF,2.0,2,170,0,0,1,0,0,0,0,6.3,jean-kevin duverne,1997-08-12,Otra liga
+Josue Duverger,Haiti,FC Cosmos Koblenz,7,GK,0.12,0,0,0,0,0,0,0,0,0,,josue duverger,2000-04-27,Otra liga
+Wilguens Raphael Polynice Paugain,Haiti,SV Zulte Waregem,8,DEF,0.8,0,0,0,0,0,0,0,0,0,,wilguens paugain,2001-08-24,Otra liga
+Dominique Celidor Simon,Haiti,FC Tatran Pre š ov,2,MID,0.12,2,54,0,0,1,0,0,0,0,6.65,dominique simon,2000-07-29,Otra liga
+Olivier Woodensky Pierre,Haiti,Violette AC,1,MID,0.1,0,0,0,0,0,0,0,0,0,,olivier pierre,,Otra liga
+Angus Fraser James Gunn,Scotland,Nottingham Forest FC,23,GK,1.0,3,270,0,0,0,0,0,10,4,7.43,angus gunn,1996-01-22,Otra liga
+Aaron Buchanan Hickey,Scotland,Brentford FC,22,DEF,16.0,1,75,0,0,0,1,0,0,0,7.0,aaron hickey,2002-01-01,Premier League
+Andrew Henry Robertson,Scotland,Liverpool FC,95,DEF,7.0,3,226,0,0,0,1,0,0,0,6.6,andrew robertson,1994-03-11,Premier League
+Scott McTominay,Scotland,SSC Napoli,71,MID,7.0,3,270,0,0,8,0,0,0,0,6.47,scott mctominay,1996-12-08,Serie A
+Grant Campbell Hanley,Scotland,Hibernian FC,69,DEF,0.2,2,180,0,0,0,0,0,0,0,7.3,grant hanley,1991-11-20,Otra liga
+Kieran Tierney,Scotland,Celtic FC,56,DEF,8.0,2,104,0,0,2,0,0,0,0,6.9,kieran tierney,1997-06-05,Otra liga
+John McGuinn,Scotland,Aston Villa FC,87,MID,6.48,3,261,1,0,3,0,0,0,0,6.83,john mcguinn,,Otra liga
+Tyler Robert Fletcher,Scotland,Manchester United FC,2,MID,1.0,0,0,0,0,0,0,0,0,0,,tyler fletcher,2007-03-19,Premier League
+Lyndon John Dykes,Scotland,Charlton Athletic FC,52,FWD,0.8,2,34,0,0,1,0,0,0,0,6.45,lyndon dykes,1995-10-07,Otra liga
+Che Sac Everton Fred Adams,Scotland,Torino FC,48,FWD,5.0,3,147,0,0,1,0,0,0,0,6.6,che adams,1996-07-13,Serie A
+Ryan Christie,Scotland,AFC Bournemouth,69,MID,8.0,3,96,0,0,2,1,0,0,0,6.53,ryan christie,1995-02-22,Premier League
+Liam Patrick Kelly,Scotland,Rangers FC,3,GK,0.8,0,0,0,0,0,0,0,0,0,,liam kelly,1996-01-23,Otra liga
+Jack William Hendry,Scotland,Al Ettifaq FC,39,DEF,2.5,3,270,0,0,0,0,0,0,0,6.93,jack hendry,1995-05-07,Otra liga
+Ross Cameron Stewart,Scotland,Southampton FC,3,FWD,2.8,1,1,0,0,0,0,0,0,0,6.6,ross stewart,1996-07-11,Otra liga
+John Francis Souttar,Scotland,Rangers FC,24,DEF,2.0,0,0,0,0,0,0,0,0,0,,john souttar,1996-09-25,Otra liga
+Dominic John Hyam,Scotland,Wrexham AFC,4,DEF,2.0,0,0,0,0,0,0,0,0,0,,dominic hyam,1995-12-20,Otra liga
+Ben Gannon Gannon-Doak,Scotland,AFC Bournemouth,15,FWD,2.92,3,186,0,0,4,0,0,0,0,6.57,ben gannon-doak,,Otra liga
+George David Eric Hirst,Scotland,Ipswich Town FC,10,FWD,10.0,0,0,0,0,0,0,0,0,0,,george hirst,1999-02-15,Otra liga
+Lewis Ferguson,Scotland,Bologna FC,25,MID,14.0,3,270,0,0,2,0,0,0,0,7.67,lewis ferguson,1999-08-24,Serie A
+Lawrence Shankland,Scotland,Heart Of Midlothian FC,21,FWD,3.0,2,172,0,0,4,0,0,0,0,6.4,lawrence shankland,1995-08-10,Otra liga
+Craig Sinclair Gordon,Scotland,Heart Of Midlothian FC,84,GK,0.05,0,0,0,0,0,0,0,0,0,,craig gordon,1982-12-31,Otra liga
+Nathan Kenneth Patterson,Scotland,Everton FC,27,DEF,10.0,3,185,0,0,0,0,0,0,0,6.47,nathan patterson,2001-10-16,Serie A
+Kenny McLean,Scotland,Norwich City FC,59,MID,3.17,3,116,0,0,1,1,0,0,0,6.53,kenny mclean,1992-01-08,Otra liga
+Anthony Ralston,Scotland,Celtic FC,27,DEF,1.5,2,10,0,0,1,0,0,0,0,6.8,anthony ralston,1998-11-16,Otra liga
+Findlay Kenneth Curtis,Scotland,Kilmarnock FC,4,FWD,2.0,2,9,0,0,0,1,0,0,0,6.4,findlay curtis,,Otra liga
+Scott McKenna,Scotland,GNK Dinamo Zagreb,50,DEF,7.87,1,90,0,0,0,0,0,0,0,5.9,scott mckenna,1996-11-12,Otra liga
+Matthew Charles Turner,USA,New England Revolution,54,GK,2.5,1,90,0,0,0,0,0,4,3,6.43,matthew turner,2002-03-27,Otra liga
+Sergiño Gianni Dest,USA,PSV Eindhoven,40,DEF,18.0,5,298,0,1,3,0,0,0,0,6.76,sergino dest,2000-11-03,Otra liga
+Christopher Jeffrey Richards,USA,Crystal Palace FC,37,DEF,28.0,4,360,0,0,1,1,0,0,0,6.95,christopher richards,,Otra liga
+Tyler Shaan Adams,USA,AFC Bournemouth,55,MID,25.0,4,342,0,0,0,1,0,0,0,6.88,tyler adams,1999-02-14,Premier League
+Antonee Robinson,USA,Fulham FC,55,DEF,14.27,4,350,0,0,0,1,0,0,0,7.05,antonee robinson,1997-08-08,Premier League
+Auston Levi-Jesaiah Trusty,USA,Celtic FC,8,DEF,6.0,2,100,1,0,3,0,0,0,0,7.0,auston trusty,1998-08-12,Otra liga
+Giovanni Alejandro Reyna,USA,Borussia Mönchengladbach,39,MID,4.0,5,131,1,0,2,0,0,0,0,6.9,giovanni reyna,,Otra liga
+Weston McKennie,USA,Juventus FC,67,MID,12.61,5,446,0,0,5,1,0,0,0,6.94,weston mckennie,1998-08-28,Serie A
+Ricardo Daniel Pepi,USA,PSV Eindhoven,38,FWD,30.0,5,203,0,0,5,0,0,0,0,6.36,ricardo pepi,2003-01-09,Otra liga
+Christian Mate Pulisic,USA,AC Milan,87,FWD,40.0,4,224,0,1,4,0,0,0,0,6.93,christian pulisic,1998-09-18,Serie A
+Brenden Russell Aaronson,USA,Leeds United FC,58,FWD,22.0,1,76,0,0,3,0,0,0,0,6.3,brenden aaronson,2000-10-22,Premier League
+Miles Gordon Robinson,USA,FC Cincinnatti,40,DEF,3.5,1,90,0,0,1,0,0,0,0,6.6,miles robinson,1997-03-14,Otra liga
+Timothy Michael Ream,USA,Charlotte FC,83,DEF,0.15,4,360,0,0,1,0,0,0,0,6.78,timothy ream,,Otra liga
+Sebastian Matthew Berhalter,USA,Vancouver Whitecaps FC,14,MID,8.0,5,184,1,1,3,1,0,0,0,7.1,sebastian berhalter,2001-05-17,Otra liga
+Cristian Roldan,USA,Seattle Sounders FC,47,MID,3.5,0,0,0,0,0,0,0,0,0,,cristian roldan,1995-06-03,Otra liga
+Alexander Michael Freeman,USA,Villarreal CF,18,DEF,3.5,5,374,1,1,4,0,0,0,0,7.3,alexander freeman,,Otra liga
+Malik Leon Tillman,USA,Bayer 04 Leverkusen,31,MID,30.0,5,356,2,2,8,1,0,0,0,7.28,malik tillman,2002-05-28,Bundesliga
+Maximilian Michael Arfsten,USA,Columbus Crew,20,DEF,5.0,1,1,0,0,0,0,0,0,0,6.52,maximilian arfsten,,Otra liga
+Haji Amir Wright,USA,Coventry City FC,20,FWD,16.0,2,2,0,0,0,0,0,0,0,6.52,haji wright,1998-03-27,Premier League
+Folarin Jolaoluwa Balogun,USA,AS Monaco,28,FWD,40.0,4,316,3,0,14,1,1,0,0,6.98,folarin balogun,2001-07-03,Ligue 1
+Timothy Tarpeh Weah,USA,Olympique Marseille,52,FWD,20.0,2,76,0,0,2,0,0,0,0,6.2,timothy weah,,Otra liga
+Mark McKenzie,USA,Toulouse FC,29,DEF,20.38,1,90,0,0,0,0,0,0,0,6.1,mark mckenzie,1999-02-25,Ligue 1
+Joseph Michael Scally,USA,Borussia Mönchengladbach,26,DEF,7.0,2,86,0,0,0,0,0,0,0,6.6,joseph scally,2002-12-31,Bundesliga
+Matthew Andrew Geary Freese,USA,New York City FC,16,GK,2.0,4,360,0,0,0,0,0,8,5,6.43,matthew freese,,Otra liga
+Christopher Keith Brady,USA,Chicago Fire FC,1,GK,2.5,0,0,0,0,0,0,0,0,0,,christopher brady,,Otra liga
+Alejandro Zendejas,USA,Club América,14,FWD,7.17,1,14,0,0,1,0,0,0,0,6.5,alejandro zendejas,1998-02-07,Otra liga
+Roberto Junior Fernandez,Paraguay,Cerro Porteño,30,GK,2.88,0,0,0,0,0,0,0,0,0,,roberto fernandez,2002-07-03,LaLiga
+Victor Gustavo Velazquez,Paraguay,Cerro Porteño,14,DEF,4.45,4,153,0,0,1,0,0,0,0,6.63,victor velazquez,,Otra liga
+Omar Federico Alderete,Paraguay,Sunderland AFC,37,DEF,5.55,4,354,0,0,1,0,0,0,0,6.7,omar alderete,1996-12-26,Premier League
+Juan Jose Caceres,Paraguay,FC Dynamo Moscow,18,DEF,5.0,5,439,0,0,2,1,0,0,0,6.92,juan caceres,2000-06-01,Otra liga
+Fabián Cornelio Balbuena,Paraguay,Grêmio FBPA,47,DEF,3.16,1,1,0,0,0,0,0,0,0,6.52,fabian balbuena,1991-08-23,Otra liga
+Júnior Osmar Ignacio Alonso,Paraguay,Atlético Mineiro,72,DEF,5.16,4,301,0,0,1,2,0,0,0,6.74,junior alonso,1993-02-09,Otra liga
+Ramón Sosa,Paraguay,SE Palmeiras,30,MID,6.69,2,101,0,0,2,0,0,0,0,6.59,ramon sosa,1999-08-31,Otra liga
+Diego Alexander Gomez,Paraguay,Brighton & Hove Albion FC,25,MID,5.42,3,236,0,0,2,2,0,0,0,6.7,diego gomez,2003-03-27,Premier League
+Arnaldo Antonio Sanabria,Paraguay,US Cremonese,49,FWD,4.14,2,83,0,0,0,0,0,0,0,6.3,arnaldo sanabria,,Otra liga
+Miguel Angel Almiron,Paraguay,Atlanta United FC,77,MID,7.31,4,350,0,0,4,1,1,0,0,6.43,miguel almiron,1994-02-10,Otra liga
+Mauricio Mauricio,Paraguay,SE Palmeiras,4,MID,4.51,3,151,1,0,2,0,0,0,0,6.78,mauricio mauricio,,Otra liga
+Orlando Daniel Gill,Paraguay,CA San Lorenzo,7,GK,7.42,5,480,0,0,0,0,0,29,6,7.88,orlando gill,2000-06-11,Ligue 1
+Jose Maria Canale,Paraguay,CA Lanús,2,DEF,7.22,4,217,0,0,0,0,0,0,0,6.97,jose canale,1996-07-20,Otra liga
+Adrián Andrés Cubas,Paraguay,Vancouver Whitecaps FC,34,MID,4.5,4,390,0,0,2,1,0,0,0,6.8,adrian cubas,,Otra liga
+Gustavo Raul Gomez,Paraguay,SE Palmeiras,90,DEF,2.61,4,390,0,0,1,0,0,0,0,6.8,gustavo gomez,1993-05-06,Otra liga
+Damián Josue Bobadilla,Paraguay,São Paulo FC,20,MID,3.32,4,190,1,0,0,0,0,0,0,6.43,damian bobadilla,2001-07-11,Otra liga
+Alejandro Sebastian Romero Gamarra,Paraguay,Al Ain FC,35,FWD,3.5,1,11,0,0,0,0,0,0,0,6.4,alejandro gamarra,,Otra liga
+Alex Adrian Arce,Paraguay,CS Independiente Rivadavia,16,FWD,5.96,3,141,0,0,2,1,0,0,0,6.62,alex arce,1995-06-16,Otra liga
+Julio Cesar Enciso,Paraguay,RC Strasbourg,33,FWD,3.14,4,327,1,2,2,0,0,0,0,7.08,julio enciso,2004-01-23,Premier League
+Braian Oscar Ojeda,Paraguay,Orlando City SC,17,MID,6.66,1,21,0,0,0,0,0,0,0,6.6,braian ojeda,2000-06-27,Otra liga
+Gabriel Avalos,Paraguay,CA Independiente,23,FWD,2.59,3,123,0,0,2,0,0,0,0,6.6,gabriel avalos,1990-10-12,Otra liga
+Gastón Hernán Olveira,Paraguay,Club Olimpia,1,GK,5.16,0,0,0,0,0,0,0,0,0,,gaston olveira,1993-04-21,Otra liga
+Matias Galarza,Paraguay,Atlanta United FC,15,MID,7.56,4,390,1,1,2,2,0,0,0,7.1,matias galarza,2002-02-11,Otra liga
+Gustavo Ruben Caballero,Paraguay,Portsmouth FC,2,MID,6.67,2,155,0,0,1,0,0,0,0,6.7,gustavo caballero,2001-09-21,Otra liga
+Isidro Miguel Pitta,Paraguay,Red Bull Bragantino,5,FWD,6.75,2,136,0,0,2,0,0,0,0,6.61,isidro pitta,1999-08-14,Otra liga
+Alexandro Maidana,Paraguay,CA Talleres,2,DEF,6.78,3,145,0,0,1,0,0,0,0,6.62,alexandro maidana,2005-07-26,Otra liga
+Mathew David Ryan,Australia,Levante UD,104,GK,1.8,1,1,0,0,0,0,0,0,0,6.51,mathew ryan,,Otra liga
+Milos Degenek,Australia,APOEL FC,57,DEF,0.45,0,0,0,0,0,0,0,0,0,,milos degenek,1994-04-28,Otra liga
+Alessandro Circati,Australia,Parma,14,DEF,2.72,4,390,0,0,3,1,0,0,0,7.48,alessandro circati,2003-10-10,Otra liga
+Jacob Michael Italiano,Australia,Grazer AK,6,DEF,0.6,2,164,0,0,1,1,0,0,0,6.5,jacob italiano,2001-07-30,Otra liga
+Jordan Jacob Bos,Australia,Feyenoord Rotterdam,28,DEF,12.0,4,309,0,0,5,1,0,0,0,6.73,jordan bos,2002-10-29,Otra liga
+Jason Kato Geria,Australia,Albirex Niigata,15,DEF,0.35,2,60,0,0,0,0,0,0,0,6.75,jason geria,1993-05-10,Otra liga
+Mathew Allan Leckie,Australia,Melbourne City FC,81,FWD,0.3,1,61,0,0,1,0,0,0,0,6.3,mathew leckie,1991-02-04,Otra liga
+Connor Isaac Metcalfe,Australia,FC St. Pauli,37,MID,1.5,4,315,1,0,5,0,0,0,0,6.8,connor metcalfe,1999-11-05,Otra liga
+Mohamed Toure,Australia,Norwich City FC,11,FWD,4.02,3,166,0,0,4,0,0,0,0,6.43,mohamed toure,2006-12-31,Serie A
+Ajdin Hrustic,Australia,SC Heracles Almelo,37,FWD,0.6,2,78,0,0,3,0,0,0,0,6.8,ajdin hrustic,1996-07-05,Otra liga
+Awer Bul Mabil,Australia,CD Castellón,38,FWD,1.3,1,29,0,0,1,0,0,0,0,7.2,awer mabil,1995-09-15,Otra liga
+Paul David Izzo,Australia,Randers FC,4,GK,0.5,0,0,0,0,0,0,0,0,0,,paul izzo,1995-01-06,Otra liga
+Aiden Connor Oneill,Australia,New York City FC,32,MID,6.27,4,361,0,0,2,0,0,0,0,6.95,aiden oneill,,Otra liga
+Cameron Peter Devlin,Australia,Heart Of Midlothian FC,5,MID,2.0,0,0,0,0,0,0,0,0,0,,cameron devlin,1998-06-07,Otra liga
+Kai Clifton Trewin,Australia,New York City FC,6,DEF,1.8,1,74,0,0,1,0,0,0,0,6.3,kai trewin,2001-05-18,Otra liga
+Aziz Behich,Australia,Melbourne City FC,85,DEF,0.25,3,217,0,0,1,0,0,0,0,6.63,aziz behich,1990-12-16,Otra liga
+Nestory Irankunda,Australia,Watford FC,16,FWD,8.0,4,263,1,0,6,0,0,0,0,6.8,nestory irankunda,,Otra liga
+Patrick Thomas Beach,Australia,Melbourne City FC,3,GK,1.0,4,389,0,0,0,0,0,11,3,7.45,patrick beach,2003-08-06,Ligue 1
+Harry James Souttar,Australia,Leicester City FC,39,DEF,6.0,4,390,0,0,1,1,0,0,0,7.0,harry souttar,1998-10-22,Otra liga
+Cristian Volpato,Australia,US Sassuolo,1,FWD,10.0,3,161,0,0,4,0,0,0,0,6.63,cristian volpato,2003-11-15,Otra liga
+Cameron Robert Burgess,Australia,Swansea City AFC,28,DEF,1.5,2,136,1,0,0,0,0,0,0,6.4,cameron burgess,1995-10-21,Otra liga
+Jackson Alexander Irvine,Australia,FC St. Pauli,83,MID,1.0,4,223,0,0,3,1,0,0,0,7.0,jackson irvine,1993-03-07,Otra liga
+Nishan Matthew Velupillay,Australia,Melbourne Victory FC,8,FWD,0.65,2,75,0,0,0,0,0,0,0,6.25,nishan velupillay,2001-05-07,Otra liga
+Paul Michael Junior Okon-Engstler,Australia,Sydney FC,7,MID,1.2,4,196,0,1,0,0,0,0,0,6.9,paul okon-engstler,2005-01-24,Bundesliga
+Lucas Herrington,Australia,Colorado Rapids,4,DEF,4.5,2,210,0,0,0,0,0,0,0,6.5,lucas herrington,2007-09-05,Premier League
+Tete Owen Yengi,Australia,FC Machida Zelvia,2,FWD,0.45,2,22,0,0,1,0,0,0,0,6.55,tete yengi,2000-11-28,Otra liga
+Fehmi Mert Gunok,Türkiye,Fenerbahçe SK,37,GK,0.5,0,0,0,0,0,0,0,0,0,,fehmi gunok,,Otra liga
+Mehmet Zeki Celik,Türkiye,AS Roma,62,DEF,14.0,2,164,0,0,1,0,0,0,0,6.9,mehmet celik,,Otra liga
+Merih Demiral,Türkiye,Al Ahli FC,64,DEF,12.0,2,180,0,0,6,0,0,0,0,6.7,merih demiral,1998-03-05,Otra liga
+Ça ğ lar Soyuncu,Türkiye,Fenerbahçe SK,60,DEF,14.81,1,6,0,0,0,0,0,0,0,6.9,ca soyuncu,,Otra liga
+Salih Ozcan,Türkiye,Borussia Dortmund,31,MID,3.5,2,100,0,0,0,0,0,0,0,7.0,salih ozcan,1998-01-11,Otra liga
+Orkun Kokcu,Türkiye,Be ş ikta ş  JK,51,MID,25.0,3,154,1,0,3,0,0,0,0,6.27,orkun kokcu,2000-12-29,Otra liga
+Muhammed Kerem Akturkoglu,Türkiye,Fenerbahçe SK,53,FWD,20.0,2,131,0,0,3,0,0,0,0,6.1,muhammed akturkoglu,1998-10-21,Otra liga
+Arda Guler,Türkiye,Real Madrid C. F.,31,FWD,90.0,3,270,1,0,12,0,0,0,0,7.6,arda guler,2005-02-25,LaLiga
+Deniz Daniel Gul,Türkiye,FC Porto,9,FWD,5.0,2,35,0,0,2,0,0,0,0,6.3,deniz gul,2004-07-02,Otra liga
+Hakan Calhanoglu,Türkiye,FC Internazionale Milano,107,MID,16.0,2,180,0,0,11,0,0,0,0,7.4,hakan calhanoglu,1994-02-08,Serie A
+Kenan Yildiz,Türkiye,Juventus FC,29,FWD,75.0,3,218,0,0,14,0,0,0,0,7.1,kenan yildiz,,Otra liga
+Altay Bayindir,Türkiye,Manchester United FC,12,GK,5.0,0,0,0,0,0,0,0,0,0,,altay bayindir,,Otra liga
+Evren Eren Elmali,Türkiye,Galatasaray SK,23,DEF,5.0,2,110,0,1,0,1,0,0,0,7.1,evren elmali,,Otra liga
+Abdülker Bardakci,Türkiye,Galatasaray SK,28,DEF,4.75,3,266,0,0,3,0,0,0,0,7.17,abdulker bardakci,,Otra liga
+Ozan Muhammed Kabak,Türkiye,TSG Hoffenheim,30,DEF,15.0,1,90,0,0,1,0,0,0,0,6.58,ozan kabak,2000-03-25,Bundesliga
+Ismailİsma Yuksek,Türkiye,Fenerbahçe SK,33,MID,8.51,2,140,0,0,5,0,0,0,0,7.2,ismailisma yuksek,,Otra liga
+Can İrfan Kahveci,Türkiye,Kasımpa ş a SK,47,FWD,11.19,3,101,0,0,2,0,0,0,0,6.59,can kahveci,,Otra liga
+Mert Muldur,Türkiye,Fenerbahçe SK,46,DEF,7.0,0,0,0,0,0,0,0,0,0,,mert muldur,1999-04-03,Otra liga
+Yunus Akgun,Türkiye,Galatasaray SK,20,FWD,18.0,2,88,0,0,0,1,0,0,0,6.4,yunus akgun,2000-07-07,Otra liga
+Ferdi Erenay Kadioglu,Türkiye,Brighton & Hove Albion FC,31,DEF,35.0,2,160,0,0,1,0,0,0,0,6.65,ferdi kadioglu,,Otra liga
+Barı ş Alper Yilmaz,Türkiye,Galatasaray SK,36,FWD,18.2,3,180,0,0,2,0,0,0,0,6.77,barı yilmaz,,Otra liga
+Kaan Ayhan,Türkiye,Galatasaray SK,73,MID,1.5,1,2,1,0,1,0,0,0,0,7.6,kaan ayhan,1994-11-10,Otra liga
+Ugurcan Cakir,Türkiye,Galatasaray SK,40,GK,15.0,3,270,0,0,0,0,0,7,5,6.5,ugurcan cakir,,Otra liga
+Oguz Aydin,Türkiye,Fenerbahçe SK,11,FWD,7.0,1,90,0,0,0,0,0,0,0,7.0,oguz aydin,2000-10-27,Otra liga
+Samet Akaydin,Türkiye,Çaykur Rizespor,19,DEF,1.2,0,0,0,0,0,0,0,0,0,,samet akaydin,,Otra liga
+Can Yılmaz Uzun,Türkiye,Eintracht Frankfurt,6,FWD,45.0,2,36,0,1,4,0,0,0,0,6.75,can uzun,2005-11-11,Bundesliga
+Manuel Peter Neuer,Germany,FC Bayern München,125,GK,4.0,4,390,0,0,0,0,0,8,5,6.95,manuel neuer,1986-03-27,Bundesliga
+Antonio Ruediger,Germany,Real Madrid C. F.,83,DEF,16.68,4,262,0,0,1,1,0,0,0,6.88,antonio ruediger,,Otra liga
+Waldemar Anton,Germany,Borussia Dortmund,14,DEF,18.0,2,48,0,0,1,0,0,0,0,6.9,waldemar anton,1996-07-20,Bundesliga
+Jonathan Glao Tah,Germany,FC Bayern München,48,DEF,28.0,4,372,0,0,1,0,0,0,0,6.93,jonathan tah,1996-02-11,Bundesliga
+Aleksandar Pavlovic,Germany,FC Bayern München,12,MID,90.0,4,275,0,0,4,1,0,0,0,6.73,aleksandar pavlovic,2004-05-03,Bundesliga
+Joshua Walter Kimmich,Germany,FC Bayern München,111,DEF,35.0,4,353,0,2,5,0,0,0,0,7.55,joshua kimmich,1995-02-08,Bundesliga
+Kai Lukas Havertz,Germany,Arsenal FC,59,FWD,55.0,4,355,3,0,12,1,0,0,0,7.35,kai havertz,1999-06-11,Premier League
+Leon Christoph Goretzka,Germany,FC Bayern München,71,MID,12.0,3,97,0,0,2,0,0,0,0,6.77,leon goretzka,1995-02-06,Premier League
+Jamie Jaleel Jeremy Leweling,Germany,VfB Stuttgart,5,MID,40.0,1,30,0,0,1,0,0,0,0,6.6,jamie leweling,2001-02-26,Bundesliga
+Jamal Musiala,Germany,FC Bayern München,43,MID,100.0,4,271,1,0,6,1,0,0,0,7.18,jamal musiala,2003-02-26,Bundesliga
+Nick Woltemade,Germany,Newcastle United FC,11,FWD,55.0,1,32,0,0,2,0,0,0,0,6.2,nick woltemade,2002-02-14,Serie A
+Oliver Baumann,Germany,TSG Hoffenheim,13,GK,2.5,0,0,0,0,0,0,0,0,0,,oliver baumann,1990-06-02,Bundesliga
+Pascal Alexander GROß GROß Gross,Germany,Brighton & Hove Albion FC,18,MID,23.59,1,17,0,0,1,0,0,0,0,6.4,pascal gross,,Otra liga
+Maximilian Beier,Germany,Borussia Dortmund,9,FWD,40.0,1,26,0,0,0,0,0,0,0,6.5,maximilian beier,2002-10-17,Bundesliga
+Nico Cédric Schlotterbeck,Germany,Borussia Dortmund,28,DEF,37.74,2,136,1,0,2,0,0,0,0,7.5,nico schlotterbeck,1999-12-01,Bundesliga
+Angelo Nicolas Stiller,Germany,VfB Stuttgart,8,MID,45.0,1,44,0,0,0,0,0,0,0,6.8,angelo stiller,2001-04-04,Bundesliga
+Florian Richard Wirtz,Germany,Liverpool FC,42,MID,100.0,4,363,0,3,10,0,0,0,0,7.63,florian wirtz,2003-05-03,Premier League
+Nathaniel Christopher Brown,Germany,Eintracht Frankfurt,6,DEF,40.0,3,282,1,1,3,0,0,0,0,7.3,nathaniel brown,2003-06-16,Bundesliga
+Leroy Aziz Sane,Germany,Galatasaray SK,77,MID,20.0,4,328,1,0,6,0,0,0,0,6.63,leroy sane,1996-01-11,Otra liga
+Nadiem Amiri,Germany,1. FSV Mainz 05,11,MID,17.0,2,40,0,1,2,0,0,0,0,7.1,nadiem amiri,1996-10-27,Bundesliga
+Alexander Nuebel,Germany,VfB Stuttgart,3,GK,21.97,0,0,0,0,0,0,0,0,0,,alexander nuebel,,Otra liga
+David Raum,Germany,RB Leipzig,38,DEF,25.0,2,108,0,0,1,0,0,0,0,6.75,david raum,1998-04-22,Bundesliga
+Felix Kalu Nmecha,Germany,Borussia Dortmund,9,MID,50.0,4,272,1,1,8,0,0,0,0,7.05,felix nmecha,2000-10-10,Bundesliga
+Malick Thiaw,Germany,Newcastle United FC,5,DEF,45.0,2,40,0,0,0,0,0,0,0,6.65,malick thiaw,2001-08-08,Premier League
+Forzan Assan Ouedraogo,Germany,RB Leipzig,1,MID,37.74,0,0,0,0,0,0,0,0,0,,forzan ouedraogo,,Otra liga
+Deniz Undav,Germany,VfB Stuttgart,10,FWD,22.0,4,149,3,2,6,0,0,0,0,7.43,deniz undav,1996-07-19,Bundesliga
+Eloy Victor Room,Curaçao,Miami FC,73,GK,0.2,3,270,0,0,0,0,0,25,9,7.2,eloy room,1989-02-06,Otra liga
+Shurandy Ruggerio Sambo,Curaçao,Sparta Rotterdam,8,DEF,1.3,1,1,0,0,0,0,0,0,0,6.52,shurandy sambo,2001-08-19,Otra liga
+Juriën Godfried Juan Gaari,Curaçao,Abha Club,60,DEF,0.45,2,167,0,0,1,1,0,0,0,6.64,jurien gaari,1993-12-23,Otra liga
+Róshón Felix Romar Jordan Van Eijma,Curaçao,RKC Waalwijk,28,DEF,0.38,1,15,0,0,1,0,0,0,0,6.53,roshon eijma,1998-06-09,Otra liga
+Sherel Constancio Floranus,Curaçao,PEC Zwolle,28,DEF,0.8,3,270,0,0,2,0,0,0,0,6.6,sherel floranus,,Otra liga
+Godfried Roemeratoe,Curaçao,RKC Waalwijk,29,MID,0.4,1,7,0,0,0,0,0,0,0,6.7,godfried roemeratoe,1999-08-19,Otra liga
+Juninho Gracielo Bacuna,Curaçao,FC Volendam,51,MID,1.7,3,255,0,0,5,2,0,0,0,6.57,juninho bacuna,1997-08-07,Otra liga
+Livano Shyron Liomar Comenencia,Curaçao,FC Zürich,21,MID,0.5,3,234,1,0,5,1,0,0,0,6.9,livano comenencia,2004-02-03,Otra liga
+Jürgen Leonardo Locadia,Curaçao,Miami FC,14,FWD,1.8,3,238,0,0,1,0,0,0,0,6.47,jurgen locadia,1993-11-07,Otra liga
+Leandro Jones Johan Bacuna,Curaçao,I ğ dır FK,73,MID,0.9,3,270,0,0,6,1,0,0,0,6.63,leandro bacuna,1991-08-21,Otra liga
+Jeremy Cornelis Jacobus Antonisse,Curaçao,AE Kifisia FC,28,FWD,0.8,2,73,0,0,2,0,0,0,0,6.57,jeremy antonisse,2002-03-29,Otra liga
+Juniffer Naigelino Hansen,Curaçao,Middlesbrough FC,7,FWD,2.71,1,46,0,0,2,0,0,0,0,6.55,juniffer hansen,,Otra liga
+Tyrese Yurvencey Noslin,Curaçao,SC Telstar,7,FWD,0.75,1,13,0,0,0,0,0,0,0,6.8,tyrese noslin,2002-09-11,Otra liga
+Kenji Joël Gorre,Curaçao,Maccabi Haifa FC,38,FWD,1.43,1,15,0,0,0,0,0,0,0,6.4,kenji gorre,1994-09-29,Otra liga
+Jainel Archenir Martha,Curaçao,Rotherham United FC,9,MID,4.61,0,0,0,0,0,0,0,0,0,,jainel martha,,Otra liga
+Jearl Erwin Margaritha,Curaçao,SK Beveren,23,FWD,1.5,2,40,0,0,1,0,0,0,0,6.35,jearl margaritha,2000-04-10,Otra liga
+Brandley Mack-Olien Kuwas,Curaçao,FC Volendam,36,FWD,0.25,1,1,0,0,0,0,0,0,0,6.52,brandley kuwas,1992-09-19,Otra liga
+Armando Maria Obispo,Curaçao,PSV Eindhoven,7,DEF,4.0,3,270,0,0,0,0,0,0,0,6.4,armando obispo,1999-03-05,Otra liga
+Gervane Zjandric Adonnis Kastaneer,Curaçao,Terengganu FC,30,FWD,1.43,3,28,0,0,2,2,0,0,0,6.55,gervane kastaneer,1996-06-09,Otra liga
+Joshua Benjamin Brenet,Curaçao,Kayserispor,18,DEF,1.0,2,180,0,0,0,0,0,0,0,6.85,joshua brenet,1994-03-20,Otra liga
+Tahith Jose Girigorio Djorkaef Chong,Curaçao,Shefield United FC,7,MID,1.43,3,247,0,0,2,0,0,0,0,6.69,tahith chong,1999-12-04,Otra liga
+Kevin Antonio Felida,Curaçao,FC Den Bosch,19,MID,0.35,0,0,0,0,0,0,0,0,0,,kevin felida,1999-11-11,Otra liga
+Riechedly Guillermo Bazoer,Curaçao,Konyaspor,6,DEF,1.43,1,90,0,0,0,0,0,0,0,5.3,riechedly bazoer,1996-10-12,Otra liga
+Deveron Lenny Fonville,Curaçao,NEC Nijmegen,3,DEF,1.5,3,242,0,0,0,0,0,0,0,6.13,deveron fonville,2003-05-16,Otra liga
+Tyrick Jeremy Bodak,Curaçao,SC Telstar,4,GK,0.02,0,0,0,0,0,0,0,0,0,,tyrick bodak,2002-02-15,Otra liga
+Trevor Irving Doornbusch,Curaçao,VVV Venlo,8,GK,5.65,0,0,0,0,0,0,0,0,0,,trevor doornbusch,1999-07-06,Otra liga
+Yahia Fofana,Côte d'Ivoire,Çaykur Rizespor,37,GK,5.0,4,360,0,0,0,0,0,12,4,7.15,yahia fofana,2000-08-21,Otra liga
+Ousmane Diomande,Côte d'Ivoire,Sporting CP,16,DEF,18.11,1,90,0,0,0,0,0,0,0,7.3,ousmane diomande,2003-12-04,Otra liga
+N'clomande Ghislain Konan,Côte d'Ivoire,Gil Vicente FC,55,DEF,3.0,3,270,0,0,4,0,0,0,0,6.8,n'clomande konan,,Otra liga
+Jean Michael Seri,Côte d'Ivoire,NK Maribor,65,MID,1.5,1,13,0,0,0,0,0,0,0,6.8,jean seri,1991-07-19,Otra liga
+Wilfried Stephane Singo,Côte d'Ivoire,Galatasaray SK,36,DEF,23.0,2,172,0,1,2,0,0,0,0,7.15,wilfried singo,2000-12-25,Otra liga
+Seko Mohamed Fofana,Côte d'Ivoire,FC Porto,33,MID,8.0,2,92,0,0,5,1,0,0,0,6.5,seko fofana,1995-05-07,Otra liga
+Odilon Dorgeless Kossounou,Côte d'Ivoire,Atalanta Bergamo,37,DEF,10.69,4,271,0,0,0,0,0,0,0,6.75,odilon kossounou,2001-01-04,Serie A
+Franck Yannick Kessie,Côte d'Ivoire,Al Ahli FC,105,MID,12.0,4,347,1,0,4,1,0,0,0,6.83,franck kessie,1996-12-19,Serie A
+Ange-Yoan Laurent Bonny,Côte d'Ivoire,FC Internazionale Milano,2,FWD,35.0,4,236,0,0,1,0,0,0,0,6.4,ange-yoan bonny,2003-10-25,Serie A
+Simon Adingra,Côte d'Ivoire,AS Monaco,29,FWD,22.0,1,15,0,0,0,0,0,0,0,6.4,simon adingra,2002-01-01,Otra liga
+Yan Diomande,Côte d'Ivoire,RB Leipzig,11,FWD,90.0,4,332,0,1,4,0,0,0,0,7.53,yan diomande,2006-11-14,LaLiga
+Elye Delmas Wahi,Côte d'Ivoire,OGC Nice,3,FWD,5.94,3,109,0,0,3,0,0,0,0,6.3,elye wahi,,Otra liga
+Christopher Tea Domoraud Operi,Côte d'Ivoire,Ba ş ak ş ehir FK,12,DEF,4.0,1,90,0,0,0,0,0,0,0,7.0,christopher operi,1997-04-29,Otra liga
+Oumar Diakite,Côte d'Ivoire,Cercle Brugge,29,FWD,5.0,2,26,0,0,0,0,0,0,0,6.55,oumar diakite,2003-12-20,Otra liga
+Amad Diallo,Côte d'Ivoire,Manchester United FC,20,FWD,45.0,4,185,2,0,8,0,0,0,0,7.78,amad diallo,2002-07-11,Premier League
+Mohamed Kone,Côte d'Ivoire,Sporting Charleroi,0,GK,2.0,0,0,0,0,0,0,0,0,0,,mohamed kone,2002-03-07,Otra liga
+Guela Maho-Lewis Doue,Côte d'Ivoire,RC Strasbourg,21,DEF,20.0,4,277,0,0,1,1,0,0,0,6.72,guela doue,2002-10-17,Otra liga
+Ibrahim Sangare,Côte d'Ivoire,Nottingham Forest FC,56,MID,20.0,4,268,0,0,1,0,0,0,0,7.4,ibrahim sangare,1997-12-02,Premier League
+Nicolas Pepe,Côte d'Ivoire,Villarreal CF,57,FWD,6.0,4,236,2,0,6,1,0,0,0,7.08,nicolas pepe,1995-05-29,LaLiga
+Emmanuel Elysee Djedje Agbadou,Côte d'Ivoire,Be ş ikta ş  JK,22,DEF,3.64,3,270,0,0,1,0,0,0,0,6.71,emmanuel agbadou,1997-06-17,Otra liga
+Obite Evan Ndicka,Côte d'Ivoire,AS Roma,29,DEF,35.0,0,0,0,0,0,0,0,0,0,,obite ndicka,,Otra liga
+Evann Ludovic Vidjannagni Guessand,Côte d'Ivoire,Crystal Palace FC,21,FWD,25.0,2,16,0,0,2,0,0,0,0,6.53,evann guessand,2001-07-01,Premier League
+Alban-Marc Lafont,Côte d'Ivoire,Panathinaikos FC,4,GK,3.0,0,0,0,0,0,0,0,0,0,,alban-marc lafont,,Otra liga
+Bazoumana Toure,Côte d'Ivoire,TSG Hoffenheim,7,FWD,40.0,3,80,0,0,0,0,0,0,0,6.5,bazoumana toure,2006-03-02,Premier League
+Parfait Guiagon,Côte d'Ivoire,Sporting Charleroi,5,MID,5.0,0,0,0,0,0,0,0,0,0,,parfait guiagon,2001-02-22,Otra liga
+Christ Ravynel Inao Oulai,Côte d'Ivoire,Trabzonspor,10,MID,23.0,4,207,0,0,2,0,0,0,0,7.08,christ oulai,2006-04-06,Serie A
+Hernán Ismael Galindez,Ecuador,CA Huracán,36,GK,0.3,4,360,0,0,0,0,0,25,4,7.13,hernan galindez,1987-03-30,Otra liga
+Félix Eduardo Torres,Ecuador,SC Internacional,49,DEF,13.32,1,5,0,0,0,0,0,0,0,6.7,felix torres,1997-01-11,Otra liga
+Piero Martin Hincapie,Ecuador,Arsenal FC,53,DEF,7.46,4,341,0,0,3,1,1,0,0,6.63,piero hincapie,2002-01-09,Premier League
+Joel Leandro Ordonez,Ecuador,Club Brugge,18,DEF,10.21,3,226,0,0,2,0,0,0,0,6.53,joel ordonez,2004-04-21,Otra liga
+Jordy Jose Alcivar,Ecuador,Independiente Del Valle,11,MID,5.6,1,46,0,0,1,1,0,0,0,6.6,jordy alcivar,1999-08-05,Otra liga
+Willian Joel Pacho,Ecuador,Paris Saint-Germain,35,DEF,14.16,4,360,0,0,1,0,0,0,0,6.85,willian pacho,,Otra liga
+Pervis Josue Estupinan,Ecuador,AC Milan,54,DEF,12.18,2,90,0,0,0,0,0,0,0,6.7,pervis estupinan,1998-01-21,Serie A
+Anthony Lenin Valencia,Ecuador,Royal Antwerp FC,3,MID,10.51,0,0,0,0,0,0,0,0,0,,anthony valencia,2003-07-21,Otra liga
+John Yeboah,Ecuador,Venezia FC,23,FWD,6.32,4,315,0,0,8,0,0,0,0,7.03,john yeboah,2000-06-23,Serie A
+Ray Kendry Paez,Ecuador,CA River Plate,26,MID,9.97,1,11,0,0,0,1,0,0,0,6.8,ray paez,2007-05-04,Otra liga
+Kevin Jose Rodriguez,Ecuador,Royale Union Saint-Gilloise,32,FWD,6.05,4,114,0,0,6,0,0,0,0,6.6,kevin rodriguez,2005-10-29,Otra liga
+Wellington Moisés Ramirez,Ecuador,AE Kifisia FC,7,GK,13.66,0,0,0,0,0,0,0,0,0,,wellington ramirez,,Otra liga
+Enner Remberto Valencia,Ecuador,CF Pachuca,106,FWD,10.21,4,290,0,0,10,0,0,0,0,6.5,enner valencia,1989-11-04,Otra liga
+Alan Steve Minda,Ecuador,Atlético Mineiro,21,MID,10.96,1,56,0,0,2,0,0,0,0,6.2,alan minda,2003-05-14,Otra liga
+Pedro Jeampierre Vite,Ecuador,Pumas UNAM,18,MID,13.0,4,360,0,1,4,0,0,0,0,7.43,pedro vite,2002-03-09,Otra liga
+Jordy Josue Caicedo,Ecuador,CA Huracán,20,FWD,12.75,3,17,0,0,1,0,0,0,0,6.3,jordy caicedo,1997-11-18,Otra liga
+Ángelo Smit Preciado,Ecuador,Atlético Mineiro,57,DEF,5.53,4,105,0,0,0,0,0,0,0,6.45,angelo preciado,1998-02-18,Otra liga
+Denil Daniel Castillo,Ecuador,FC Midtjylland,5,MID,4.41,0,0,0,0,0,0,0,0,0,,denil castillo,2004-03-24,Otra liga
+Gonzalo Jordy Plata,Ecuador,CR Flamengo,51,FWD,10.18,4,360,1,0,8,1,0,0,0,6.83,gonzalo plata,2000-11-01,Otra liga
+Nilson David Angulo,Ecuador,Sunderland AFC,15,FWD,8.66,4,217,1,0,2,0,0,0,0,6.93,nilson angulo,2003-06-19,Premier League
+Alan Steven Franco,Ecuador,Atlético Mineiro,59,MID,6.24,4,255,0,0,0,2,0,0,0,6.73,alan franco,1998-08-21,Otra liga
+Gonzalo Roberto Valle,Ecuador,LDU Quito,4,GK,14.38,0,0,0,0,0,0,0,0,0,,gonzalo valle,1996-02-28,Otra liga
+Moisés Isaac Caicedo,Ecuador,Chelsea FC,62,MID,14.35,4,360,0,1,4,1,0,0,0,7.5,moises caicedo,2001-11-02,Premier League
+Jeremy Alberto Arevalo,Ecuador,VfB Stuttgart,4,FWD,15.94,0,0,0,0,0,0,0,0,0,,jeremy arevalo,,Otra liga
+Jackson Gabriel Porozo,Ecuador,Club Tijuana,10,DEF,11.73,1,28,0,0,0,1,0,0,0,6.1,jackson porozo,2000-08-04,Otra liga
+Yaimar Abel Medina,Ecuador,KRC Genk,6,DEF,16.48,1,44,0,0,1,0,0,0,0,6.6,yaimar medina,2004-11-05,Otra liga
+Bart Verbruggen,Netherlands,Brighton & Hove Albion FC,30,GK,40.0,4,390,0,0,0,0,0,12,5,7.28,bart verbruggen,2002-08-18,Premier League
+Lutsharel Emiliano Geertruida,Netherlands,Sunderland AFC,21,DEF,20.0,0,0,0,0,0,0,0,0,0,,lutsharel geertruida,2000-07-18,Otra liga
+Marten Elco De Roon,Netherlands,Atalanta Bergamo,43,MID,3.2,1,10,0,0,0,0,0,0,0,6.6,marten roon,1991-03-29,Serie A
+Virgil Van Dijk,Netherlands,Liverpool FC,93,DEF,15.0,4,390,1,0,2,0,0,0,0,7.45,virgil dijk,1991-07-08,Premier League
+Nathan Benjamin Ake,Netherlands,Manchester City FC,60,DEF,12.0,3,170,0,0,1,1,0,0,0,6.53,nathan ake,1995-02-18,Otra liga
+Paul Jan-Paul Van Hecke,Netherlands,Brighton & Hove Albion FC,13,DEF,40.93,4,390,1,0,3,0,0,0,0,7.65,paul hecke,,Otra liga
+Justin Dean Kluivert,Netherlands,AFC Bournemouth,12,MID,25.0,2,25,0,0,0,0,0,0,0,6.4,justin kluivert,1999-05-05,Premier League
+Ryan Jiro Gravenberch,Netherlands,Liverpool FC,28,MID,80.0,4,347,0,2,5,0,0,0,0,6.78,ryan gravenberch,2002-05-16,Premier League
+Wout François Maria Weghorst,Netherlands,AFC Ajax,52,FWD,30.53,1,49,0,0,0,0,0,0,0,7.5,wout weghorst,1992-08-07,Otra liga
+Memphis Depay,Netherlands,SC Corinthians,110,FWD,7.0,3,51,0,1,0,1,0,0,0,6.43,memphis depay,1994-02-13,Otra liga
+Cody Mathès Gakpo,Netherlands,Liverpool FC,51,FWD,60.0,4,372,3,1,10,0,0,0,0,7.55,cody gakpo,1999-05-07,Premier League
+Mats Henrik Berne Wieffer,Netherlands,Brighton & Hove Albion FC,15,DEF,25.0,0,0,0,0,0,0,0,0,0,,mats wieffer,1999-11-16,Premier League
+Robin Gerardus Petrus Roefs,Netherlands,Sunderland AFC,1,GK,28.0,0,0,0,0,0,0,0,0,0,,robin roefs,2003-01-17,Premier League
+Tijjani Martinus Jan Reijnders,Netherlands,Manchester City FC,33,MID,50.0,3,201,0,0,4,0,0,0,0,6.63,tijjani reijnders,1998-07-29,Otra liga
+Micky Van De Ven,Netherlands,Tottenham Hotspur FC,22,DEF,50.0,3,266,0,0,3,1,0,0,0,6.6,micky ven,,Otra liga
+Guus Berend Til,Netherlands,PSV Eindhoven,7,MID,15.0,1,31,0,0,0,0,0,0,0,6.6,guus til,1997-12-22,Otra liga
+Noa Noëll Lang,Netherlands,Galatasaray SK,15,FWD,22.0,2,7,0,0,0,0,0,0,0,6.6,noa lang,1999-06-17,Serie A
+Donyell Malen,Netherlands,AS Roma,54,FWD,45.0,3,188,0,0,4,0,0,0,0,6.67,donyell malen,1999-01-19,Serie A
+Brian Ebenezer Adjei Brobbey,Netherlands,Sunderland AFC,13,FWD,30.0,4,225,3,0,4,0,0,0,0,7.23,brian brobbey,2002-02-01,Premier League
+Teun Koopmeiners,Netherlands,Juventus FC,29,MID,29.09,4,118,0,0,2,0,0,0,0,6.78,teun koopmeiners,1998-02-28,Serie A
+Frenkie De Jong,Netherlands,FC Barcelona,67,MID,35.0,4,331,0,0,1,0,0,0,0,7.13,frenkie jong,1997-05-12,LaLiga
+Denzel Justus Morris Dumfries,Netherlands,FC Internazionale Milano,73,DEF,25.0,4,390,0,2,5,0,0,0,0,7.0,denzel dumfries,1996-04-18,LaLiga
+Mark Maria Hubertus Flekken,Netherlands,Bayer 04 Leverkusen,12,GK,6.0,0,0,0,0,0,0,0,0,0,,mark flekken,1993-06-13,Bundesliga
+Crysencio Jilbert Sylverio Cir Summerville,Netherlands,West Ham United FC,3,FWD,35.0,4,252,2,2,2,1,0,0,0,7.48,crysencio summerville,2001-10-30,Otra liga
+Jorrel Evan Hato,Netherlands,Chelsea FC,8,DEF,40.0,1,34,0,0,0,0,0,0,0,6.5,jorrel hato,2006-03-07,Premier League
+Quinten Ryan Crispito Timber,Netherlands,Olympique Marseille,12,MID,25.0,2,54,0,0,0,0,0,0,0,6.4,quinten timber,2001-06-17,Premier League
+Zion Suzuki,Japan,Parma,26,GK,20.0,4,360,0,0,0,0,0,11,5,7.2,zion suzuki,2002-08-21,Premier League
+Yukinari Sugawara,Japan,SV Werder Bremen,23,DEF,5.5,4,145,0,0,2,0,0,0,0,6.68,yukinari sugawara,2000-06-28,Serie A
+Shogo Taniguchi,Japan,Sint-Truiden VV,40,DEF,0.75,3,231,0,0,0,1,0,0,0,6.63,shogo taniguchi,1991-07-15,Otra liga
+Kou Itakura,Japan,AFC Ajax,41,DEF,8.0,2,129,0,0,0,0,0,0,0,7.45,kou itakura,,Otra liga
+Yuto Nagatomo,Japan,FC Tokyo,145,DEF,0.1,1,15,0,0,0,0,0,0,0,6.9,yuto nagatomo,1986-09-12,Otra liga
+Shuto Machino,Japan,Borussia Mönchengladbach,14,FWD,4.0,1,12,0,0,0,0,0,0,0,6.4,shuto machino,2002-12-14,Bundesliga
+Ao Tanaka,Japan,Leeds United FC,38,MID,13.0,3,192,0,0,2,0,0,0,0,6.93,ao tanaka,1998-09-10,Premier League
+Takefusa Kubo,Japan,Real Sociedad,50,MID,20.0,1,75,0,1,1,0,0,0,0,6.7,takefusa kubo,2001-06-04,LaLiga
+Keisuke Goto,Japan,Sint-Truiden VV,4,FWD,10.0,1,6,0,0,0,0,0,0,0,6.8,keisuke goto,2005-06-03,Bundesliga
+Ritsu Doan,Japan,Eintracht Frankfurt,67,MID,17.0,4,281,0,0,1,0,0,0,0,6.58,ritsu doan,1998-06-16,Bundesliga
+Daizen Maeda,Japan,Celtic FC,29,MID,10.41,3,246,1,0,2,0,0,0,0,7.0,daizen maeda,1997-10-20,Premier League
+Keisuke Osako,Japan,Sanfrecce Hiroshima,11,GK,2.0,0,0,0,0,0,0,0,0,0,,keisuke osako,1999-07-28,Otra liga
+Keito Nakamura,Japan,Stade Reims,27,MID,10.0,4,309,1,2,5,0,0,0,0,7.2,keito nakamura,2000-07-28,Otra liga
+Junya Ito,Japan,KRC Genk,70,MID,3.0,4,216,1,0,3,0,0,0,0,6.75,junya ito,1993-03-09,Otra liga
+Daichi Kamada,Japan,Crystal Palace FC,50,MID,10.0,4,332,2,0,3,1,0,0,0,6.8,daichi kamada,1996-08-05,Premier League
+Tsuyoshi Watanabe,Japan,Feyenoord Rotterdam,13,DEF,10.0,2,90,0,0,0,0,0,0,0,6.65,tsuyoshi watanabe,1997-02-05,Otra liga
+Yuito Suzuki,Japan,SC Freiburg,6,MID,24.0,1,12,0,0,0,0,0,0,0,6.6,yuito suzuki,2001-10-25,Bundesliga
+Ayase Ueda,Japan,Feyenoord Rotterdam,41,FWD,17.0,4,324,2,1,9,0,0,0,0,7.15,ayase ueda,1998-08-28,Ligue 1
+Koki Ogawa,Japan,NEC Nijmegen,16,FWD,2.0,3,40,0,1,3,0,0,0,0,6.45,koki ogawa,1997-08-08,Otra liga
+Ayumu Seko,Japan,Le Havre AC,14,DEF,5.0,2,87,0,0,0,0,0,0,0,6.55,ayumu seko,2000-06-07,Ligue 1
+Hiroki Ito,Japan,FC Bayern München,26,DEF,18.0,4,360,0,0,1,0,0,0,0,6.7,hiroki ito,1999-05-12,Bundesliga
+Takehiro Tomiyasu,Japan,AFC Ajax,44,DEF,5.0,3,183,0,0,1,0,0,0,0,7.27,takehiro tomiyasu,1998-11-05,Premier League
+Tomoki Hayakawa,Japan,Kashima Antlers,4,GK,2.0,0,0,0,0,0,0,0,0,0,,tomoki hayakawa,1999-03-03,Otra liga
+Kaishu Sano,Japan,1. FSV Mainz 05,15,MID,40.0,3,270,1,1,1,1,0,0,0,7.2,kaishu sano,2000-12-30,Bundesliga
+Junnosuke Suzuki,Japan,FC København,6,DEF,3.5,2,40,0,0,0,1,0,0,0,6.5,junnosuke suzuki,2003-07-12,Otra liga
+Kento Shiogai,Japan,VfL Wolfsburg,3,FWD,10.41,1,6,0,0,0,0,0,0,0,6.5,kento shiogai,2005-03-26,Otra liga
+Jacob Mikael Widell Zetterstrom,Sweden,Derby County FC,3,GK,2.5,2,180,0,0,0,0,0,13,4,7.65,jacob zetterstrom,1998-07-11,Otra liga
+Gustaf Johan Lagerbielke,Sweden,SC Braga,12,DEF,10.0,4,360,0,0,3,0,0,0,0,6.48,gustaf lagerbielke,2000-04-10,Otra liga
+Victor Jörgen Lindelof,Sweden,Aston Villa FC,77,DEF,7.45,4,357,0,0,2,0,0,0,0,6.28,victor lindelof,,Otra liga
+Isak Malcolm Kwaku Hien,Sweden,Atalanta Bergamo,30,DEF,22.0,3,217,0,0,0,1,0,0,0,6.4,isak hien,1999-01-13,Serie A
+Gabriel Johan Gudmundsson,Sweden,Leeds United FC,25,DEF,20.0,4,332,0,0,0,1,0,0,0,6.75,gabriel gudmundsson,1999-04-29,Premier League
+Herman Nils Johansson,Sweden,FC Dallas,3,DEF,1.8,0,0,0,0,0,0,0,0,0,,herman johansson,1997-10-16,Otra liga
+Lucas Erik Holger Bergvall,Sweden,Tottenham Hotspur FC,11,MID,35.0,4,179,0,1,2,1,0,0,0,6.6,lucas bergvall,2006-02-02,Premier League
+Daniel Jonathan Svensson,Sweden,Borussia Dortmund,14,DEF,22.0,3,98,0,0,1,0,0,0,0,6.3,daniel svensson,2002-02-12,Bundesliga
+Alexander Isak,Sweden,Liverpool FC,59,FWD,85.0,4,359,1,3,8,0,0,0,0,6.95,alexander isak,1999-09-21,Premier League
+Erik Benjamin Nygren,Sweden,Celtic FC,12,MID,14.0,4,131,0,0,1,0,0,0,0,6.5,erik nygren,,Otra liga
+Anthony David Junior Elanga,Sweden,Newcastle United FC,31,FWD,32.0,4,216,2,0,3,0,0,0,0,7.3,anthony elanga,2002-04-27,Premier League
+Tobias Viktor Johansson,Sweden,Stoke City FC,12,GK,12.0,0,0,0,0,0,0,0,0,0,,tobias johansson,,Otra liga
+Ken Sema,Sweden,Pafos FC,32,MID,0.8,1,15,0,0,1,0,0,0,0,6.7,ken sema,1993-09-30,Otra liga
+Hjalmar Ekdal,Sweden,Burnley FC,13,DEF,5.0,0,0,0,0,0,0,0,0,0,,hjalmar ekdal,1998-10-21,Otra liga
+Carl Anders Theodor Starfelt,Sweden,RC Celta Vigo,18,DEF,4.5,1,3,0,0,0,0,0,0,0,6.7,carl starfelt,1995-06-01,LaLiga
+Jesper Kewe Karlstrom,Sweden,Udinese,25,MID,4.0,2,139,0,0,1,0,0,0,0,6.4,jesper karlstrom,1995-06-21,Serie A
+Viktor Einar Gyokeres,Sweden,Arsenal FC,34,FWD,65.0,4,360,1,1,12,1,0,0,0,6.95,viktor gyokeres,1998-06-04,Premier League
+Yasin Ayari,Sweden,Brighton & Hove Albion FC,22,MID,14.94,4,341,2,0,7,1,0,0,0,7.18,yasin ayari,2003-10-06,Premier League
+Mattias Olof Svanberg,Sweden,VfL Wolfsburg,41,MID,8.0,2,14,1,0,3,0,0,0,0,7.2,mattias svanberg,1999-01-05,Otra liga
+Eric Anders Smith,Sweden,FC St. Pauli,2,DEF,5.0,0,0,0,0,0,0,0,0,0,,eric smith,1997-01-08,Otra liga
+Alexander Olof Bernhardsson,Sweden,Holstein Kiel,12,DEF,3.0,3,220,0,0,1,0,0,0,0,6.4,alexander bernhardsson,1998-09-08,Otra liga
+Besfort Zeneli,Sweden,Royale Union Saint-Gilloise,8,MID,6.0,2,59,0,0,1,0,0,0,0,6.55,besfort zeneli,2002-11-21,Otra liga
+Bo Kristoffer Nordfeldt,Sweden,AIK Stockholm,22,GK,0.18,2,180,0,0,0,0,0,8,6,5.95,bo nordfeldt,,Otra liga
+Elliot Karl Stroud,Sweden,Mjällby AIF,2,DEF,5.0,4,167,0,0,1,0,0,0,0,6.63,elliot stroud,2002-06-22,Premier League
+Håkan Gustaf Nilsson,Sweden,Club Brugge,9,FWD,1.8,1,1,0,0,1,0,0,0,0,6.52,hakan nilsson,,Otra liga
+Taha Abdi Ali,Sweden,Malmö FF,2,FWD,1.5,2,35,0,0,0,0,0,0,0,6.55,taha ali,1998-07-01,Otra liga
+Abdelmouhib Chamakh,Tunisia,Club Africain,4,GK,0.6,1,90,0,0,0,0,0,6,5,3.7,abdelmouhib chamakh,2001-08-25,Otra liga
+Ali Abdi,Tunisia,OGC Nice,47,DEF,9.02,3,270,0,0,1,0,0,0,0,6.0,ali abdi,1993-12-20,Ligue 1
+Montassar Omar Talbi,Tunisia,FC Lorient,65,DEF,2.94,3,270,0,0,1,0,0,0,0,6.27,montassar talbi,1998-05-26,Ligue 1
+Omar Rekik,Tunisia,NK Maribor,7,DEF,0.6,2,180,1,0,1,0,0,0,0,6.35,omar rekik,2001-12-20,Otra liga
+Adam Arous,Tunisia,Kasımpa ş a SK,2,DEF,4.0,0,0,0,0,0,0,0,0,0,,adam arous,,Otra liga
+Dylan Daniel Mahmoud Bronn,Tunisia,Servette FC,52,DEF,0.6,1,46,0,0,0,0,0,0,0,6.1,dylan bronn,1995-06-19,Otra liga
+Mohamed Elyes Achouri,Tunisia,FC København,31,FWD,3.0,3,42,0,0,2,0,0,0,0,6.55,mohamed achouri,,Otra liga
+Elias Saad,Tunisia,Hannover 96,16,FWD,3.0,2,118,0,0,1,0,0,0,0,6.4,elias saad,1999-12-27,Otra liga
+Hazem Mastouri,Tunisia,FC Dynamo Makhachkala,19,FWD,0.9,1,90,1,0,3,0,0,0,0,7.9,hazem mastouri,1997-06-18,Otra liga
+Hannibal Mejbri,Tunisia,Burnley FC,46,MID,15.0,3,270,0,1,3,0,0,0,0,7.0,hannibal mejbri,2003-01-21,Otra liga
+Ismael Seifallah Gharbi,Tunisia,FC Augsburg,18,MID,5.0,3,125,0,0,3,0,0,0,0,6.43,ismael gharbi,2004-04-10,Otra liga
+Ahmed Mortadha Ben Ouanes,Tunisia,Kasımpa ş a SK,18,DEF,1.5,1,23,0,0,0,0,0,0,0,6.7,ahmed ouanes,,Otra liga
+Rani Khedira,Tunisia,1. FC Union Berlin,4,MID,2.0,3,152,0,0,1,1,0,0,0,6.15,rani khedira,1994-01-27,Bundesliga
+Khalil Ayari,Tunisia,Paris Saint-Germain,4,MID,0.2,0,0,0,0,0,0,0,0,0,,khalil ayari,2005-02-02,Otra liga
+Mohamed Hadj Mahmoud,Tunisia,FC Lugano,10,MID,4.32,2,41,0,0,0,0,0,0,0,6.6,mohamed mahmoud,,Otra liga
+Aymen Dahmen,Tunisia,CS Sfaxien,37,GK,0.8,2,180,0,0,0,0,0,7,7,6.4,aymen dahmen,1997-01-28,Otra liga
+Ellyes Joris Skhiri,Tunisia,Eintracht Frankfurt,84,MID,5.0,3,252,0,0,0,0,0,0,0,6.4,ellyes skhiri,1995-05-10,Bundesliga
+Rayan Elloumi,Tunisia,Vancouver Whitecaps FC,4,FWD,0.8,0,0,0,0,0,0,0,0,0,,rayan elloumi,2007-09-17,Otra liga
+Firas Chaouat,Tunisia,Club Africain,31,FWD,2.94,3,47,0,0,0,0,0,0,0,6.47,firas chaouat,1996-05-08,Otra liga
+Yan Valery,Tunisia,BSC Young Boys,23,DEF,1.5,3,252,0,0,0,0,0,0,0,6.0,yan valery,1999-02-22,Otra liga
+Mohamed Amine Ben Hmida,Tunisia,Espérance De Tunisie,14,DEF,0.7,3,201,0,0,0,0,0,0,0,6.4,mohamed hmida,,Otra liga
+Sabri Ben Hessen,Tunisia,Étoile Du Sahel,1,GK,3.94,0,0,0,0,0,0,0,0,0,,sabri hessen,1996-06-13,Otra liga
+Moutaz Neffati,Tunisia,IFK Norrköping FK,5,DEF,0.25,0,0,0,0,0,0,0,0,0,,moutaz neffati,2004-09-04,Otra liga
+Raed Chikhaoui,Tunisia,US Monastir,0,DEF,0.15,0,0,0,0,0,0,0,0,0,,raed chikhaoui,,Otra liga
+Anis Slimane,Tunisia,Norwich City FC,41,MID,2.68,3,241,0,0,1,0,0,0,0,6.37,anis slimane,2001-03-16,Otra liga
+Sebastian Tounekti,Tunisia,Celtic FC,13,MID,5.0,3,83,0,0,0,0,0,0,0,6.3,sebastian tounekti,2002-07-13,Otra liga
+Thibaut Nicolas Courtois,Belgium,Real Madrid C. F.,110,GK,15.0,6,551,0,0,0,0,0,15,7,7.07,thibaut courtois,1992-05-11,LaLiga
+Zeno Koen Debast,Belgium,Sporting CP,26,DEF,28.0,0,0,0,0,0,0,0,0,0,,zeno debast,2003-10-24,Otra liga
+Arthur Nicolas Theate,Belgium,Eintracht Frankfurt,33,DEF,35.1,3,227,0,0,5,0,0,0,0,6.87,arthur theate,2000-05-25,Serie A
+Brandon Erik Mechele,Belgium,Club Brugge,10,DEF,2.8,6,570,0,0,5,1,0,0,0,6.97,brandon mechele,1993-01-28,Otra liga
+Maxim Peter De Cuyper,Belgium,Brighton & Hove Albion FC,20,DEF,10.77,6,443,0,0,10,1,0,0,0,6.72,maxim cuyper,2000-12-22,Premier League
+Axel Laurent Witsel,Belgium,Girona FC,138,MID,36.91,2,31,0,0,0,1,0,0,0,6.4,axel witsel,1989-01-12,Ligue 1
+Kevin De Bruyne,Belgium,SSC Napoli,120,MID,8.0,5,387,1,0,20,1,0,0,0,7.22,kevin bruyne,1991-06-28,Serie A
+Youri Marion Tielemans,Belgium,Aston Villa FC,86,MID,19.48,5,475,2,0,11,0,0,0,0,7.44,youri tielemans,1997-05-07,Premier League
+Romelu Lukaku,Belgium,SSC Napoli,127,FWD,22.0,6,229,3,0,6,1,0,0,0,6.82,romelu lukaku,1993-05-13,Otra liga
+Leandro Trossard,Belgium,Arsenal FC,52,FWD,18.0,6,510,2,2,17,0,0,0,0,7.52,leandro trossard,1994-12-04,Otra liga
+Jeremy Baffour Doku,Belgium,Manchester City FC,44,FWD,75.0,5,311,0,0,3,0,0,0,0,6.8,jeremy doku,2002-05-27,Premier League
+Senne Lammens,Belgium,Manchester United FC,2,GK,35.0,1,19,0,0,0,0,0,0,0,6.1,senne lammens,2002-07-07,Premier League
+Mike Louis Penders,Belgium,RC Strasbourg,0,GK,25.0,0,0,0,0,0,0,0,0,0,,mike penders,2005-07-31,Premier League
+Dodi Lukebakio,Belgium,SL Benfica,30,FWD,26.82,3,163,0,0,7,0,0,0,0,6.83,dodi lukebakio,1997-09-24,Otra liga
+Thomas Andre Meunier,Belgium,Lille OSC,81,DEF,28.95,3,190,0,1,2,0,0,0,0,6.7,thomas meunier,1991-09-12,Premier League
+Koni De Winter,Belgium,AC Milan,8,DEF,23.0,0,0,0,0,0,0,0,0,0,,koni winter,2002-06-12,Serie A
+Charles Marc De Ketelaere,Belgium,Atalanta Bergamo,31,FWD,24.57,5,354,3,0,6,0,0,0,0,7.12,charles ketelaere,2001-03-10,Serie A
+Joaquin Ronny Seys,Belgium,Club Brugge,5,DEF,20.0,1,29,0,0,0,0,0,0,0,6.5,joaquin seys,2005-03-28,Otra liga
+Diego Manuel Moreira,Belgium,RC Strasbourg,3,MID,24.57,1,57,0,0,0,0,0,0,0,6.9,diego moreira,2004-08-06,Serie A
+Hans Vanaken,Belgium,Club Brugge,35,MID,5.0,6,318,1,0,5,0,0,0,0,6.83,hans vanaken,1992-08-24,Otra liga
+Timothy Castagne,Belgium,Fulham FC,64,DEF,8.0,6,478,0,1,3,1,0,0,0,6.97,timothy castagne,1995-12-05,Premier League
+Alexis Jesse Saelemaekers,Belgium,AC Milan,24,MID,25.19,4,81,1,0,4,0,0,0,0,7.03,alexis saelemaekers,1999-06-27,Serie A
+Nicolas Thierry Raskin,Belgium,Rangers FC,14,MID,34.43,6,340,0,1,2,0,0,0,0,7.17,nicolas raskin,2001-02-23,Otra liga
+Amadou Ba Onana,Belgium,Aston Villa FC,30,MID,27.12,4,106,0,0,2,0,0,0,0,6.73,amadou onana,2001-08-16,Premier League
+Nathan Ngoy,Belgium,Lille OSC,5,DEF,25.0,4,360,0,0,1,0,1,0,0,6.83,nathan ngoy,2003-06-10,Ligue 1
+Matias Fernandez-Pardo,Belgium,Lille OSC,3,FWD,35.0,3,41,0,0,3,0,0,0,0,6.6,matias fernandez-pardo,2005-02-03,Premier League
+Elsayed Mohamed Mohamed Elshenawy,Egypt,Al Ahly FC,77,GK,3.23,0,0,0,0,0,0,0,0,0,,elsayed elshenawy,,Otra liga
+Ahmed Ibrahim Yasser,Egypt,Al Ahly FC,19,DEF,4.08,5,466,1,0,1,1,0,0,0,7.01,ahmed yasser,,Otra liga
+Hany Gamal Mohamed Hany,Egypt,Al Ahly FC,44,DEF,9.19,5,480,0,1,4,0,0,0,0,6.38,hany hany,,Otra liga
+Abdelmegeed Abdelsalam Hossam Abdelmaguid,Egypt,Zamalek SC,13,DEF,8.5,2,59,0,0,0,0,0,0,0,7.25,abdelmegeed abdelmaguid,,Otra liga
+Abdelaziz Moustafa Ramy Rabia,Egypt,Al Ain FC,48,DEF,9.87,5,368,0,0,1,0,0,0,0,7.1,abdelaziz rabia,,Otra liga
+Abdelmoneim Elsayed Mohamed,Egypt,OGC Nice,36,DEF,8.55,2,15,0,0,1,0,0,0,0,6.53,abdelmoneim mohamed,,Otra liga
+Ahmed Ibrahim Trezeguet,Egypt,Al Ahly FC,96,FWD,7.59,4,161,1,0,8,0,0,0,0,6.68,ahmed trezeguet,,Otra liga
+Ashour Metwaly Emam,Egypt,Al Ahly FC,30,MID,4.16,5,367,2,0,2,1,0,0,0,7.1,ashour emam,,Otra liga
+Mohamed Abdelkarim Hamza,Egypt,FC Barcelona,3,FWD,9.06,4,56,0,0,2,0,0,0,0,6.56,mohamed hamza,,Otra liga
+Hamed Mahrous Mohamed Salah,Egypt,Liverpool FC,117,FWD,22.0,5,427,1,3,9,0,0,0,0,7.18,hamed salah,,Otra liga
+Mohamed Zaky Mostafa Zico,Egypt,Pyramids FC,3,MID,10.78,5,375,2,1,8,0,0,0,0,6.82,mohamed zico,,Otra liga
+Yousry Fouad Haissem Hassan,Egypt,Real Oviedo,4,FWD,8.28,2,126,0,1,1,1,0,0,0,6.9,yousry hassan,,Otra liga
+Mohamed Aboelfetouh Ahmed Fatouh,Egypt,Zamalek SC,40,DEF,10.46,3,268,0,0,1,1,0,0,0,6.71,mohamed fatouh,,Otra liga
+Fathy Abdelhalim Hamdy Fathy,Egypt,Al Wakrah SC,65,MID,9.58,4,240,0,0,0,1,0,0,0,6.75,fathy fathy,,Otra liga
+Hafez Ramadan Karim Hafez,Egypt,Pyramids FC,10,DEF,7.31,3,172,0,0,1,0,0,0,0,6.65,hafez hafez,,Otra liga
+Mohamed Soliman Mahdy Soliman,Egypt,Zamalek SC,0,GK,6.76,0,0,0,0,0,0,0,0,0,,mohamed soliman,,Otra liga
+Mostafa Ahmed Mohanad Lashin,Egypt,Pyramids FC,24,MID,3.74,4,360,0,0,2,2,0,0,0,6.9,mostafa lashin,,Otra liga
+Aly Elmahdy Nabil,Egypt,Al Najmah SC,12,MID,6.81,0,0,0,0,0,0,0,0,0,,aly nabil,,Otra liga
+Attia Fahim Marawan Attia,Egypt,Al Ahly FC,36,MID,5.44,5,433,0,0,4,2,0,0,0,7.12,attia attia,,Otra liga
+Adel Aly Mohamed Ibrahim,Egypt,FC Nordsjælland,25,FWD,7.69,1,2,0,0,2,0,0,0,0,6.52,adel ibrahim,,Otra liga
+Saber Abdelmohsen Mahmoud,Egypt,ZED FC,15,MID,9.72,2,47,1,0,0,1,0,0,0,7.25,saber mahmoud,,Otra liga
+Mohamed Abdelsalam Omar,Egypt,Manchester City FC,51,FWD,3.01,5,326,0,0,2,0,0,0,0,6.75,mohamed omar,,Otra liga
+Abdelaziz Mohame Mostafa,Egypt,Al Ahly FC,11,GK,7.39,5,480,0,0,9,1,0,11,7,7.18,abdelaziz mostafa,,Otra liga
+Abdelghaffar Abdel Tarek Alaa,Egypt,ZED FC,3,DEF,6.33,0,0,0,0,0,0,0,0,0,,abdelghaffar alaa,,Otra liga
+Mostafa Mohamed Zizo,Egypt,Al Ahly FC,65,FWD,4.62,4,54,0,0,2,0,0,0,0,6.56,mostafa zizo,,Otra liga
+Alaaeldin Soliman Mohamed Alaa,Egypt,El Gouna FC,0,GK,3.11,0,0,0,0,0,0,0,0,0,,alaaeldin alaa,,Otra liga
+Ali Reza Beiranvand,IR Iran,Tractor Sazi Tabriz FC,88,GK,13.58,3,270,0,0,0,0,0,16,3,7.63,ali beiranvand,,Otra liga
+Saleh Hardani,IR Iran,Esteghlal Tehran FC,18,DEF,6.25,2,90,0,0,0,0,0,0,0,7.05,saleh hardani,1998-12-26,Otra liga
+Ehsan Hajisafi,IR Iran,Sepahan SC,147,DEF,17.61,2,91,0,0,1,1,0,0,0,6.7,ehsan hajisafi,,Otra liga
+Shojae Khalilzadeh,IR Iran,Tractor Sazi Tabriz FC,59,DEF,0.2,3,270,0,0,2,1,0,0,0,7.07,shojae khalilzadeh,1989-05-14,Otra liga
+Milad Mohammadi,IR Iran,Persepolis FC,78,DEF,10.54,3,204,0,0,1,0,0,0,0,6.6,milad mohammadi,1993-09-29,Otra liga
+Saeid Ezatolahi,IR Iran,Shabab Al Ahli Club,85,MID,12.16,3,265,0,0,6,2,0,0,0,6.93,saeid ezatolahi,1996-10-01,Otra liga
+Alireza Jahanbakhsh,IR Iran,FCV Dender EH,99,MID,10.31,2,45,0,0,1,0,0,0,0,6.7,alireza jahanbakhsh,1993-08-11,Otra liga
+Mohammad Mohebbi,IR Iran,FC Rostov,38,MID,2.5,3,246,1,0,2,0,0,0,0,6.83,mohammad mohebbi,,Otra liga
+Mehdi Taremi,IR Iran,Olympiacos FC,107,FWD,2.0,3,260,0,0,5,0,0,0,0,6.67,mehdi taremi,1992-07-18,Otra liga
+Mehdi Ghayedi,IR Iran,Al Nasr SC,31,FWD,4.5,1,45,0,0,1,0,0,0,0,6.6,mehdi ghayedi,,Otra liga
+Ali Alipour,IR Iran,Persepolis FC,15,FWD,10.42,1,37,0,0,1,0,0,0,0,6.6,ali alipour,1995-11-11,Otra liga
+Seyedpayam Niazmand,IR Iran,Persepolis FC,15,GK,0.75,0,0,0,0,0,0,0,0,0,,seyedpayam niazmand,,Otra liga
+Mohammadhossein Kanani,IR Iran,Persepolis FC,65,DEF,13.28,2,136,0,0,1,1,0,0,0,6.8,mohammadhossein kanani,,Otra liga
+Seyed Saman Ghoddos,IR Iran,Al Ittihad Kalba SCC,69,MID,9.31,3,211,0,0,4,0,0,0,0,6.67,seyed ghoddos,,Otra liga
+Roozbeh Cheshmi,IR Iran,Esteghlal Tehran FC,41,MID,0.3,0,0,0,0,0,0,0,0,0,,roozbeh cheshmi,,Otra liga
+Mahdi Torabi,IR Iran,Tractor Sazi Tabriz FC,52,MID,1.8,1,24,0,0,0,0,0,0,0,6.7,mahdi torabi,,Otra liga
+Arya Yousefi,IR Iran,Sepahan SC,15,DEF,0.45,1,45,0,0,1,0,0,0,0,6.8,arya yousefi,,Otra liga
+Amirhossein Hosseinzadeh,IR Iran,Tractor Sazi Tabriz FC,19,FWD,14.62,2,15,0,0,1,0,0,0,0,6.5,amirhossein hosseinzadeh,,Otra liga
+Ali Nemati,IR Iran,Foolad Khuzestan FC,19,DEF,0.02,3,270,0,0,1,1,0,0,0,6.77,ali nemati,1996-02-07,Otra liga
+Shahriyar Moghanloo,IR Iran,Al Ittihad Kalba SCC,22,FWD,0.9,3,87,0,0,3,0,0,0,0,6.7,shahriyar moghanloo,,Otra liga
+Mohammad Ghorbani,IR Iran,Al Wahda SC,16,MID,5.77,1,90,0,0,2,0,0,0,0,6.6,mohammad ghorbani,2001-05-21,Otra liga
+Seyedhossein Hosseini,IR Iran,Sepahan SC,14,GK,0.55,0,0,0,0,0,0,0,0,0,,seyedhossein hosseini,,Otra liga
+Ramin Rezaeian,IR Iran,Foolad Khuzestan FC,75,DEF,9.88,3,270,2,1,4,0,0,0,0,7.57,ramin rezaeian,1990-03-21,Otra liga
+Dennis Dargahi,IR Iran,Standard Liège,0,FWD,2.0,0,0,0,0,0,0,0,0,0,,dennis dargahi,,Otra liga
+Danial Iri,IR Iran,Malavan Anzali FC,0,DEF,0.15,0,0,0,0,0,0,0,0,0,,danial iri,,Otra liga
+Amirmohammad Razaghinia,IR Iran,Esteghlal Tehran FC,4,MID,0.15,0,0,0,0,0,0,0,0,0,,amirmohammad razaghinia,,Otra liga
+Maxime Teremoana Crocombe,New Zealand,Millwall FC,25,GK,1.0,3,270,0,0,0,0,0,18,10,6.33,maxime crocombe,,Otra liga
+Timothy John Payne,New Zealand,Wellington Phoenix FC,53,DEF,0.35,3,227,0,1,1,0,0,0,0,6.03,timothy payne,,Otra liga
+Francis De Vries,New Zealand,Auckland FC,20,DEF,0.6,2,16,0,0,0,0,0,0,0,6.2,francis vries,1994-11-28,Otra liga
+Tyler Grant Bindon,New Zealand,Shefield United FC,26,DEF,3.5,3,96,0,0,2,0,0,0,0,6.45,tyler bindon,2005-01-27,Otra liga
+Michael Joseph Boxall,New Zealand,Minnesota United FC,65,DEF,0.15,3,206,0,0,0,0,0,0,0,6.17,michael boxall,1988-08-18,Otra liga
+Joe Zen Robert Bell,New Zealand,Viking Stavanger,33,MID,3.5,3,244,0,0,1,0,0,0,0,6.6,joe bell,1999-04-27,Otra liga
+Logan Tipene Rogerson,New Zealand,Auckland FC,18,FWD,1.44,0,0,0,0,0,0,0,0,0,,logan rogerson,1998-05-28,Otra liga
+Marko Seufatu Nikola Stamenic,New Zealand,Swansea City AFC,41,MID,3.0,3,270,0,0,3,1,0,0,0,6.83,marko stamenic,2002-02-19,Otra liga
+Christopher Grant Wood,New Zealand,Nottingham Forest FC,91,FWD,5.0,3,270,0,2,5,0,0,0,0,6.53,christopher wood,,Otra liga
+Sarpreet Singh,New Zealand,Wellington Phoenix FC,29,MID,0.5,3,212,0,0,4,1,0,0,0,6.3,sarpreet singh,1999-02-20,Otra liga
+Elijah Henry Just,New Zealand,Motherwell FC,45,MID,2.5,3,265,3,0,7,1,0,0,0,7.83,elijah just,2000-05-01,Otra liga
+Alexander Noah Paulsen,New Zealand,Lechia Gda ń sk,8,GK,0.5,0,0,0,0,0,0,0,0,0,,alexander paulsen,,Otra liga
+Liberato Gianpaolo Cacace,New Zealand,Wrexham AFC,38,DEF,2.5,3,223,0,0,1,0,0,0,0,6.5,liberato cacace,2000-09-27,Otra liga
+Alex Arthur Rufer,New Zealand,Wellington Phoenix FC,26,MID,0.6,0,0,0,0,0,0,0,0,0,,alex rufer,1996-06-12,Otra liga
+Nando Zen Pijnaker,New Zealand,Auckland FC,26,DEF,0.4,0,0,0,0,0,0,0,0,0,,nando pijnaker,1999-02-25,Otra liga
+Finn Surman,New Zealand,Portland Timbers,20,DEF,1.8,3,270,1,0,2,0,0,0,0,6.8,finn surman,2003-09-23,Otra liga
+Kosta Barbarouses,New Zealand,WS Wanderers FC,76,FWD,2.51,0,0,0,0,0,0,0,0,0,,kosta barbarouses,1990-02-19,Otra liga
+Benjamin Peter Waine,New Zealand,Port Vale FC,31,FWD,0.4,0,0,0,0,0,0,0,0,0,,benjamin waine,,Otra liga
+Benjamin Craig Old,New Zealand,AS Saint-Etienne,25,MID,1.8,3,90,0,0,0,0,0,0,0,6.53,benjamin old,,Otra liga
+Callum McCowatt,New Zealand,Silkeborg IF,34,MID,1.44,3,160,0,0,4,1,0,0,0,6.33,callum mccowatt,1999-04-30,Otra liga
+Jesse Carmichael Randall,New Zealand,Auckland FC,12,FWD,0.9,3,59,0,0,1,0,0,0,0,6.55,jesse randall,2002-08-19,Otra liga
+Michael Cornelis Woud,New Zealand,Auckland FC,7,GK,0.4,0,0,0,0,0,0,0,0,0,,michael woud,1999-01-16,Otra liga
+Ryan Jared Thomas,New Zealand,PEC Zwolle,26,MID,0.65,3,82,0,0,0,0,0,0,0,6.5,ryan thomas,1994-12-20,Otra liga
+Callan Rennie Elliot,New Zealand,Auckland FC,12,DEF,1.44,1,12,0,0,0,0,0,0,0,7.0,callan elliot,1999-07-07,Otra liga
+Lachlan Ryan Bayliss,New Zealand,Newcastle United Jets FC,4,MID,0.55,0,0,0,0,0,0,0,0,0,,lachlan bayliss,2002-07-24,Otra liga
+Thomas Jefferson Smith,New Zealand,Braintree Town FC,57,DEF,0.05,0,0,0,0,0,0,0,0,0,,thomas smith,,Otra liga
+David Raya,Spain,Arsenal FC,13,GK,30.0,0,0,0,0,0,0,0,0,0,,david raya,1995-09-15,Premier League
+Marc Pubill,Spain,Atlético De Madrid,2,DEF,63.57,1,1,0,0,0,0,0,0,0,6.52,marc pubill,2003-06-20,LaLiga
+Alejandro Grimaldo,Spain,Bayer 04 Leverkusen,14,DEF,105.39,0,0,0,0,0,0,0,0,0,,alejandro grimaldo,1995-09-20,LaLiga
+Eric Garcia,Spain,FC Barcelona,21,DEF,99.42,1,21,0,0,0,0,0,0,0,6.7,eric garcia,2001-01-09,LaLiga
+Marcos Llorente,Spain,Atlético De Madrid,25,DEF,74.92,3,186,0,1,0,0,0,0,0,7.27,marcos llorente,1995-01-30,LaLiga
+Mikel Merino,Spain,Arsenal FC,44,MID,101.2,8,194,2,0,5,0,0,0,0,6.88,mikel merino,1996-06-22,Premier League
+Ferran Torres,Spain,FC Barcelona,58,FWD,75.8,8,282,1,1,14,1,0,0,0,6.46,ferran torres,2000-02-29,Ligue 1
+Fabian Ruiz,Spain,Paris Saint-Germain,43,MID,58.55,8,323,1,0,8,0,0,0,0,6.91,fabian ruiz,1996-04-03,Ligue 1
+Pablo Gavi,Spain,FC Barcelona,31,MID,85.37,2,76,0,0,1,0,0,0,0,6.65,pablo gavi,,Otra liga
+Daniel Olmo,Spain,FC Barcelona,51,FWD,118.38,8,494,0,2,13,0,0,0,0,7.01,daniel olmo,,Otra liga
+Yeremy Jesús Pino,Spain,Crystal Palace FC,23,FWD,52.74,2,68,0,0,0,0,0,0,0,6.35,yeremy pino,,Otra liga
+Pedro Antonio Porro,Spain,Tottenham Hotspur FC,18,DEF,90.69,6,564,2,0,7,0,0,0,0,7.45,pedro porro,1999-09-13,Premier League
+Joan Garcia,Spain,FC Barcelona,2,GK,85.37,0,0,0,0,0,0,0,0,0,,joan garcia,2001-05-04,LaLiga
+Aymeric Laporte,Spain,Athletic Club,47,DEF,74.74,8,729,0,1,5,1,0,0,0,7.4,aymeric laporte,1994-05-27,LaLiga
+Alejandro Baena,Spain,Atlético De Madrid,17,MID,103.2,7,487,1,1,12,1,0,0,0,7.04,alejandro baena,2001-07-20,LaLiga
+Rodrigo Rodri,Spain,Manchester City FC,63,MID,64.14,8,747,0,0,7,0,0,0,0,7.76,rodrigo rodri,,Otra liga
+Nicholas Williams,Spain,Athletic Club,31,FWD,55.31,6,108,0,1,4,0,0,0,0,6.5,nicholas williams,,Otra liga
+Martin Zubimendi,Spain,Arsenal FC,26,MID,75.61,0,0,0,0,0,0,0,0,0,,martin zubimendi,1999-02-02,Premier League
+Lamine Yamal Yamal,Spain,FC Barcelona,26,FWD,200.0,8,616,1,0,27,0,0,0,0,7.16,lamine yamal,2007-07-13,LaLiga
+Pedro Pedri,Spain,FC Barcelona,42,MID,150.0,8,499,0,0,2,1,0,0,0,6.88,pedro pedri,,Otra liga
+Mikel Oyarzabal,Spain,Real Sociedad,54,FWD,35.0,8,607,5,1,23,0,0,0,0,7.14,mikel oyarzabal,1997-04-21,LaLiga
+Pau Cubarsi,Spain,FC Barcelona,13,DEF,65.91,8,750,0,0,4,1,0,0,0,7.56,pau cubarsi,2007-01-22,LaLiga
+Unai Simon,Spain,Athletic Club,59,GK,108.53,8,750,0,0,0,0,0,16,1,6.95,unai simon,1997-06-11,LaLiga
+Marc Cucurella,Spain,Chelsea FC,25,DEF,84.86,8,750,0,2,5,1,0,0,0,7.09,marc cucurella,,Otra liga
+Victor Munoz,Spain,CA Osasuna,2,FWD,109.66,0,0,0,0,0,0,0,0,0,,victor munoz,2003-07-13,Premier League
+Borja Iglesias,Spain,RC Celta Vigo,8,FWD,51.2,1,1,0,0,0,0,0,0,0,6.52,borja iglesias,1993-01-17,LaLiga
+José Vozinha,Cabo Verde,GD Chaves,91,GK,3.47,4,390,0,0,0,0,0,23,5,7.88,jose vozinha,,Otra liga
+Ianique Stopira,Cabo Verde,SCU Torreense,61,DEF,4.0,0,0,0,0,0,0,0,0,0,,ianique stopira,,Otra liga
+Alberto Diney,Cabo Verde,Al Bataeh Club,33,DEF,3.68,4,390,1,0,1,1,0,0,0,6.96,alberto diney,,Otra liga
+Carlos Pico Lopes,Cabo Verde,Shamrock Rovers FC,46,DEF,3.35,4,390,0,0,1,0,0,0,0,6.8,carlos lopes,,Otra liga
+Evans Logan Costa,Cabo Verde,Villarreal CF,28,DEF,1.98,0,0,0,0,0,0,0,0,0,,evans costa,,Otra liga
+Lenini Kevin Pina,Cabo Verde,FC Krasnodar,32,MID,2.36,4,350,1,0,5,0,0,0,0,7.05,lenini pina,,Otra liga
+Eduardo Jovane,Cabo Verde,CF Estrela Da Amadora,30,MID,2.82,2,141,0,0,2,0,0,0,0,6.62,eduardo jovane,,Otra liga
+Paulo Joao Paulo,Cabo Verde,FC FCSB,42,MID,6.53,2,104,0,0,2,0,0,0,0,7.1,paulo paulo,,Otra liga
+BENCHIMOLGilson Gilson,Cabo Verde,FC Akron Tolyatti,21,FWD,4.82,2,78,0,0,2,0,0,0,0,6.57,benchimolgilson gilson,,Otra liga
+Gregory Jamiro Monteiro,Cabo Verde,PEC Zwolle,56,MID,6.72,4,283,0,0,5,0,0,0,0,6.45,gregory monteiro,,Otra liga
+RODRIGUESGarry Garry,Cabo Verde,Apollon Limassol,61,MID,1.85,2,77,0,0,2,0,0,0,0,6.57,rodriguesgarry garry,,Otra liga
+Salomão Marcio,Cabo Verde,PFC Montana,11,GK,3.09,0,0,0,0,0,0,0,0,0,,salomao marcio,,Otra liga
+CABRALSidny Sidny Lopes,Cabo Verde,SL Benfica,12,DEF,3.47,3,286,1,0,1,2,0,0,0,6.89,cabralsidny lopes,,Otra liga
+Deroy Deroy Duarte,Cabo Verde,PFC Ludogorets Razgrad,34,MID,2.12,4,263,1,0,3,0,0,0,0,7.03,deroy duarte,1999-07-04,Otra liga
+Michael Laros Duarte,Cabo Verde,Puskás Akadémia FC,21,MID,1.74,4,167,0,0,3,0,0,0,0,6.63,michael duarte,,Otra liga
+SEMEDOJair Yannick,Cabo Verde,SC Farense,11,MID,3.61,2,30,0,0,2,0,0,0,0,6.54,semedojair yannick,,Otra liga
+Johnson Willy,Cabo Verde,AC Omonia,39,MID,6.6,3,130,0,0,2,0,0,0,0,6.61,johnson willy,,Otra liga
+Emanuel Telmo,Cabo Verde,Vitória SC,17,MID,2.21,2,57,0,0,2,0,0,0,0,6.56,emanuel telmo,,Otra liga
+Dailon Dailon Livramento,Cabo Verde,Casa Pia AC,23,FWD,2.55,3,175,0,0,1,0,0,0,0,6.43,dailon livramento,2001-05-04,Otra liga
+Isaac Ryan,Cabo Verde,I ğ dır FK,99,FWD,3.21,4,331,0,0,2,0,0,0,0,6.75,isaac ryan,,Otra liga
+Miguel Nuno Da Costa,Cabo Verde,Ba ş ak ş ehir FK,10,MID,4.14,4,157,0,0,1,0,0,0,0,6.65,miguel costa,,Otra liga
+MOREIRASteven Steven,Cabo Verde,Columbus Crew,21,DEF,3.96,4,301,0,0,1,0,0,0,0,6.73,moreirasteven steven,,Otra liga
+Joaquim Cj Dos Santos,Cabo Verde,San Diego FC,1,GK,2.84,0,0,0,0,0,0,0,0,0,,joaquim santos,,Otra liga
+Fabricio Wagner Pina,Cabo Verde,Trabzonspor,14,DEF,1.9,1,90,0,0,1,1,0,0,0,6.9,fabricio pina,,Otra liga
+PIRESKelvin Kelvin,Cabo Verde,SJK,6,DEF,4.53,0,0,0,0,0,0,0,0,0,,pireskelvin kelvin,,Otra liga
+Sandro Helio Varela,Cabo Verde,Maccabi Tel-Aviv FC,21,MID,2.7,3,101,1,0,3,0,0,0,0,6.87,sandro varela,,Otra liga
+Dhahi Nawaf Alaqidi,Saudi Arabia,Al Nassr FC,24,GK,3.12,0,0,0,0,0,0,0,0,0,,dhahi alaqidi,,Otra liga
+Hassan Ali Majrashi,Saudi Arabia,Al Ahli FC,21,DEF,5.72,0,0,0,0,0,0,0,0,0,,hassan majrashi,,Otra liga
+Mohammed Ali Lajami,Saudi Arabia,Al Hilal SC,25,DEF,5.04,3,148,0,0,0,0,0,0,0,6.9,mohammed lajami,,Otra liga
+Ali Abdulelah Alamri,Saudi Arabia,Al Nassr FC,45,DEF,4.37,3,240,1,0,4,1,0,0,0,6.93,ali alamri,,Otra liga
+Mohammed Hassan Altambakti,Saudi Arabia,Al Hilal SC,55,DEF,4.84,3,213,0,0,0,0,0,0,0,6.2,mohammed altambakti,,Otra liga
+Essa Nasser Aldawsari,Saudi Arabia,Al Hilal SC,48,MID,6.51,3,207,0,0,1,1,0,0,0,6.7,essa aldawsari,,Otra liga
+Fahad Musab Aljuwayr,Saudi Arabia,Al Qadsiah FC,38,MID,3.65,3,153,0,0,0,0,0,0,0,6.43,fahad aljuwayr,,Otra liga
+Yahya Aiman Yahya,Saudi Arabia,Al Nassr FC,26,FWD,5.25,0,0,0,0,0,0,0,0,0,,yahya yahya,,Otra liga
+Tariq Feras,Saudi Arabia,Al Ahli FC,73,FWD,4.63,3,240,0,0,2,1,0,0,0,6.69,tariq feras,,Otra liga
+Mohammed Salem Aldawsari,Saudi Arabia,Al Hilal SC,112,FWD,4.96,3,245,0,0,3,1,0,0,0,6.4,mohammed aldawsari,,Otra liga
+Khalid Saleh,Saudi Arabia,Al Ittihad,59,FWD,5.76,0,0,0,0,0,0,0,0,0,,khalid saleh,,Otra liga
+Abdullah Saud Abdulhamid,Saudi Arabia,RC Lens,56,DEF,5.16,3,270,0,0,2,1,0,0,0,6.53,abdullah abdulhamid,,Otra liga
+Meshari Nawaf Bu Washl,Saudi Arabia,Al Nassr FC,28,DEF,6.46,2,91,0,0,0,0,0,0,0,6.65,meshari washl,,Otra liga
+Kadish Hassan,Saudi Arabia,Al Ittihad,21,DEF,3.66,0,0,0,0,0,0,0,0,0,,kadish hassan,,Otra liga
+Mohammed Abdullah Alkhaibari,Saudi Arabia,Al Nassr FC,43,MID,4.19,3,182,0,0,1,0,0,0,0,6.53,mohammed alkhaibari,,Otra liga
+Mubarak Ziyad Aljohani,Saudi Arabia,Al Ahli FC,12,MID,5.1,0,0,0,0,0,0,0,0,0,,mubarak aljohani,,Otra liga
+Essa Khalid Alghannam,Saudi Arabia,Al Ettifaq FC,7,FWD,7.06,1,1,0,0,0,0,0,0,0,6.4,essa alghannam,,Otra liga
+Mohsen Ala Alhajji,Saudi Arabia,Neom SC,4,MID,4.25,2,31,0,0,0,0,0,0,0,6.6,mohsen alhajji,,Otra liga
+Abdulrahman Abdullah Alhamddan,Saudi Arabia,Al Nassr FC,53,FWD,6.89,3,70,0,0,2,0,0,0,0,6.3,abdulrahman alhamddan,,Otra liga
+Ahmed Sultan Mandash,Saudi Arabia,Al Hilal SC,7,FWD,5.73,1,65,0,0,0,0,0,0,0,7.1,ahmed mandash,,Otra liga
+Khalil Mohammed Alowais,Saudi Arabia,Al Ula Saudi FC,66,GK,2.5,3,270,0,0,0,0,0,18,5,7.33,khalil alowais,,Otra liga
+Ali Ahmed,Saudi Arabia,Al Qadsiah FC,9,GK,5.03,0,0,0,0,0,0,0,0,0,,ali ahmed,2000-10-10,Otra liga
+Ibrahim Mohamed,Saudi Arabia,Al Hilal SC,80,MID,2.53,3,224,0,0,3,1,0,0,0,6.93,ibrahim mohamed,,Otra liga
+Saad Moteb Alharbi,Saudi Arabia,Al Hilal SC,14,DEF,4.63,3,188,0,0,0,0,0,0,0,6.33,saad alharbi,,Otra liga
+Abdullatif Jehad Thikri,Saudi Arabia,Al Qadsiah FC,8,DEF,4.72,0,0,0,0,0,0,0,0,0,,abdullatif thikri,,Otra liga
+Waheeb Mohammed Abu Alshamat,Saudi Arabia,Al Qadsiah FC,9,DEF,7.17,3,136,0,0,1,0,0,0,0,6.6,waheeb alshamat,,Otra liga
+Sergio Ramón Rochet,Uruguay,SC Internacional,35,GK,11.95,1,44,0,0,0,0,0,0,0,6.5,sergio rochet,1993-03-23,Otra liga
+José María Gimenez,Uruguay,Atlético De Madrid,99,DEF,11.9,0,0,0,0,0,0,0,0,0,,jose gimenez,1995-01-20,LaLiga
+Sebastián Enzo Caceres,Uruguay,Club América,24,DEF,6.54,3,270,0,0,3,0,0,0,0,6.53,sebastian caceres,1999-08-18,LaLiga
+Ronald Federico Araujo,Uruguay,FC Barcelona,27,DEF,17.87,0,0,0,0,0,0,0,0,0,,ronald araujo,1999-03-07,Premier League
+Manuel Ugarte,Uruguay,Manchester United FC,36,MID,7.24,3,187,0,0,3,0,0,0,0,6.5,manuel ugarte,2001-04-11,Premier League
+Rodrigo Bentancur,Uruguay,Tottenham Hotspur FC,74,MID,6.22,3,270,0,0,4,1,0,0,0,6.93,rodrigo bentancur,1997-06-25,Premier League
+Diego Nicolás De La Cruz,Uruguay,CR Flamengo,35,MID,20.94,3,83,0,0,4,1,0,0,0,7.07,diego cruz,,Otra liga
+Federico Santiago Valverde,Uruguay,Real Madrid C. F.,74,MID,15.93,3,236,0,1,10,0,0,0,0,6.7,federico valverde,1998-07-22,LaLiga
+Darwin Gabriel Nunez,Uruguay,Al Hilal SC,39,FWD,20.96,3,156,0,0,2,0,0,0,0,6.37,darwin nunez,1999-06-24,Otra liga
+Giorgian Daniel De Arrascaeta,Uruguay,CR Flamengo,59,MID,8.42,0,0,0,0,0,0,0,0,0,,giorgian arrascaeta,1994-06-01,Otra liga
+Facundo Pellistri,Uruguay,Panathinaikos FC,39,FWD,12.2,0,0,0,0,0,0,0,0,0,,facundo pellistri,2001-12-20,Otra liga
+Santiago Andres Mele,Uruguay,CF Monterrey,8,GK,12.2,0,0,0,0,0,0,0,0,0,,santiago mele,1997-09-06,Otra liga
+Guillermo Varela,Uruguay,CR Flamengo,28,DEF,11.89,3,270,0,0,2,1,0,0,0,6.47,guillermo varela,1993-03-24,Otra liga
+Agustin Canobbio,Uruguay,Fluminense FC,15,MID,8.0,3,224,1,0,4,0,0,0,0,6.83,agustin canobbio,1998-10-01,Otra liga
+Emiliano Martinez,Uruguay,SE Palmeiras,10,MID,12.0,0,0,0,0,0,0,0,0,0,,emiliano martinez,1992-09-02,Premier League
+Mathías Olivera,Uruguay,SSC Napoli,36,DEF,21.37,3,270,0,0,1,1,0,0,0,7.0,mathias olivera,1997-10-31,Serie A
+Matías Nicolas Vina,Uruguay,CA River Plate,44,DEF,11.42,1,46,0,0,0,0,0,0,0,6.2,matias vina,1997-11-09,Otra liga
+Paul Brian Rodriguez,Uruguay,Club América,34,FWD,16.68,3,38,0,0,3,0,0,0,0,6.5,paul rodriguez,,Otra liga
+Rodrigo Sebastian Aguirre,Uruguay,Tigres UANL,11,FWD,10.3,1,1,0,0,0,0,0,0,0,6.3,rodrigo aguirre,1994-10-01,Otra liga
+Maximiliano Javier Araujo,Uruguay,Sporting CP,29,MID,15.12,3,252,2,1,4,0,0,0,0,7.37,maximiliano araujo,2000-02-15,Otra liga
+Federico Sebastian Vinas,Uruguay,Real Oviedo,12,FWD,11.77,3,194,0,0,6,0,0,0,0,6.6,federico vinas,1998-06-30,Otra liga
+Joaquin Piquerez,Uruguay,SE Palmeiras,19,MID,9.07,0,0,0,0,0,0,0,0,0,,joaquin piquerez,1998-08-24,Otra liga
+Nestor Fernando Muslera,Uruguay,Estudiantes LP,135,GK,9.2,3,226,0,0,0,0,0,9,4,5.8,nestor muslera,,Otra liga
+Santiago Ignacio Bueno,Uruguay,Wolverhampton Wanderers FC,8,DEF,7.49,0,0,0,0,0,0,0,0,0,,santiago bueno,1998-11-09,Otra liga
+Juan Manuel Sanabria,Uruguay,Real Salt Lake,6,MID,8.37,3,204,0,0,3,1,0,0,0,6.67,juan sanabria,2000-03-29,Otra liga
+Radrigo Zalazar,Uruguay,SC Braga,7,MID,12.2,0,0,0,0,0,0,0,0,0,,radrigo zalazar,,Otra liga
+Brice Lauriche Samba,France,Stade Rennais FC,4,GK,7.0,0,0,0,0,0,0,0,0,0,,brice samba,1994-04-25,Ligue 1
+Malo Arthur Gusto,France,Chelsea FC,11,DEF,35.0,4,116,0,0,1,0,0,0,0,6.6,malo gusto,2003-05-19,Premier League
+Lucas Digne,France,Aston Villa FC,58,DEF,6.0,5,374,0,0,1,0,0,0,0,6.79,lucas digne,1993-07-20,Ligue 1
+Dayotchanculle Oswald Upamecano,France,FC Bayern München,39,DEF,70.0,8,661,0,1,4,0,0,0,0,7.21,dayotchanculle upamecano,,Otra liga
+Jules Olivier Kounde,France,FC Barcelona,49,DEF,60.0,8,605,0,0,2,0,0,0,0,6.75,jules kounde,1998-11-12,LaLiga
+Emmanuel Boris Kone,France,AS Roma,14,MID,59.53,5,405,0,0,6,0,0,0,0,6.86,emmanuel kone,,Otra liga
+Masour Ousmane Dembele,France,Paris Saint-Germain,60,FWD,100.0,7,513,6,1,2,0,0,0,0,7.91,masour dembele,,Otra liga
+Aurélien Djani Tchouameni,France,Real Madrid C. F.,47,MID,70.0,5,450,0,1,2,1,0,0,0,6.93,aurelien tchouameni,2000-01-27,LaLiga
+Marcus Lilian Thuram,France,FC Internazionale Milano,34,FWD,64.45,1,1,0,0,0,0,0,0,0,6.52,marcus thuram,,Otra liga
+Kylian Mbappe,France,Real Madrid C. F.,99,FWD,180.0,8,698,10,4,41,1,0,0,0,8.24,kylian mbappe,1998-12-20,LaLiga
+Michael Akpovie Olise,France,FC Bayern München,18,FWD,150.0,8,649,0,8,20,0,0,0,0,7.33,michael olise,2001-12-12,Bundesliga
+Bradley Jean-Manuel Essolisa Barcola,France,Paris Saint-Germain,21,FWD,69.22,7,323,3,1,2,0,0,0,0,7.3,bradley barcola,2002-09-02,Premier League
+N'golo Kante,France,Fenerbahçe SK,69,MID,4.0,0,0,0,0,0,0,0,0,0,,n'golo kante,1991-03-29,Otra liga
+Adrien Thibault Marie Rabiot,France,AC Milan,60,MID,18.0,6,495,0,1,2,1,0,0,0,6.96,adrien rabiot,1995-04-03,Serie A
+Ibrahima Konate,France,Liverpool FC,28,DEF,45.0,2,59,0,0,0,0,0,0,0,6.1,ibrahima konate,1999-05-25,LaLiga
+Mike Peterson Maignan,France,AC Milan,41,GK,20.0,8,720,0,0,0,0,0,16,10,6.79,mike maignan,1995-07-03,Serie A
+William Alain André Gabriel Saliba,France,Arsenal FC,33,DEF,100.0,6,480,0,0,1,0,0,0,0,6.85,william saliba,2001-03-24,Premier League
+Warren Marie Jean-Pierre Zaire-Emery,France,Paris Saint-Germain,11,MID,80.0,2,180,0,0,1,0,0,0,0,6.6,warren zaire-emery,2006-03-08,Ligue 1
+Théo Bernard François Hernandez,France,Al Hilal SC,45,DEF,20.0,5,256,0,0,3,0,0,0,0,6.42,theo hernandez,1997-10-06,Otra liga
+Désiré Nonka-Maho Doue,France,Paris Saint-Germain,8,FWD,120.0,7,369,1,1,2,0,0,0,0,7.02,desire doue,2005-06-03,Ligue 1
+Lucas Francois Bernard Hernandez,France,Paris Saint-Germain,42,DEF,18.0,0,0,0,0,0,0,0,0,0,,lucas hernandez,1996-02-14,Ligue 1
+Jean-Philippe Mateta,France,Crystal Palace FC,4,FWD,30.0,3,22,0,0,3,0,0,0,0,6.43,jean-philippe mateta,1997-06-28,Premier League
+Robin François Philippe Risser,France,RC Lens,0,GK,30.0,0,0,0,0,0,0,0,0,0,,robin risser,2004-12-02,Ligue 1
+Mathis Rayan Cherki,France,Manchester City FC,8,MID,90.0,7,209,0,0,1,0,0,0,0,6.61,mathis cherki,,Otra liga
+Maghnes Akliouche,France,AS Monaco,9,MID,50.0,1,7,0,0,0,0,0,0,0,6.5,maghnes akliouche,2002-02-25,Ligue 1
+Maxence Guy Lacroix,France,Crystal Palace FC,4,DEF,50.0,4,330,0,0,1,0,0,0,0,6.75,maxence lacroix,2000-04-06,Premier League
+Yehvann Djibril Victor Diouf,Senegal,OGC Nice,2,GK,7.0,0,0,0,0,0,0,0,0,0,,yehvann diouf,1999-11-16,Ligue 1
+Mamadou Sarr,Senegal,Chelsea FC,8,DEF,22.0,0,0,0,0,0,0,0,0,0,,mamadou sarr,2005-08-29,LaLiga
+Kalidou Koulibaly,Senegal,Al Hilal SC,105,DEF,4.5,2,162,0,0,0,0,0,0,0,5.75,kalidou koulibaly,1991-06-20,Otra liga
+Abdoulaye Seck,Senegal,Maccabi Haifa FC,23,DEF,0.4,1,58,0,1,2,1,0,0,0,6.9,abdoulaye seck,1992-06-04,Otra liga
+Idrissa Gana Gueye,Senegal,Everton FC,137,MID,0.5,4,363,0,0,5,0,0,0,0,7.2,idrissa gueye,2006-09-16,Serie A
+Ismaila Pathe Ciss,Senegal,Rayo Vallecano,32,MID,1.8,4,181,0,0,17,0,0,0,0,7.55,ismaila ciss,,Otra liga
+Assane Diao,Senegal,Como,5,FWD,30.0,1,9,0,0,0,0,0,0,0,6.6,assane diao,2005-09-07,Serie A
+Lamine Camara,Senegal,AS Monaco,46,MID,40.0,4,248,0,1,3,1,0,0,0,6.63,lamine camara,2004-01-01,Ligue 1
+Ahmadou Bamba Mbacke Dieng,Senegal,FC Lorient,24,FWD,20.84,1,7,0,0,0,0,0,0,0,6.4,ahmadou dieng,2000-03-23,Otra liga
+Sadio Mane,Senegal,Al Nassr FC,131,FWD,6.0,4,363,0,1,6,0,0,0,0,6.9,sadio mane,1992-04-10,Otra liga
+Nicolas Jackson,Senegal,FC Bayern München,35,FWD,40.0,4,234,0,1,7,0,0,0,0,6.55,nicolas jackson,2001-06-20,Premier League
+Pape Cherif Ndiaye,Senegal,Samsunspor,19,FWD,5.0,0,0,0,0,0,0,0,0,0,,pape ndiaye,,Otra liga
+Iliman Cheikh Baroy Ndiaye,Senegal,Everton FC,42,FWD,55.0,3,114,1,2,3,0,0,0,0,7.37,iliman ndiaye,2000-03-06,Premier League
+Ismail Joshua Jakobs,Senegal,Galatasaray SK,31,DEF,8.0,3,219,0,0,1,0,0,0,0,6.53,ismail jakobs,1999-08-17,Otra liga
+Krepin Diatta,Senegal,AS Monaco,63,DEF,6.0,4,390,0,0,1,0,0,0,0,6.83,krepin diatta,1999-02-25,Otra liga
+Edouard Osoque Mendy,Senegal,Al Ahli FC,59,GK,4.0,2,153,0,0,0,0,0,7,6,6.45,edouard mendy,1992-03-01,Otra liga
+Pape Matar Sarr,Senegal,Tottenham Hotspur FC,41,MID,30.0,2,65,0,0,4,0,0,0,0,6.45,pape sarr,2002-09-14,Serie A
+Ismaila Sarr,Senegal,Crystal Palace FC,85,FWD,40.0,4,366,4,1,17,0,0,0,0,7.55,ismaila sarr,1998-02-25,Premier League
+Moussa Niakhate,Senegal,Olympique Lyonnais,33,DEF,15.0,4,390,0,1,1,0,0,0,0,7.08,moussa niakhate,1996-03-08,Ligue 1
+Ibrahim Mbaye,Senegal,Paris Saint-Germain,12,FWD,17.73,4,154,1,0,4,0,0,0,0,6.95,ibrahim mbaye,,Otra liga
+Habib Mbacke Diarra,Senegal,Sunderland AFC,22,MID,7.4,3,144,2,0,4,0,0,0,0,7.0,habib diarra,2004-01-03,Premier League
+Bara Sapoko Ndiaye,Senegal,FC Bayern München,1,MID,4.0,1,25,0,0,1,0,0,0,0,6.6,bara ndiaye,2007-12-31,Bundesliga
+Mory Diaw,Senegal,Le Havre AC,5,GK,17.73,3,237,0,0,0,0,0,3,3,6.63,mory diaw,1993-06-22,Otra liga
+Antoine Alpha Mendy,Senegal,OGC Nice,7,DEF,10.0,0,0,0,0,0,0,0,0,0,,antoine mendy,2004-05-27,Ligue 1
+El Hadji Malick Diouf,Senegal,West Ham United FC,21,DEF,28.0,3,171,0,0,0,0,0,0,0,6.2,el diouf,2004-12-29,Premier League
+Pape Alassane Gueye,Senegal,Villarreal CF,43,MID,40.0,4,237,2,1,8,1,0,0,0,7.33,pape gueye,1999-01-24,LaLiga
+Talib Raheem Fahad Talib,Iraq,Al Talaba SC,21,GK,4.19,0,0,0,0,0,0,0,0,0,,talib talib,,Otra liga
+Ghareeb Solaka Rebin Sulaka,Iraq,Port FC,56,DEF,3.13,2,120,0,0,1,0,1,0,0,4.65,ghareeb sulaka,,Otra liga
+Haydar Hussein Hussein,Iraq,Pogo ń  Szczecin,28,DEF,4.53,2,163,0,0,3,0,0,0,0,6.9,haydar hussein,,Otra liga
+Tahseen Abd Zaid Zaid,Iraq,Pakhtakor Tashkent FK,29,DEF,2.47,2,150,0,0,1,1,0,0,0,6.63,tahseen zaid,,Otra liga
+Hashim Rahman Akam Hashim,Iraq,Al Zawra'a SC,15,DEF,5.8,3,270,0,0,1,0,0,0,0,6.23,hashim hashim,,Otra liga
+Younus Hashim Munaf Younus,Iraq,Al Shorta SC,34,DEF,2.28,1,74,0,0,0,0,0,0,0,5.9,younus younus,,Otra liga
+Wali Faeq Youssef Amyn,Iraq,AEK Larnaca FC,27,MID,7.93,1,30,0,0,0,0,0,0,0,6.5,wali amyn,,Otra liga
+Bayesh Kamil Ibrahim Bayesh,Iraq,Al Dhafra SCC,77,MID,3.34,3,236,0,0,1,0,0,0,0,6.4,bayesh bayesh,,Otra liga
+Ibrahim Karim Ali Alhamadi,Iraq,Luton Town FC,21,FWD,5.0,3,180,0,0,6,0,0,0,0,6.5,ibrahim alhamadi,,Otra liga
+Ali Kadhim Mohanad Ali,Iraq,Dibba FC,73,FWD,4.63,1,12,0,0,0,0,0,0,0,6.5,ali ali,,Otra liga
+Ihab Ahmed Ahmed,Iraq,Nashville SC,4,FWD,5.86,3,123,0,0,0,0,0,0,0,6.37,ihab ahmed,,Otra liga
+Hasan Hachim Jalal Hassan,Iraq,Al Zawra'a SC,105,GK,3.18,2,134,0,0,0,0,0,7,4,6.5,hasan hassan,,Otra liga
+Yousif Hashim Ali Yousif,Iraq,Al Talaba SC,7,FWD,2.28,1,33,0,0,0,0,0,0,0,6.6,yousif yousif,,Otra liga
+Aamar Iqbal Zidane,Iraq,FC Utrecht,26,MID,4.49,3,188,0,0,0,0,0,0,0,6.57,aamar zidane,,Otra liga
+Hasan Maknazi Ahmed Maknazi,Iraq,Al Karma SC,7,DEF,4.53,1,33,0,0,0,0,0,0,0,6.1,hasan maknazi,,Otra liga
+Fouad Aboud Amir Alammari,Iraq,KS Cracovia,52,MID,7.58,3,248,0,1,0,2,0,0,0,6.57,fouad alammari,,Otra liga
+Jasim Elaibi Ali Jasim,Iraq,Al Najmah SC,37,FWD,4.56,2,130,0,0,4,0,0,0,0,6.35,jasim jasim,,Otra liga
+Hussein Ghadhban Aymen,Iraq,Al Karma SC,96,FWD,4.53,2,116,1,0,1,0,0,0,0,6.05,hussein aymen,,Otra liga
+Yakob William Kevin Yakob,Iraq,Aarhus GF,9,MID,2.24,1,23,0,0,1,0,0,0,0,6.3,yakob yakob,,Otra liga
+Hazar Anwar Aimar,Iraq,Sarpsborg 08 FF,7,MID,6.24,1,22,0,0,2,0,0,0,0,6.53,hazar aimar,,Otra liga
+Jabbar Hussein Marko Farji,Iraq,Venezia FC,13,FWD,6.07,2,53,0,0,0,0,0,0,0,6.7,jabbar farji,,Otra liga
+Basil Fadhil Ahmed,Iraq,Al Shorta SC,16,GK,2.0,2,136,0,0,0,0,0,9,8,6.14,basil ahmed,,Otra liga
+Ghazi Salih Merchas,Iraq,FC Viktoria Plze ň,32,DEF,6.18,3,270,0,0,1,1,0,0,0,6.72,ghazi merchas,,Otra liga
+Ismael Khaleel Zaid Ismael,Iraq,Al Talaba SC,7,MID,5.85,2,119,0,0,0,0,0,0,0,6.65,ismael ismael,,Otra liga
+Saadoon Abbood Mustafa,Iraq,Al Shorta SC,18,DEF,3.22,1,17,0,0,1,0,0,0,0,6.53,saadoon mustafa,,Otra liga
+Dhia Jirjis Frans,Iraq,Persib Bandung,28,DEF,5.71,1,90,0,0,1,0,0,0,0,6.58,dhia frans,,Otra liga
+Ørjan Haskjold Nyland,Norway,Sevilla FC,72,GK,0.8,5,480,0,0,0,0,0,17,7,7.32,ørjan nyland,1990-09-10,Bundesliga
+Morten Thorsby,Norway,US Cremonese,31,MID,2.8,1,44,0,0,0,0,0,0,0,6.3,morten thorsby,1996-05-05,Otra liga
+Kristoffer Vassbakk Köpp Ajer,Norway,Brentford FC,53,DEF,18.0,5,480,0,0,2,1,0,0,0,6.84,kristoffer ajer,1998-04-17,Premier League
+Leo Skiri Ostigard,Norway,Genoa CFC,39,DEF,2.82,5,144,1,0,3,0,0,0,0,6.55,leo ostigard,,Otra liga
+David Møller Moller Wolfe,Norway,Wolverhampton Wanderers FC,23,DEF,3.66,5,433,0,1,0,0,0,0,0,6.76,david wolfe,2002-04-23,Bundesliga
+Patrick Berg,Norway,FK Bodø/Glimt,44,MID,8.0,6,443,0,2,3,1,0,0,0,6.92,patrick berg,1997-11-24,Otra liga
+Alexander Sorloth,Norway,Atlético De Madrid,73,FWD,8.6,5,341,0,0,5,0,0,0,0,6.44,alexander sorloth,,Otra liga
+Sander Gard Bolin Berge,Norway,Fulham FC,67,MID,25.0,5,480,0,0,0,0,0,0,0,6.9,sander berge,1998-02-14,Premier League
+Erling Braut Haaland,Norway,Manchester City FC,51,FWD,200.0,5,465,7,0,20,0,0,0,0,7.9,erling haaland,2000-07-21,Premier League
+Martín Odegaard,Norway,Arsenal FC,69,MID,6.78,5,471,0,3,9,0,0,0,0,6.94,martin odegaard,,Otra liga
+Jørgen Strand Strand Larsen,Norway,Crystal Palace FC,28,FWD,9.5,2,105,0,0,2,0,0,0,0,6.1,jørgen larsen,2000-02-06,Premier League
+Sander Tangvik,Norway,Hamburger SV,0,GK,3.0,0,0,0,0,0,0,0,0,0,,sander tangvik,2002-11-29,Bundesliga
+Egil Selvik,Norway,Watford FC,7,GK,1.5,1,90,0,0,0,0,0,4,4,6.7,egil selvik,1997-07-30,Ligue 1
+Fredrik Aursnes,Norway,SL Benfica,23,MID,15.0,6,303,0,0,2,0,0,0,0,6.72,fredrik aursnes,1995-12-10,Otra liga
+Fredrik André Bjorkan,Norway,FK Bodø/Glimt,21,DEF,9.61,1,46,0,0,0,0,0,0,0,6.0,fredrik bjorkan,,Otra liga
+Marcus Holmgren Holmgren Pedersen,Norway,Torino FC,32,DEF,7.06,4,234,1,0,1,0,0,0,0,6.5,marcus pedersen,2000-07-16,Otra liga
+Torbjørn Lysaker Heggem,Norway,Bologna FC,16,DEF,13.0,5,444,0,0,1,0,0,0,0,6.74,torbjørn heggem,1999-01-12,Serie A
+Kristian Thorstvedt,Norway,US Sassuolo,38,MID,12.0,2,63,0,0,3,0,0,0,0,6.6,kristian thorstvedt,1999-03-13,Serie A
+Thelonious Gerard Aasgaard,Norway,Rangers FC,8,MID,2.8,1,90,1,0,2,0,0,0,0,7.9,thelonious aasgaard,,Otra liga
+Antonio Eromonsele Nordby Nusa,Norway,RB Leipzig,25,FWD,32.0,6,319,1,0,6,1,0,0,0,6.62,antonio nusa,2005-04-17,Bundesliga
+Andreas Rædergård Schjelderup,Norway,SL Benfica,13,MID,8.22,6,251,1,2,3,0,0,0,0,7.07,andreas schjelderup,2004-06-01,Otra liga
+Oscar Bobb,Norway,Fulham FC,21,MID,28.0,6,222,0,0,4,0,0,0,0,6.78,oscar bobb,2003-07-12,Premier League
+Jens Petter Hauge,Norway,FK Bodø/Glimt,15,MID,12.0,1,7,0,0,0,0,0,0,0,6.3,jens hauge,1999-10-12,Otra liga
+Sondre Klingen Langas,Norway,Derby County FC,3,DEF,4.0,1,24,0,0,0,0,0,0,0,6.3,sondre langas,2001-02-02,Otra liga
+Henrik Sælebakke Falchener,Norway,Viking Stavanger,1,DEF,18.37,1,66,0,0,0,0,0,0,0,5.6,henrik falchener,2003-05-08,Otra liga
+Julian Ryerson,Norway,Borussia Dortmund,44,FWD,25.0,4,226,0,0,0,0,0,0,0,6.88,julian ryerson,1997-11-17,Bundesliga
+Juan Agustín Musso,Argentina,Atlético De Madrid,4,GK,3.0,0,0,0,0,0,0,0,0,0,,juan musso,1994-05-06,LaLiga
+Marcos Nicolás Senesi,Argentina,AFC Bournemouth,3,DEF,140.83,2,109,0,0,1,0,0,0,0,6.6,marcos senesi,1997-05-10,Premier League
+Nicolás Alejandro Tagliafico,Argentina,Olympique Lyonnais,76,DEF,4.0,7,478,0,0,0,0,0,0,0,6.66,nicolas tagliafico,1992-08-31,Ligue 1
+Gonzalo Ariel Montiel,Argentina,CA River Plate,40,DEF,4.5,6,189,0,0,1,0,0,0,0,6.62,gonzalo montiel,1997-01-01,Otra liga
+Leandro Daniel Paredes,Argentina,CA Boca Juniors,77,MID,5.0,7,473,0,0,4,2,1,0,0,7.21,leandro paredes,1994-06-29,Otra liga
+Lisandro Martinez,Argentina,Manchester United FC,29,DEF,40.0,7,625,1,0,4,2,0,0,0,7.29,lisandro martinez,1998-01-18,Premier League
+Rodrigo Javier De Paul,Argentina,Inter Miami CF,88,MID,42.83,7,494,0,1,2,0,0,0,0,6.97,rodrigo paul,1994-05-24,Otra liga
+Valentin Barco,Argentina,RC Strasbourg,4,MID,40.0,1,19,0,0,0,0,0,0,0,6.8,valentin barco,2004-07-23,Premier League
+Julián Alvarez,Argentina,Atlético De Madrid,52,FWD,100.0,8,601,2,0,11,0,0,0,0,6.58,julian alvarez,2000-01-31,LaLiga
+Lionel Andrés Messi,Argentina,Inter Miami CF,200,FWD,15.0,8,740,8,4,35,0,0,0,0,8.79,lionel messi,1987-06-24,Otra liga
+Giovani Lo Celso,Argentina,Real Betis,67,MID,8.0,1,60,1,0,1,0,0,0,0,7.9,giovani celso,1996-04-09,LaLiga
+Geronimo Rulli,Argentina,Olympique Marseille,8,GK,6.0,0,0,0,0,0,0,0,0,0,,geronimo rulli,1992-05-20,Premier League
+Cristian Gabriel Romero,Argentina,Tottenham Hotspur FC,52,DEF,45.0,7,611,1,0,3,2,0,0,0,7.17,cristian romero,,Otra liga
+Exequiel Alejandro Palacios,Argentina,Bayer 04 Leverkusen,40,MID,42.83,1,90,0,0,0,0,0,0,0,6.8,exequiel palacios,1998-10-05,Premier League
+Nicolas Ivan Gonzalez,Argentina,Atlético De Madrid,52,MID,22.0,7,255,0,1,7,0,0,0,0,6.81,nicolas gonzalez,1998-04-06,Serie A
+Thiago Ezequiel Almada,Argentina,Atlético De Madrid,17,FWD,15.0,5,242,0,0,5,1,0,0,0,6.82,thiago almada,2001-04-26,Otra liga
+Giuliano Simeone,Argentina,Atlético De Madrid,13,FWD,40.0,3,194,0,0,1,0,0,0,0,6.17,giuliano simeone,2002-12-18,LaLiga
+Nicolas Paz,Argentina,Como,10,FWD,91.13,2,70,0,0,1,0,0,0,0,6.65,nicolas paz,,Otra liga
+Nicolas Hernan Gonzalo Otamendi,Argentina,SL Benfica,133,DEF,42.83,7,244,0,0,1,0,0,0,0,6.8,nicolas otamendi,1988-02-12,Otra liga
+Alexis Mac Allister,Argentina,Liverpool FC,47,MID,70.0,8,750,1,1,13,1,0,0,0,6.74,alexis allister,1998-12-24,Premier League
+Jose Manuel Alberto Lopez,Argentina,SE Palmeiras,5,FWD,25.0,2,18,0,1,1,1,0,0,0,6.45,jose lopez,2000-12-06,Otra liga
+Lautaro Javier Martinez,Argentina,FC Internazionale Milano,78,FWD,85.0,7,310,3,0,10,1,0,0,0,6.76,lautaro martinez,1997-08-22,Serie A
+Damián Emiliano Martinez,Argentina,Aston Villa FC,60,GK,12.0,8,810,0,0,0,0,0,23,8,7.03,damian martinez,,Otra liga
+Enzo Jeremías Fernandez,Argentina,Chelsea FC,43,MID,90.0,7,663,1,0,12,2,1,0,0,7.01,enzo fernandez,2001-01-17,Premier League
+Facundo Axel Medina,Argentina,Olympique Marseille,10,DEF,18.0,5,309,0,1,0,1,0,0,0,6.93,facundo medina,1999-05-28,Bundesliga
+Nahuel Molina,Argentina,Atlético De Madrid,59,DEF,105.58,7,531,0,0,1,0,0,0,0,6.44,nahuel molina,1998-04-06,Serie A
+Melvin Feycal Mastil,Algeria,FC Stade Nyonnais,2,GK,0.3,0,0,0,0,0,0,0,0,0,,melvin mastil,2000-02-19,Otra liga
+Aissa Mandi,Algeria,Lille OSC,120,DEF,1.0,4,360,0,0,0,0,0,0,0,6.65,aissa mandi,1991-10-22,LaLiga
+Achref Abada,Algeria,USM Alger,10,DEF,1.0,0,0,0,0,0,0,0,0,0,,achref abada,1999-06-15,Otra liga
+Mohamed Amine Tougai,Algeria,Espérance De Tunisie,30,DEF,1.3,0,0,0,0,0,0,0,0,0,,mohamed tougai,,Otra liga
+Zineddine Belaid,Algeria,JS Kabylie,18,DEF,1.8,2,23,0,0,0,0,0,0,0,6.75,zineddine belaid,,Otra liga
+Ramiz Larbi Zerrouki,Algeria,FC Twente,54,MID,6.5,3,111,0,0,0,1,0,0,0,6.43,ramiz zerrouki,1998-05-26,Otra liga
+Riyad Karim Mahrez,Algeria,Al Ahli FC,117,FWD,5.0,4,282,2,2,6,0,0,0,0,7.28,riyad mahrez,1991-02-21,Otra liga
+Houssem-Eddine Chaabane Aouar,Algeria,Al Ittihad,24,MID,8.0,3,174,0,2,3,0,0,0,0,6.87,houssem-eddine aouar,,Otra liga
+Amine Ferid Gouiri,Algeria,Olympique Marseille,24,FWD,6.32,4,253,1,0,3,0,0,0,0,6.68,amine gouiri,2000-02-16,Ligue 1
+Fares Chaibi,Algeria,Eintracht Frankfurt,32,MID,15.0,4,360,0,0,9,1,0,0,0,6.5,fares chaibi,2002-11-28,Bundesliga
+Anis Hadj Moussa,Algeria,Feyenoord Rotterdam,16,FWD,23.0,3,97,0,0,2,0,0,0,0,6.5,anis moussa,2002-02-11,Otra liga
+Ahmed Nadhir Benbouali,Algeria,Györi ETO FC,4,FWD,0.6,1,45,1,0,2,0,0,0,0,7.6,ahmed benbouali,,Otra liga
+Jaouen Djimmy Hadjam,Algeria,BSC Young Boys,18,DEF,7.0,3,108,0,0,1,0,0,0,0,6.8,jaouen hadjam,2003-03-26,Premier League
+Hicham Boudaoui,Algeria,OGC Nice,35,MID,12.0,3,128,0,0,0,1,0,0,0,6.7,hicham boudaoui,1999-09-23,Ligue 1
+Rayan Ait-Nouri,Algeria,Manchester City FC,31,DEF,40.0,4,284,0,0,1,0,0,0,0,6.53,rayan ait-nouri,,Otra liga
+Oussama Benbot,Algeria,USM Alger,3,GK,0.85,1,90,0,0,0,0,0,0,3,5.2,oussama benbot,,Otra liga
+Rafik Belghali,Algeria,Hellas Verona FC,14,DEF,7.0,4,333,1,0,3,0,0,0,0,6.63,rafik belghali,2002-06-07,Serie A
+Mohammed Elamine Amoura,Algeria,VfL Wolfsburg,48,FWD,20.0,1,26,0,0,0,0,0,0,0,6.4,mohammed amoura,2000-05-09,Ligue 1
+Nabil Bentaleb,Algeria,Lille OSC,61,MID,4.5,4,288,0,0,1,0,0,0,0,6.93,nabil bentaleb,1994-11-24,Ligue 1
+Adil Boulbina,Algeria,Al Duhail SC,12,FWD,3.0,2,16,0,0,0,0,0,0,0,6.3,adil boulbina,2003-05-02,Otra liga
+Selmane Rami Bensebaini,Algeria,Borussia Dortmund,83,DEF,10.56,4,341,0,0,2,0,0,0,0,6.8,selmane bensebaini,,Otra liga
+Ibrahim Maza,Algeria,Bayer 04 Leverkusen,18,MID,45.0,4,352,0,0,11,0,0,0,0,6.55,ibrahim maza,2005-11-24,Bundesliga
+Luca Zinedine Zidane,Algeria,Granada CF,8,GK,1.0,3,270,0,0,0,0,0,8,6,6.5,luca zidane,1998-05-13,Otra liga
+Yassine Titraoui,Algeria,Sporting Charleroi,5,MID,4.81,0,0,0,0,0,0,0,0,0,,yassine titraoui,,Otra liga
+Fares Ghedjemis,Algeria,Frosinone,1,FWD,0.6,1,1,0,0,0,0,0,0,0,6.52,fares ghedjemis,2002-09-06,Serie A
+Samir Sophian Chergui,Algeria,Paris FC,5,DEF,3.0,1,19,0,0,0,0,0,0,0,6.2,samir chergui,1999-02-06,Ligue 1
+Alexander Schlager,Austria,FC Red Bull Salzburg,27,GK,2.0,4,360,0,0,0,0,0,12,9,6.45,alexander schlager,1996-02-01,Bundesliga
+David Leopold Affengruber,Austria,Elche CF,1,DEF,20.0,0,0,0,0,0,0,0,0,0,,david affengruber,2001-03-19,Premier League
+Kevin Danso,Austria,Tottenham Hotspur FC,33,DEF,20.0,4,239,0,0,1,0,0,0,0,6.7,kevin danso,1998-09-19,Premier League
+Xaver Schlager,Austria,RB Leipzig,52,MID,10.0,4,240,0,1,1,0,0,0,0,6.43,xaver schlager,1997-09-28,Premier League
+Stefan Posch,Austria,1. FSV Mainz 05,53,DEF,6.0,4,332,0,0,3,2,0,0,0,5.73,stefan posch,1997-05-14,Bundesliga
+Nicolas Seiwald,Austria,RB Leipzig,48,MID,25.0,4,315,0,1,3,0,0,0,0,6.88,nicolas seiwald,2001-05-04,Bundesliga
+Marko Arnautovic,Austria,FK Crvena Zvezda,134,FWD,2.0,4,143,2,0,3,1,0,0,0,6.85,marko arnautovic,1989-04-19,Otra liga
+David Alaba,Austria,Real Madrid C. F.,114,DEF,3.0,4,278,0,1,2,0,0,0,0,7.08,david alaba,1992-06-24,Otra liga
+Marcel Sabitzer,Austria,Borussia Dortmund,99,MID,6.0,4,360,1,0,5,1,0,0,0,6.88,marcel sabitzer,1994-03-17,Bundesliga
+Florian Grillitsch,Austria,SC Braga,59,MID,2.5,2,89,0,0,0,0,0,0,0,6.75,florian grillitsch,1995-08-07,Serie A
+Michael Gregoritsch,Austria,FC Augsburg,75,FWD,1.5,3,189,0,1,1,0,0,0,0,6.5,michael gregoritsch,1994-04-18,Bundesliga
+Florian Wiegele,Austria,FC Viktoria Plze ň,1,GK,2.2,0,0,0,0,0,0,0,0,0,,florian wiegele,2001-03-21,Otra liga
+Patrick Pentz,Austria,Brøndby IF,18,GK,2.2,0,0,0,0,0,0,0,0,0,,patrick pentz,1997-01-02,Otra liga
+Saša Kalajdzic,Austria,LASK Linz,23,FWD,4.0,3,77,1,0,4,0,0,0,0,6.67,sasa kalajdzic,1997-07-07,Otra liga
+Philipp Lienhart,Austria,SC Freiburg,42,DEF,10.0,2,180,0,0,1,0,0,0,0,6.4,philipp lienhart,1996-07-11,Bundesliga
+Phillip Mwene,Austria,1. FSV Mainz 05,31,DEF,1.5,2,149,0,0,1,0,0,0,0,6.1,phillip mwene,,Otra liga
+Carney Chibueze Chukwuemeka,Austria,Borussia Dortmund,4,MID,9.86,3,81,0,0,2,0,0,0,0,6.37,carney chukwuemeka,2003-10-20,Bundesliga
+Romano Schmid,Austria,SV Werder Bremen,35,MID,15.0,4,267,1,0,2,0,0,0,0,6.75,romano schmid,2000-01-27,Serie A
+Dejan Ljubicic,Austria,FC Schalke 04,9,MID,5.0,0,0,0,0,0,0,0,0,0,,dejan ljubicic,1997-10-08,Bundesliga
+Konrad Laimer,Austria,FC Bayern München,58,MID,32.0,4,360,0,0,1,1,0,0,0,6.43,konrad laimer,1997-05-27,Bundesliga
+Patrick Wimmer,Austria,VfL Wolfsburg,31,FWD,12.0,2,19,0,0,1,0,0,0,0,6.35,patrick wimmer,2001-05-30,Bundesliga
+Alexander Prass,Austria,TSG Hoffenheim,19,MID,9.4,2,28,0,0,0,0,0,0,0,6.3,alexander prass,2001-05-26,Bundesliga
+Marco Friedl,Austria,SV Werder Bremen,11,DEF,10.0,1,23,0,0,0,0,0,0,0,6.5,marco friedl,1998-03-16,Bundesliga
+Paul Wanner,Austria,PSV Eindhoven,4,MID,22.0,4,232,0,0,1,0,0,0,0,6.38,paul wanner,2005-12-23,Otra liga
+Michael Svoboda,Austria,Venezia FC,4,DEF,0.9,0,0,0,0,0,0,0,0,0,,michael svoboda,1998-10-15,Premier League
+Alessandro Andre Schoepf,Austria,Wolfsberger AC,35,MID,10.26,0,0,0,0,0,0,0,0,0,,alessandro schoepf,,Otra liga
+Mo'ien Hasan Yazeed Abulaila,Jordan,Al Hussein SC,77,GK,2.32,3,270,0,0,0,0,0,11,8,6.33,mo'ien abulaila,,Otra liga
+Ali Hasan Mohammad,Jordan,Al Karma SC,56,DEF,3.71,1,5,0,0,1,0,0,0,0,6.52,ali mohammad,,Otra liga
+Mousa Musallam Abdallah Nasib,Jordan,Al Zawra'a SC,66,DEF,4.33,3,261,0,0,0,0,0,0,0,6.37,mousa nasib,,Otra liga
+Ali Mohammad Husam Abudahab,Jordan,Al Faisaly SC,17,DEF,3.87,2,180,0,0,0,1,0,0,0,6.35,ali abudahab,,Otra liga
+Mousa Mahmoud Yazan Alarab,Jordan,FC Seoul,81,DEF,1.96,3,270,0,0,0,1,0,0,0,6.03,mousa alarab,,Otra liga
+Rasem Adel Amer Jamous,Jordan,Al Zawra'a SC,19,MID,4.11,1,14,0,0,0,0,0,0,0,6.4,rasem jamous,,Otra liga
+Faisal Yousef Mohammad,Jordan,Raja Casablanca,40,FWD,4.6,2,2,0,0,0,1,0,0,0,6.35,faisal mohammad,,Otra liga
+Mahmoud Ali Noor Alrawabdeh,Jordan,Selangor FC,69,MID,2.48,3,270,0,1,1,0,0,0,0,6.63,mahmoud alrawabdeh,,Otra liga
+Iyad Ali Ali Olwan,Jordan,Al Sailiya SC,67,FWD,4.37,3,270,1,0,6,0,0,0,0,6.87,iyad olwan,,Otra liga
+Mohammad Mousa Mousa Altamari,Jordan,Stade Rennais FC,93,FWD,6.01,3,216,1,1,8,0,0,0,0,6.93,mohammad altamari,,Otra liga
+Burhan Shehadeh Odeh Fakhoury,Jordan,Pyramids FC,11,FWD,2.89,0,0,0,0,0,0,0,0,0,,burhan fakhoury,,Otra liga
+Zaid Khaleel Nour Baniateyah,Jordan,Al Faisaly SC,5,GK,1.91,0,0,0,0,0,0,0,0,0,,zaid baniateyah,,Otra liga
+Nayef Ahmad Mahmoud Almardi,Jordan,Al Hussein SC,88,FWD,1.88,3,128,0,0,1,0,0,0,0,6.6,nayef almardi,,Otra liga
+Ayed Fadel Rajaei Ayed,Jordan,Al Hussein SC,73,MID,4.23,0,0,0,0,0,0,0,0,0,,ayed ayed,,Otra liga
+Mohammad Sami Ibrahim,Jordan,Al Karma SC,57,MID,4.11,0,0,0,0,0,0,0,0,0,,mohammad ibrahim,,Otra liga
+Majed Jamil Mohammad Abualnadi,Jordan,Selangor FC,19,DEF,6.87,1,72,0,0,1,0,0,0,0,6.57,majed abualnadi,,Otra liga
+Amer Saleem Saleem,Jordan,Al Hussein SC,13,DEF,5.5,3,20,0,0,0,0,0,0,0,5.8,amer saleem,,Otra liga
+Ahmed Mohammad Mohammad,Jordan,Al Hussein SC,0,MID,3.83,0,0,0,0,0,0,0,0,0,,ahmed mohammad,,Otra liga
+Ahmad Salameh Saed,Jordan,Al Hussein SC,22,DEF,6.87,1,9,0,0,1,0,0,0,0,6.52,ahmad saed,,Otra liga
+Mahmoud Saleh Mohannad Abutaha,Jordan,Al-Quwa Al-Jawiya,31,MID,6.15,3,265,0,0,1,1,0,0,0,6.63,mahmoud abutaha,,Otra liga
+Mahmoud Ahmed Nizar Alrashdan,Jordan,Qatar SC,48,MID,5.82,3,256,1,0,2,0,0,0,0,6.57,mahmoud alrashdan,,Otra liga
+Ra'ed Mahmoud Abdallah Alfakhori,Jordan,Al Wahdat SC,16,GK,3.99,3,149,0,0,0,0,0,7,6,6.37,ra'ed alfakhori,,Otra liga
+Manel Farhan Ehsan Haddad,Jordan,Al Hussein SC,91,DEF,2.22,3,262,0,1,1,0,0,0,0,6.43,manel haddad,,Otra liga
+Ahmad Ali Ali Azaizeh,Jordan,Al Shabab FC,5,FWD,4.11,3,53,0,0,2,0,0,0,0,6.7,ahmad azaizeh,,Otra liga
+Ratib Mohammad Mohammad Aldaoud,Jordan,Al Wahdat SC,14,MID,5.37,1,2,0,0,0,0,0,0,0,6.52,ratib aldaoud,,Otra liga
+Said Ghazi Anas Badawi,Jordan,Al Faisaly SC,1,DEF,3.39,0,0,0,0,0,0,0,0,0,,said badawi,,Otra liga
+Diogo Diogo Costa,Portugal,FC Porto,44,GK,41.9,5,450,0,0,0,0,0,23,3,7.46,diogo costa,1999-09-19,Otra liga
+SEMEDONélson Nelson,Portugal,Fenerbahçe SK,51,DEF,26.71,4,123,0,0,0,1,0,0,0,6.55,semedonelson nelson,,Otra liga
+Rúben Ruben Dias,Portugal,Manchester City FC,76,DEF,59.08,4,360,0,0,0,1,0,0,0,7.25,ruben dias,1997-05-14,Premier League
+Tomás Tomas Araujo,Portugal,SL Benfica,6,DEF,51.84,1,90,0,0,0,1,0,0,0,6.9,tomas araujo,2002-05-16,Otra liga
+Diogo Diogo Dalot,Portugal,Manchester United FC,35,DEF,57.42,2,63,0,0,1,0,0,0,0,6.85,diogo dalot,1999-03-18,Premier League
+Luiz Matheus,Portugal,Manchester City FC,20,MID,36.41,1,1,0,0,0,0,0,0,0,6.52,luiz matheus,,Otra liga
+Ronaldo Cristiano Ronaldo,Portugal,Al Nassr FC,229,FWD,10.0,5,441,3,0,18,0,0,0,0,7.02,ronaldo ronaldo,,Otra liga
+Miguel Bruno,Portugal,Manchester United FC,90,MID,27.56,5,423,0,1,2,0,0,0,0,6.91,miguel bruno,,Otra liga
+RAMOSGonçalo Goncalo,Portugal,Paris Saint-Germain,26,FWD,61.03,2,34,1,0,2,0,0,0,0,6.7,ramosgoncalo goncalo,,Otra liga
+Bernardo Bernardo Silva,Portugal,Manchester City FC,110,MID,22.0,4,95,0,0,1,2,0,0,0,6.38,bernardo silva,1994-08-10,LaLiga
+João Joao Felix,Portugal,Al Nassr FC,54,FWD,17.43,3,204,0,0,6,0,0,0,0,6.67,joao felix,1999-11-10,Otra liga
+Pedro Jose Sa,Portugal,Wolverhampton Wanderers FC,5,GK,58.28,0,0,0,0,0,0,0,0,0,,pedro sa,,Otra liga
+Renato Renato Veiga,Portugal,Villarreal CF,14,DEF,49.78,5,450,0,0,2,2,0,0,0,7.18,renato veiga,2003-07-29,LaLiga
+Gonçalo Goncalo Inacio,Portugal,Sporting CP,22,DEF,20.98,0,0,0,0,0,0,0,0,0,,goncalo inacio,2001-08-25,Otra liga
+Pedro Joao Neves,Portugal,Paris Saint-Germain,23,MID,41.9,5,390,1,0,3,0,0,0,0,7.14,pedro neves,,Otra liga
+António Francisco Trincao,Portugal,Sporting CP,18,FWD,20.4,1,27,0,0,1,0,0,0,0,6.3,antonio trincao,,Otra liga
+Alexandre Rafael Leao,Portugal,AC Milan,45,FWD,50.0,5,154,1,1,4,0,0,0,0,6.88,alexandre leao,,Otra liga
+Pedro Pedro Neto,Portugal,Chelsea FC,26,FWD,29.1,5,354,0,1,1,0,0,0,0,6.84,pedro neto,2000-03-09,Premier League
+Manuel Goncalo,Portugal,Real Sociedad,35,FWD,41.9,0,0,0,0,0,0,0,0,0,,manuel goncalo,,Otra liga
+Pedro Joao Cancelo,Portugal,FC Barcelona,69,DEF,26.5,5,316,0,1,3,0,0,0,0,6.9,pedro cancelo,,Otra liga
+Diogo Ruben,Portugal,Al Hilal SC,67,MID,39.75,2,55,0,0,2,0,0,0,0,6.56,diogo ruben,,Otra liga
+Tiago Rui Silva,Portugal,Sporting CP,3,GK,20.6,0,0,0,0,0,0,0,0,0,,tiago silva,,Otra liga
+Vitor Vitinha,Portugal,Paris Saint-Germain,39,MID,140.0,5,381,0,1,4,0,0,0,0,7.3,vitor vitinha,,Otra liga
+Samuel Samu Costa,Portugal,RCD Mallorca,6,DEF,26.66,1,20,0,0,0,0,0,0,0,7.0,samuel costa,2000-11-27,Otra liga
+Alexandre Nuno,Portugal,Paris Saint-Germain,45,DEF,56.22,5,398,1,0,1,0,0,0,0,6.84,alexandre nuno,,Otra liga
+Francisco Francisco Conceicao,Portugal,Juventus FC,18,FWD,55.99,4,122,0,0,2,0,0,0,0,6.8,francisco conceicao,2002-12-14,Serie A
+Lionel Nzau Mpasi,Congo DR,Le Havre AC,29,GK,0.4,4,360,0,0,0,0,0,12,5,6.83,lionel mpasi,1994-08-01,Ligue 1
+Wan Wan-Bissaka,Congo DR,West Ham United FC,13,DEF,4.12,4,355,0,0,0,0,0,0,0,7.0,wan wan-bissaka,,Otra liga
+Steve Nkanu Kapuadi,Congo DR,Widzew Ł ód ź,4,DEF,2.5,2,180,0,0,1,0,0,0,0,6.35,steve kapuadi,1998-04-30,Otra liga
+Axel Tuanzebe,Congo DR,Burnley FC,14,DEF,5.0,4,360,0,0,0,0,0,0,0,6.68,axel tuanzebe,1997-11-14,Ligue 1
+Dylan Buduka Batubinsika,Congo DR,AEL FC,15,DEF,6.1,0,0,0,0,0,0,0,0,0,,dylan batubinsika,1996-02-15,Otra liga
+Ngal’ayel Mukau,Congo DR,Lille OSC,15,MID,15.0,4,197,0,0,1,0,0,0,0,6.55,ngal’ayel mukau,,Otra liga
+Nathanaël Mbuku,Congo DR,Montpellier HSC,19,MID,2.0,3,144,0,0,3,1,0,0,0,6.73,nathanael mbuku,2002-03-16,Bundesliga
+Samuel Alain Moutoussamy,Congo DR,Atromitos FC,59,MID,1.2,4,333,0,0,3,1,0,0,0,6.78,samuel moutoussamy,1996-08-12,Otra liga
+Kibambe Brian Cipenga,Congo DR,CD Castellón,8,FWD,2.0,2,148,1,0,6,0,0,0,0,6.75,kibambe cipenga,,Otra liga
+Theo Mbulofeko Batombo Bongonda,Congo DR,FC Spartak Moscow,38,MID,3.0,2,32,0,0,2,0,0,0,0,6.54,theo bongonda,1995-11-20,Otra liga
+Gaël Roméo Kakuta,Congo DR,AEL FC,31,FWD,5.5,0,0,0,0,0,0,0,0,0,,gael kakuta,1991-06-21,Otra liga
+Joris Kayembe,Congo DR,KRC Genk,27,DEF,2.34,4,43,0,0,1,0,0,0,0,6.78,joris kayembe,1994-08-08,Otra liga
+Meschack Lina Elia,Congo DR,Alanyaspor,68,FWD,1.5,2,44,0,1,2,0,0,0,0,6.7,meschack elia,1997-08-06,Otra liga
+Noah Junior Sadiki,Congo DR,Sunderland AFC,21,MID,35.0,4,257,0,0,0,2,0,0,0,6.83,noah sadiki,2004-12-17,Premier League
+Tshibola Tshibola,Congo DR,Kilmarnock FC,17,MID,4.42,0,0,0,0,0,0,0,0,0,,tshibola tshibola,,Otra liga
+Timothy Bruce Munzoko Fayulu,Congo DR,FC Noah,3,GK,0.8,0,0,0,0,0,0,0,0,0,,timothy fayulu,1999-07-24,Otra liga
+Cedric Bakambu,Congo DR,Real Betis,71,FWD,1.2,3,193,0,0,3,0,0,0,0,6.4,cedric bakambu,1991-04-11,Otra liga
+Charles Monginda Pickel,Congo DR,RCD Espanyol,35,MID,2.5,2,35,0,0,1,1,0,0,0,6.5,charles pickel,1997-05-15,Otra liga
+Mayele Fiston Mayele,Congo DR,Pyramids FC,36,FWD,5.34,2,40,1,0,5,0,0,0,0,6.6,mayele mayele,,Otra liga
+Yoane Wissa,Congo DR,Newcastle United FC,39,FWD,25.0,4,360,3,0,11,0,0,0,0,7.13,yoane wissa,1996-09-03,Premier League
+Matthieu Luka Epolo,Congo DR,Standard Liège,1,GK,8.0,0,0,0,0,0,0,0,0,0,,matthieu epolo,2005-01-15,Otra liga
+Mangulu Chancel Mbemba,Congo DR,Lille OSC,110,DEF,2.0,4,360,0,0,1,1,0,0,0,6.8,mangulu mbemba,,Otra liga
+Simon Bokote Banza,Congo DR,Al Jazira,16,FWD,11.0,2,38,0,0,0,0,0,0,0,6.5,simon banza,1996-08-13,Otra liga
+Gédéon Tchingoma Kyatengwa Kalulu,Congo DR,Aris Limassol FC,29,DEF,3.5,1,5,0,0,1,0,0,0,0,6.52,gedeon kalulu,1997-08-29,Otra liga
+Edo Kayembe Kayembe,Congo DR,Watford FC,43,MID,4.0,3,159,0,0,2,0,0,0,0,6.47,edo kayembe,1998-06-03,Otra liga
+Arthur Fuka Masuaku,Congo DR,RC Lens,45,DEF,5.11,4,317,0,1,0,0,0,0,0,6.85,arthur masuaku,1993-11-07,Otra liga
+Utkir Yusupov,Uzbekistan,PFC Navbahor Namangan,46,GK,0.5,1,90,0,0,0,0,0,6,3,5.4,utkir yusupov,1991-01-04,Otra liga
+Abdukodir Khusanov,Uzbekistan,Manchester City FC,28,DEF,50.0,3,270,0,0,0,2,0,0,0,6.13,abdukodir khusanov,2004-02-29,Premier League
+Khojiakbar Alijonov,Uzbekistan,Pakhtakor Tashkent FK,52,DEF,1.3,2,134,0,0,0,0,0,0,0,6.15,khojiakbar alijonov,,Otra liga
+Farrukh Sayfiev,Uzbekistan,FK Neftchi Farg'ona,72,DEF,0.22,1,44,0,0,0,0,0,0,0,6.3,farrukh sayfiev,,Otra liga
+Rustamjon Ashurmatov,Uzbekistan,Esteghlal Tehran FC,52,DEF,3.38,3,257,0,0,0,0,0,0,0,6.2,rustamjon ashurmatov,,Otra liga
+Akmal Mozgovoy,Uzbekistan,Pakhtakor Tashkent FK,26,MID,1.4,3,216,0,1,1,0,0,0,0,6.57,akmal mozgovoy,2000-04-02,Otra liga
+Otabek Shukurov,Uzbekistan,Baniyas Club,91,MID,1.5,3,238,0,0,2,0,0,0,0,6.6,otabek shukurov,1996-06-22,Otra liga
+Jamshid Iskanderov,Uzbekistan,FK Neftchi Farg'ona,46,MID,1.0,1,8,0,0,0,0,0,0,0,6.3,jamshid iskanderov,1993-10-16,Otra liga
+Odiljon Xamrobekov,Uzbekistan,Tractor Sazi Tabriz FC,76,MID,1.0,2,78,0,0,1,1,0,0,0,5.95,odiljon xamrobekov,,Otra liga
+Ruslanbek Jiyanov,Uzbekistan,PFC Navbahor Namangan,8,MID,0.8,1,1,0,0,0,0,0,0,0,6.52,ruslanbek jiyanov,2001-06-05,Otra liga
+Oston Urunov,Uzbekistan,Persepolis FC,46,MID,2.0,2,63,0,0,0,0,0,0,0,6.35,oston urunov,2000-12-19,Otra liga
+Abduvakhid Nematov,Uzbekistan,Nasaf Qarshi FC,15,GK,1.5,2,180,0,0,0,0,0,4,8,6.15,abduvakhid nematov,2001-03-20,Otra liga
+Sherzod Nasrullaev,Uzbekistan,Pakhtakor Tashkent FK,41,DEF,1.2,3,182,0,0,1,1,0,0,0,6.4,sherzod nasrullaev,,Otra liga
+Eldor Shomurodov,Uzbekistan,Ba ş ak ş ehir FK,94,FWD,7.0,3,270,1,0,4,0,0,0,0,6.57,eldor shomurodov,1995-06-29,Otra liga
+Umarbek Eshmurodov,Uzbekistan,Nasaf Qarshi FC,40,DEF,0.45,0,0,0,0,0,0,0,0,0,,umarbek eshmurodov,,Otra liga
+Botirali Ergashev,Uzbekistan,FK Neftchi Farg'ona,5,GK,0.5,0,0,0,0,0,0,0,0,0,,botirali ergashev,,Otra liga
+Dostonbek Khamdamov,Uzbekistan,Pakhtakor Tashkent FK,38,MID,0.9,2,102,0,0,2,0,0,0,0,6.45,dostonbek khamdamov,,Otra liga
+Abdulla Abdullaev,Uzbekistan,Dibba FC,30,DEF,0.5,2,180,0,0,0,0,0,0,0,6.4,abdulla abdullaev,,Otra liga
+Azizjon Ganiev,Uzbekistan,Al Bataeh Club,24,MID,2.0,2,122,0,0,1,0,0,0,0,6.7,azizjon ganiev,1998-02-22,Otra liga
+Azizbek Amonov,Uzbekistan,FK Dinamo Samarkand,14,FWD,0.5,1,13,0,0,1,0,0,0,0,6.4,azizbek amonov,1997-10-30,Otra liga
+Igor Sergeev,Uzbekistan,Persepolis FC,86,FWD,1.2,3,26,0,0,0,0,0,0,0,6.47,igor sergeev,1993-04-30,Otra liga
+Abbosbek Fayzullaev,Uzbekistan,Ba ş ak ş ehir FK,33,MID,7.0,3,223,1,0,3,0,0,0,0,6.77,abbosbek fayzullaev,2003-10-03,Otra liga
+Sherzod Esanov,Uzbekistan,FK Buxoro,1,MID,0.45,1,1,0,0,0,0,0,0,0,6.52,sherzod esanov,2003-02-01,Otra liga
+Behruzjon Karimov,Uzbekistan,Surkhon FK,3,DEF,0.35,2,180,0,0,2,0,0,0,0,6.25,behruzjon karimov,,Otra liga
+Avazbek Ulmasaliyev,Uzbekistan,OKMK FK,0,DEF,0.5,0,0,0,0,0,0,0,0,0,,avazbek ulmasaliyev,,Otra liga
+Jakhongir Urozov,Uzbekistan,FK Dinamo Samarkand,5,DEF,0.6,2,95,0,0,0,0,0,0,0,6.35,jakhongir urozov,,Otra liga
+David Ospina,Colombia,Atlético Nacional,130,GK,7.93,0,0,0,0,0,0,0,0,0,,david ospina,1988-08-31,Otra liga
+Daniel Munoz,Colombia,Crystal Palace FC,47,DEF,18.92,5,393,2,0,3,0,0,0,0,7.16,daniel munoz,1996-05-26,Premier League
+Jhon Janer Lucumi,Colombia,Bologna FC,38,DEF,19.29,5,478,0,0,2,1,0,0,0,7.14,jhon lucumi,1998-06-26,Serie A
+Santiago Arias,Colombia,CA Independiente,68,DEF,16.22,1,87,0,0,0,0,0,0,0,7.5,santiago arias,1992-01-13,Otra liga
+Kevin Duvan Castano,Colombia,CA River Plate,26,MID,12.48,2,15,0,0,0,0,0,0,0,6.7,kevin castano,2000-09-29,Otra liga
+Richard Rios,Colombia,SL Benfica,33,MID,25.32,5,135,0,0,5,0,0,0,0,6.6,richard rios,2000-06-02,Otra liga
+Luis Fernando Diaz,Colombia,FC Bayern München,75,FWD,50.0,5,480,1,1,19,0,0,0,0,6.98,luis diaz,1997-01-13,Bundesliga
+Jorge Andres Carrascal,Colombia,CR Flamengo,25,MID,12.2,0,0,0,0,0,0,0,0,0,,jorge carrascal,1998-05-25,Otra liga
+Jhon Andrés Cordoba,Colombia,FC Krasnodar,21,FWD,16.91,3,100,0,0,2,0,0,0,0,6.43,jhon cordoba,1993-05-11,Otra liga
+James David Rodriguez,Colombia,Minnesota United FC,127,MID,8.3,5,318,0,0,6,0,0,0,0,7.06,james rodriguez,1991-07-12,Otra liga
+Jhon Adolfo Arias,Colombia,SE Palmeiras,39,MID,24.77,5,382,1,0,9,0,0,0,0,7.26,jhon arias,1997-09-21,Otra liga
+Camilo Andres Vargas,Colombia,Atlas FC,43,GK,17.82,5,480,0,0,0,0,0,9,1,6.84,camilo vargas,1989-03-09,Otra liga
+Yerry Fernando Mina,Colombia,Cagliari,54,DEF,26.02,1,2,0,0,0,0,0,0,0,6.52,yerry mina,1994-09-23,Serie A
+Gustavo Adolfo Puerta,Colombia,Racing Santander,7,DEF,17.77,5,470,0,1,14,1,0,0,0,7.12,gustavo puerta,2003-07-23,Otra liga
+Juan Camilo Portilla,Colombia,Athletico Paranaense,10,MID,15.07,0,0,0,0,0,0,0,0,0,,juan portilla,1998-09-12,Otra liga
+Jefferson Andrés Lerma,Colombia,Crystal Palace FC,66,MID,27.02,5,412,0,0,5,1,0,0,0,6.78,jefferson lerma,1994-10-25,Premier League
+Johan Andrés Mojica,Colombia,RCD Mallorca,46,DEF,17.86,4,390,0,0,3,1,0,0,0,7.2,johan mojica,1992-08-21,LaLiga
+Willer Emilio Ditta,Colombia,CF Cruz Azul,5,DEF,18.14,0,0,0,0,0,0,0,0,0,,willer ditta,1997-01-23,Otra liga
+Juan Camilo Hernandez,Colombia,Real Betis,10,FWD,14.9,2,48,0,1,1,0,0,0,0,6.35,juan hernandez,,Otra liga
+Juan Fernando Quintero,Colombia,CA River Plate,49,MID,12.65,4,117,0,1,4,0,0,0,0,7.4,juan quintero,1995-03-23,Otra liga
+Jaminton Leandro Campaz,Colombia,CA Rosario Central,11,FWD,5.5,3,75,1,0,6,0,0,0,0,7.23,jaminton campaz,2000-05-24,Otra liga
+Deiver Machado,Colombia,FC Nantes,15,DEF,25.91,1,90,0,0,0,0,0,0,0,7.1,deiver machado,1993-09-02,Otra liga
+Davinson Sanchez,Colombia,Galatasaray SK,80,DEF,14.98,5,480,0,0,6,1,0,0,0,7.2,davinson sanchez,1996-06-12,Otra liga
+Álvaro David Montero,Colombia,CA Vélez Sarsfield,12,GK,8.14,0,0,0,0,0,0,0,0,0,,alvaro montero,1995-03-29,Otra liga
+Luis Javier Suarez,Colombia,Sporting CP,13,FWD,20.33,5,332,0,1,9,1,0,0,0,6.44,luis suarez,1997-12-02,Otra liga
+Carlos Andrés Gomez,Colombia,CR Vasco Da Gama,9,FWD,17.17,1,1,0,0,0,0,0,0,0,6.6,carlos gomez,2002-09-12,Otra liga
+Jordan Lee Pickford,England,Everton FC,85,GK,13.0,7,660,0,0,0,0,0,19,8,6.53,jordan pickford,1994-03-07,Premier League
+Ezri Ngoyo Konsa,England,Aston Villa FC,21,DEF,51.27,8,647,1,0,3,0,0,0,0,6.81,ezri konsa,1997-10-23,Premier League
+Nico Oreilly,England,Manchester City FC,6,DEF,67.44,7,464,0,0,7,1,0,0,0,6.49,nico oreilly,,Otra liga
+Declan Rice,England,Arsenal FC,74,MID,120.0,7,559,1,2,6,2,0,0,0,7.33,declan rice,1999-01-14,Premier League
+John Stones,England,Manchester City FC,90,DEF,12.0,5,331,0,0,1,0,0,0,0,6.68,john stones,1994-05-28,Serie A
+Keaninkin Marc-Isreal Guehi,England,Manchester City FC,30,DEF,26.1,8,663,0,0,1,1,0,0,0,7.08,keaninkin guehi,,Otra liga
+Bukayo Ayoyinka Saka,England,Arsenal FC,50,FWD,110.0,7,358,3,3,13,0,0,0,0,7.31,bukayo saka,2001-09-05,Premier League
+Elliot Junior Anderson,England,Nottingham Forest FC,10,MID,75.0,8,634,0,1,7,1,0,0,0,7.18,elliot anderson,2002-11-06,Premier League
+Harry Edward Kane,England,FC Bayern München,115,FWD,60.0,7,654,6,1,23,0,0,0,0,7.26,harry kane,1993-07-28,Bundesliga
+Jude Victor William Bellingham,England,Real Madrid C. F.,49,MID,130.0,8,620,7,1,19,1,0,0,0,7.81,jude bellingham,2003-06-29,LaLiga
+Marcus Rashford,England,FC Barcelona,73,FWD,40.0,5,220,1,1,2,0,0,0,0,6.92,marcus rashford,1997-10-31,Premier League
+Trevoh Tom Chalobah,England,Chelsea FC,1,DEF,40.0,1,1,0,0,0,0,0,0,0,6.52,trevoh chalobah,1999-07-05,Serie A
+Dean Bradley Henderson,England,Crystal Palace FC,5,GK,28.0,1,90,0,0,0,0,0,5,4,7.4,dean henderson,1997-03-12,Premier League
+Jordan Brian Henderson,England,Brentford FC,90,MID,1.2,2,7,0,0,2,1,0,0,0,6.53,jordan henderson,1990-06-17,Premier League
+Daniel Johnson Burn,England,Newcastle United FC,8,DEF,4.0,3,29,0,0,0,0,0,0,0,6.57,daniel burn,,Otra liga
+Kobbie Boateng Mainoo,England,Manchester United FC,14,MID,70.0,0,0,0,0,0,0,0,0,0,,kobbie mainoo,2005-04-19,Premier League
+Morgan Elliot Rogers,England,Aston Villa FC,16,MID,90.0,7,336,0,1,3,0,0,0,0,6.69,morgan rogers,2002-07-26,Premier League
+Anthony Michael Gordon,England,Newcastle United FC,20,FWD,65.0,6,400,1,3,6,0,0,0,0,6.88,anthony gordon,2001-02-24,LaLiga
+George Arthur Watkins,England,Aston Villa FC,22,FWD,21.92,2,51,0,0,1,0,0,0,0,6.6,george watkins,,Otra liga
+Azuka Tristan Madueke,England,Arsenal FC,12,FWD,27.69,5,287,0,0,6,0,0,0,0,7.02,azuka madueke,,Otra liga
+Eberechi Oluchi Eze,England,Arsenal FC,17,MID,65.0,5,209,0,1,5,0,0,0,0,6.84,eberechi eze,1998-06-29,Premier League
+Ivan Benjamin Elijah Toney,England,Al Ahli FC,8,FWD,20.0,1,79,0,0,2,0,0,0,0,6.57,ivan toney,1996-03-16,Otra liga
+James Harrington Trafford,England,Manchester City FC,2,GK,25.0,0,0,0,0,0,0,0,0,0,,james trafford,2002-10-10,Premier League
+Reece Lewis James,England,Chelsea FC,25,DEF,60.0,5,318,0,0,1,0,0,0,0,6.74,reece james,1999-12-08,Premier League
+Tehuti Djed-Hotep Spence,England,Tottenham Hotspur FC,7,DEF,65.47,8,394,0,0,2,0,0,0,0,6.95,tehuti spence,,Otra liga
+Jarell Amorin Quansah,England,Bayer 04 Leverkusen,3,DEF,45.0,3,207,0,0,0,1,1,0,0,6.3,jarell quansah,2003-01-29,Bundesliga
+Dominik Livakovic,Croatia,GNK Dinamo Zagreb,76,GK,4.0,4,360,0,0,0,0,0,8,7,6.78,dominik livakovic,1995-01-09,LaLiga
+Josip Stanisic,Croatia,FC Bayern München,32,DEF,40.0,4,360,0,2,0,0,0,0,0,6.73,josip stanisic,2000-04-02,Bundesliga
+Marin Pongracic,Croatia,ACF Fiorentina,20,DEF,6.5,3,270,0,0,1,0,0,0,0,6.57,marin pongracic,1997-09-11,Serie A
+Joško Gvardiol,Croatia,Manchester City FC,49,DEF,70.0,4,139,0,0,1,0,0,0,0,6.43,josko gvardiol,2002-01-23,Premier League
+Duje Caleta-Car,Croatia,Real Sociedad,38,DEF,2.8,0,0,0,0,0,0,0,0,0,,duje caleta-car,1996-09-17,Serie A
+Josip Sutalo,Croatia,AFC Ajax,34,DEF,15.01,4,360,0,0,1,0,0,0,0,6.78,josip sutalo,2000-02-28,Serie A
+Nikola Moro,Croatia,Bologna FC,10,MID,7.0,0,0,0,0,0,0,0,0,0,,nikola moro,1998-03-12,Serie A
+Mateo Kovacic,Croatia,Manchester City FC,114,MID,10.0,4,272,0,0,5,0,0,0,0,6.85,mateo kovacic,1994-05-06,Premier League
+Andrej Kramaric,Croatia,TSG Hoffenheim,117,FWD,2.5,3,57,0,0,1,0,0,0,0,6.53,andrej kramaric,1991-06-19,Bundesliga
+Luka Modric,Croatia,AC Milan,199,MID,3.5,4,319,0,1,1,1,0,0,0,7.03,luka modric,1985-09-09,Serie A
+Ante Budimir,Croatia,CA Osasuna,38,FWD,2.8,3,155,1,0,3,0,0,0,0,6.7,ante budimir,1991-07-22,LaLiga
+Ivor Pandur,Croatia,Hull City FC,0,GK,4.5,0,0,0,0,0,0,0,0,0,,ivor pandur,2000-03-25,Otra liga
+Nikola Vlasic,Croatia,Torino FC,64,MID,10.0,3,190,1,0,3,0,0,0,0,6.6,nikola vlasic,1997-10-04,Serie A
+Ivan Perisic,Croatia,PSV Eindhoven,155,FWD,1.2,4,360,1,1,2,2,0,0,0,6.95,ivan perisic,1989-02-02,Otra liga
+Mario Pasalic,Croatia,Atalanta Bergamo,86,MID,6.0,4,121,0,0,4,0,0,0,0,6.63,mario pasalic,1995-02-09,Serie A
+Martin Baturina,Croatia,Como,20,MID,30.0,4,324,1,0,3,0,0,0,0,7.18,martin baturina,2003-02-16,Serie A
+Petar Sucic,Croatia,FC Internazionale Milano,18,MID,40.0,4,288,1,1,3,1,0,0,0,7.03,petar sucic,2003-10-25,Serie A
+Kristijan Jakic,Croatia,FC Augsburg,17,DEF,6.0,0,0,0,0,0,0,0,0,0,,kristijan jakic,1997-05-14,Bundesliga
+Toni Fruk,Croatia,HNK Rijeka,7,MID,9.0,0,0,0,0,0,0,0,0,0,,toni fruk,2001-03-09,Otra liga
+Igor Matanovic,Croatia,SC Freiburg,10,FWD,22.0,3,93,0,0,4,0,0,0,0,6.47,igor matanovic,2003-03-31,Bundesliga
+Luka Sucic,Croatia,Real Sociedad,21,MID,10.0,1,18,0,0,1,0,0,0,0,6.5,luka sucic,2002-09-08,LaLiga
+Luka Vuskovic,Croatia,Hamburger SV,6,DEF,60.0,1,66,0,0,0,0,0,0,0,6.1,luka vuskovic,2007-02-24,Premier League
+Dominik Kotarski,Croatia,FC København,4,GK,5.0,0,0,0,0,0,0,0,0,0,,dominik kotarski,2000-02-10,Otra liga
+Marco Pasalic,Croatia,Orlando City SC,16,FWD,6.5,3,98,0,0,3,0,0,0,0,6.63,marco pasalic,2000-09-14,Otra liga
+Martin Erlic,Croatia,FC Midtjylland,13,DEF,4.0,0,0,0,0,0,0,0,0,0,,martin erlic,1998-01-24,Otra liga
+Petar Musa,Croatia,FC Dallas,12,FWD,12.0,2,112,1,0,1,0,0,0,0,7.0,petar musa,1998-03-04,Otra liga
+Lawrence Ati Zigi,Ghana,FC St. Gallen,31,GK,1.5,2,136,0,0,0,0,0,12,1,8.45,lawrence zigi,,Otra liga
+Alidu Seidu,Ghana,Stade Rennais FC,24,DEF,7.99,1,77,0,0,0,0,0,0,0,6.6,alidu seidu,2000-06-04,Ligue 1
+Caleb Marfo Yirenkyi,Ghana,FC Nordsjælland,12,MID,10.0,4,264,1,0,2,1,0,0,0,6.73,caleb yirenkyi,2006-01-15,Premier League
+Jonas Adjei Adjetey,Ghana,VfL Wolfsburg,11,DEF,6.0,3,226,0,0,2,0,0,0,0,6.97,jonas adjetey,2003-12-13,Otra liga
+Thomas Teye Partey,Ghana,Villarreal CF,59,MID,2.0,3,270,0,0,2,0,0,0,0,6.9,thomas partey,1993-06-13,Otra liga
+Abdul Mumin Mumin,Ghana,Rayo Vallecano,5,DEF,4.24,0,0,0,0,0,0,0,0,0,,abdul mumin,1998-06-06,Otra liga
+Abdul Fatawu Fatawu,Ghana,Leicester City FC,29,FWD,7.56,4,128,0,0,3,0,0,0,0,6.75,abdul fatawu,,Otra liga
+Kwasi Sibo,Ghana,Real Oviedo,9,MID,1.4,4,249,0,0,0,0,0,0,0,6.53,kwasi sibo,1998-06-24,Otra liga
+Jordan Pierre Ayew,Ghana,Leicester City FC,121,FWD,1.8,4,303,0,0,0,0,0,0,0,6.65,jordan ayew,1991-09-11,Otra liga
+Brandon Michael Clarke Thomas-Asante,Ghana,Coventry City FC,9,FWD,7.99,2,51,0,0,0,0,0,0,0,6.6,brandon thomas-asante,1998-12-29,Premier League
+Antoine Serlom Semenyo,Ghana,Manchester City FC,35,MID,80.0,4,360,0,1,6,0,0,0,0,6.35,antoine semenyo,2000-01-07,Premier League
+Joseph Tetteh Anang,Ghana,St Patrick's Athletic FC,1,GK,0.35,0,0,0,0,0,0,0,0,0,,joseph anang,2000-06-08,Otra liga
+Christopher Bonsu Bonsu Baah,Ghana,Al Qadsiah FC,9,FWD,7.99,0,0,0,0,0,0,0,0,0,,christopher baah,2004-12-14,Otra liga
+Gideon Mensah,Ghana,AJ Auxerre,41,DEF,4.0,4,360,0,0,0,0,0,0,0,6.98,gideon mensah,1998-07-18,Bundesliga
+Elisha Owusu,Ghana,AJ Auxerre,21,MID,4.0,3,152,0,0,0,0,0,0,0,6.57,elisha owusu,1997-11-07,Otra liga
+Benjamin Asare,Ghana,Hearts Of Oak SC,14,GK,0.1,3,224,0,0,0,0,0,5,2,7.2,benjamin asare,1992-07-13,Otra liga
+Abdul Rahman Rahman,Ghana,PAOK Saloniki,53,DEF,5.58,1,1,0,0,0,0,0,0,0,6.52,abdul rahman,,Otra liga
+Jerome Opoku,Ghana,Ba ş ak ş ehir FK,12,DEF,5.0,3,270,0,0,0,0,0,0,0,7.13,jerome opoku,1998-10-14,Otra liga
+Inaki Williams,Ghana,Athletic Club,26,FWD,7.99,2,128,0,0,3,1,0,0,0,6.25,inaki williams,1994-06-15,LaLiga
+Augustine Boakye,Ghana,AS Saint-Etienne,0,MID,4.0,0,0,0,0,0,0,0,0,0,,augustine boakye,2000-11-03,Otra liga
+Kojo Peprah Oppong,Ghana,OGC Nice,4,DEF,10.0,2,47,0,0,0,1,0,0,0,6.5,kojo oppong,2004-06-04,Otra liga
+Kamal Deen Sulemana,Ghana,Atalanta Bergamo,29,FWD,17.0,2,129,0,0,1,0,0,0,0,6.6,kamal sulemana,2002-02-15,Serie A
+Derrick Luckassen,Ghana,Pafos FC,1,DEF,1.2,2,180,1,0,1,0,0,0,0,7.25,derrick luckassen,1995-07-03,Otra liga
+Ernest Nuamah Nuamah,Ghana,Olympique Lyonnais,20,FWD,3.96,3,88,0,1,0,0,0,0,0,6.7,ernest nuamah,2003-11-01,Ligue 1
+Prince Kwabena Adu,Ghana,FC Viktoria Plze ň,6,FWD,3.0,3,38,0,0,1,0,0,0,0,6.17,prince adu,2003-09-23,Otra liga
+Marvin Elom Senaya,Ghana,AJ Auxerre,3,DEF,3.0,4,280,0,0,2,0,0,0,0,6.93,marvin senaya,2001-01-28,Ligue 1
+Luis Ricardo Mejia,Panama,Club Nacional,56,GK,11.52,0,0,0,0,0,0,0,0,0,,luis mejia,1991-03-16,Otra liga
+Cesar Rodolfo Blackman,Panama,Š K Slovan Bratislava,41,DEF,3.93,2,180,0,0,2,1,0,0,0,6.6,cesar blackman,1998-04-02,Otra liga
+Jose Angel Cordoba,Panama,Norwich City FC,33,DEF,6.37,3,270,0,0,0,0,0,0,0,6.6,jose cordoba,2001-06-03,Otra liga
+Fidel Escobar,Panama,Deportivo Saprissa,99,DEF,7.1,1,90,0,0,0,0,0,0,0,6.8,fidel escobar,1995-01-09,Otra liga
+Edgardo Issac Farina,Panama,FC Pari Nizhny Novgorod,18,DEF,8.51,0,0,0,0,0,0,0,0,0,,edgardo farina,2001-09-21,Otra liga
+Cristian Jesus Martinez,Panama,Hapoel Kiryat Shmona FC,68,MID,0.8,3,243,0,0,1,0,0,0,0,6.63,cristian martinez,,Otra liga
+Jose Luis Rodriguez,Panama,FC Juárez,71,MID,4.14,3,235,0,0,3,0,0,0,0,6.1,jose rodriguez,1997-03-14,Otra liga
+Adalberto Eliecer Carrasquilla,Panama,Pumas UNAM,73,MID,7.97,0,0,0,0,0,0,0,0,0,,adalberto carrasquilla,1998-11-28,Otra liga
+Tomas Abdiel Rodriguez,Panama,Deportivo Saprissa,13,FWD,6.4,2,47,0,0,1,0,0,0,0,6.2,tomas rodriguez,1999-03-09,Otra liga
+Ismael Diaz,Panama,Club León,57,MID,8.18,2,35,0,0,6,0,0,0,0,6.6,ismael diaz,1997-05-12,Otra liga
+Edgar Yoel Barcenas,Panama,Mazatlán FC,105,MID,5.82,3,251,0,0,2,1,0,0,0,6.9,edgar barcenas,1993-10-23,Otra liga
+Cesar Jair Samudio,Panama,CD Marathón,5,GK,6.25,0,0,0,0,0,0,0,0,0,,cesar samudio,1994-03-23,Otra liga
+Jiovany Javier Ramos,Panama,Puerto Cabello CF,24,DEF,11.16,2,167,0,0,2,0,0,0,0,7.1,jiovany ramos,1997-01-26,Otra liga
+Carlos Miguel Harvey,Panama,Minnesota United FC,29,DEF,7.79,3,268,0,0,5,1,0,0,0,6.37,carlos harvey,2000-02-03,Otra liga
+Eric Javier Davis,Panama,CD Plaza Amador,107,DEF,4.33,2,3,0,0,1,0,0,0,0,6.7,eric davis,1991-03-31,Otra liga
+Andres Alberto Andrade,Panama,LASK Linz,51,DEF,3.23,3,270,0,0,0,1,0,0,0,7.0,andres andrade,1998-10-16,Otra liga
+Jose Fajardo,Panama,CD Universidad Católica,70,FWD,3.67,3,154,0,0,1,1,0,0,0,6.47,jose fajardo,1993-08-18,Otra liga
+Cecilio Alfonso Waterman,Panama,CD Universidad De Concepción,56,FWD,6.25,2,76,0,0,2,0,0,0,0,6.6,cecilio waterman,1991-04-13,Otra liga
+Alberto Abdiel Quintero,Panama,CD Plaza Amador,141,MID,8.4,1,2,0,0,0,0,0,0,0,6.4,alberto quintero,1987-12-18,Otra liga
+Anibal Casis Godoy,Panama,San Diego FC,160,MID,3.71,1,1,0,0,0,0,0,0,0,6.7,anibal godoy,1990-02-10,Otra liga
+Cesar Augusto Yanis,Panama,CD Cobresal,55,MID,9.55,0,0,0,0,0,0,0,0,0,,cesar yanis,1996-01-28,Otra liga
+Orlando Mosquera,Panama,Al Fayha FC,50,GK,0.7,3,270,0,0,0,0,0,8,4,6.8,orlando mosquera,1994-12-25,Otra liga
+Michael Amir Murillo,Panama,Be ş ikta ş  JK,94,DEF,7.83,3,270,0,0,5,0,0,0,0,6.93,michael murillo,1996-02-11,Otra liga
+Azarías Emmanuel Londono,Panama,CD Universidad Católica,13,FWD,4.49,3,53,0,0,1,0,0,0,0,6.57,azarias londono,2001-06-21,Otra liga
+Roderick Alonso Miller,Panama,Turan Tovuz,49,DEF,6.25,0,0,0,0,0,0,0,0,0,,roderick miller,1992-04-03,Otra liga
+Jorge Abdiel Gutierrez,Panama,Deportivo La Guaira,18,DEF,8.1,1,88,0,0,0,0,0,0,0,6.5,jorge gutierrez,1998-09-01,Otra liga
